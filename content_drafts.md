@@ -1,73 +1,43 @@
 # InfoRush Content Drafts
-Generated: 2026-11-28 04:27:06 UTC
+Generated: 2026-11-29 04:28:11 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## Sports: ut austin football
-**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: വിമാനം
+**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Texas football: Rivalry win over Aggies sends Longhorns to SEC Championship Game - Austin American-Statesman**
-- Publisher: Austin American-Statesman
-- Published: Sat, 28 Nov 2026 04:02:26 GMT
-- Article: https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0RaMGplVVN3MHFHWnA1STBScFhmWl8wbDFUZW9LMWVmeURoOXI0MHpYV3c3VmRVSHkxbDRTSVZlMUJFcHBYNWxBeEgxNWRQUUItTjI3Wm5mb2loWFlqT1Y1bWJtOVpraENnaDNrUnloeW5yMzFTNWpQYzd2QmRDQWdDSEZveHJmZkFvejlwX3pndTdVemRDb0RONV8yMDA?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **സത്രം എയർസ്ട്രിപ്പ് : വിമാനം ഇറക്കാനുള്ള നീക്കം വീണ്ടും പരാജയപ്പെട്ടു - Asianet News Malayalam**
+- Publisher: Asianet News Malayalam
+- Published: Sat, 11 Jun 2022 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMilwFBVV95cUxNZFBiUENybTBDa29fLXJJS1NxeFVZX3BxYVdDQWdOdUVnOG43V3lYMTYzR2pBU2UybDVMVjFHQ2ozTzA0YVlEdkp5aWJSS2ZEVnRxSFpoaWlsRUYwNU9IYzZHeEs0Wl90RDZ3LXFyanN3YjZxb3hRVll2Q0tPZ19HOThBZlc3bTdSYXFUck44aGNzRnhYSEJR0gGcAUFVX3lxTE9nUE5mOFYwemlwRjZvRm5aajh0aHMwcGhaQ2loYjlFYlpiSjVWUDc0djhmeVlWWndIa0hjaFcyTWllRlFKcjJTTVZkb1BLMzBrVU14RzNhUHh6MmpwTXkxNlQteGlJNThjSVVVa2ttbHdfY3ZWLWhNZkZCN2xvS05qNk9lV3RRa0lMOFBUeVZMcTFEdlhfcFFjZ0ttVg?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Texas Republican's post on Asian Americans at UT Austin sparks accusations of racism - Reuters**
-- Publisher: Reuters
-- Published: Wed, 16 Sep 2026 07:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMWJDODNidTFITllJbVRhUGJmNENWTVpVX0dVMGVwYmUzTW5aQ2ZJWUEzRk5BQ2NLMFM0RFg1NXltdlBMSmRxcEtsZm10OUdmYUtBcTZlWGlxcmJlOGwySFgzbFpQbjFVVF8zRHNIaS1TWnF6UEdfNlU4RTZNMGJJLTFvOG5kUmxUSWdfQWVJbEczY3VTTXA1VGR4RDV3MXNkNGdOczZDcGhLcHdYZm5MNC16bUdtMFE0RHdF?oc=5&hl=en-US&gl=US&ceid=US:en
-
-3. **How Long Have Texas and Oklahoma Been Playing Football? - UT News**
-- Publisher: UT News
-- Published: Wed, 07 Oct 2026 07:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2dvUFQtTnVjY3g5ZGY3YkNTbzNaYnQzc2hDSk82WVJzenpFb3RYd1FzaXB5MGI5bURVS2lVOGhpY294Y3FPdHowRUlvVFJ2bmJoNGNtRHcwTnlTWUZrU1piSmNQdVh6MllqTGJoVmJNR1VVeTQzMmlLQjA2bVRDMVJpQ0U3VUZLRXNBMm41dFpGeTcw?oc=5&hl=en-US&gl=US&ceid=US:en
-
-4. **Texas Longhorns Move Past Alabama in Week 13's College Football Playoff Rankings - Sports Illustrated**
-- Publisher: Sports Illustrated
-- Published: Wed, 25 Nov 2026 01:20:56 GMT
-- Article: https://news.google.com/rss/articles/CBMivAFBVV95cUxOTTIzSUlJelpDSkdHa0JjLUZPUngzQURzMFI5Q3RydGtzU0h6bklSZDZBUzdWeV9jbi13THJoalpMSFljenlVb19lMy1zTXdDdS1iNDZORndIMUNnNkJmYnJKUzQxTHdYeVozZ21Sd29uOHRJamJhYmNBOFk5ZFdsUjhISVlUREZuRGtmYUtUYW1iTkZOTkxnWXE3UEdhOHlEZ2VxaUpxV3VaWE5kN01HWU9Zc1Y1dmNtcmlvVw?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **What time does Texas football play today? TV channel, game info - Austin American-Statesman**
-- Publisher: Austin American-Statesman
-- Published: Sat, 07 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZXlBSlBaZExINGJ6Sm85MTk1dWpFbm8wZkdJZEM5YkFod3puRl9sUk9IQUFidW5MNVpUOU1SSTVrbkZWNF9WWEtWdHhIZ3FoQU9pWEtUd0l0SFFMNmxuLU1RODN5SGdRMkdXZGdxdDA3bGZzcDBVanJkUXBsdTFQQkFscVozRkdyWFBfRk5XQUpUNVZfS2FzXzJmYlF3ZVZFcDMzVDZJMXluZw?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **സാരിയുമുടുത്ത് കോക്പിറ്റിലേക്ക്... പൈലറ്റ് ലൈസന്‍സ് നേടിയ ആദ്യ ഇന്ത്യന്‍ വനിത -സരള ഠക്രാലിന്‍റെ ജീവിതം - Asianet News Malayalam**
+- Publisher: Asianet News Malayalam
+- Published: Fri, 21 Jun 2019 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEdKN1gtcWpXc3I0bnZEdHJFMl95Y2tiXzRQS1A4YnlhNU96ZVZKdGxMOEo5VTZoc2RCOG82TlY2U2ljSnJSOFlzcVlMbFk2Y2s5NVZkaXRqZkp0aGF0Smo0TEtJdEp0NHFUTWZsVVJnbDVfb0Q2cFpBNWg4dzlqOFhGZGtBU2VseDZmUlh3dlc2Yk43M3RXbThvTjY5RldOazl5RTBGM3ZRZ0560gGyAUFVX3lxTE9pNTVlTWhCNjVDenRpWTQtNk5JZXk0dFRrLWo0a1VYc01aN1NwOFljMkdEM0JNNW5XSzFYNXN5S1BKdWRoMVV4Y1V6RWtrNnVFbk5kY1JLR01oS1RzaTlsX0p0ZjFhZjN5ZjRBNV9selo2VnY2LVBZX2VHS21pTGVLc2tkYUhpeXVGT3FYZ3B2T2FBRENVdWxqOTl3Q0lpeXE0aF8tWTRJT1p0eURUQW5fWlE?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- Texas football: Rivalry win over Aggies sends Longhorns to SEC Championship Game Austin American-Statesman
-  - Publisher: Austin American-Statesman
+- സത്രം എയർസ്ട്രിപ്പ് : വിമാനം ഇറക്കാനുള്ള നീക്കം വീണ്ടും പരാജയപ്പെട്ടു Asianet News Malayalam
+  - Publisher: Asianet News Malayalam
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0RaMGplVVN3MHFHWnA1STBScFhmWl8wbDFUZW9LMWVmeURoOXI0MHpYV3c3VmRVSHkxbDRTSVZlMUJFcHBYNWxBeEgxNWRQUUItTjI3Wm5mb2loWFlqT1Y1bWJtOVpraENnaDNrUnloeW5yMzFTNWpQYzd2QmRDQWdDSEZveHJmZkFvejlwX3pndTdVemRDb0RONV8yMDA?oc=5&hl=en-US&gl=US&ceid=US:en
-- Texas Republican's post on Asian Americans at UT Austin sparks accusations of racism Reuters
-  - Publisher: Reuters
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMWJDODNidTFITllJbVRhUGJmNENWTVpVX0dVMGVwYmUzTW5aQ2ZJWUEzRk5BQ2NLMFM0RFg1NXltdlBMSmRxcEtsZm10OUdmYUtBcTZlWGlxcmJlOGwySFgzbFpQbjFVVF8zRHNIaS1TWnF6UEdfNlU4RTZNMGJJLTFvOG5kUmxUSWdfQWVJbEczY3VTTXA1VGR4RDV3MXNkNGdOczZDcGhLcHdYZm5MNC16bUdtMFE0RHdF?oc=5&hl=en-US&gl=US&ceid=US:en
-- How Long Have Texas and Oklahoma Been Playing Football?
-  - Publisher: UT News
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2dvUFQtTnVjY3g5ZGY3YkNTbzNaYnQzc2hDSk82WVJzenpFb3RYd1FzaXB5MGI5bURVS2lVOGhpY294Y3FPdHowRUlvVFJ2bmJoNGNtRHcwTnlTWUZrU1piSmNQdVh6MllqTGJoVmJNR1VVeTQzMmlLQjA2bVRDMVJpQ0U3VUZLRXNBMm41dFpGeTcw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Texas Longhorns Move Past Alabama in Week 13's College Football Playoff Rankings Sports Illustrated
-  - Publisher: Sports Illustrated
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxOTTIzSUlJelpDSkdHa0JjLUZPUngzQURzMFI5Q3RydGtzU0h6bklSZDZBUzdWeV9jbi13THJoalpMSFljenlVb19lMy1zTXdDdS1iNDZORndIMUNnNkJmYnJKUzQxTHdYeVozZ21Sd29uOHRJamJhYmNBOFk5ZFdsUjhISVlUREZuRGtmYUtUYW1iTkZOTkxnWXE3UEdhOHlEZ2VxaUpxV3VaWE5kN01HWU9Zc1Y1dmNtcmlvVw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxNZFBiUENybTBDa29fLXJJS1NxeFVZX3BxYVdDQWdOdUVnOG43V3lYMTYzR2pBU2UybDVMVjFHQ2ozTzA0YVlEdkp5aWJSS2ZEVnRxSFpoaWlsRUYwNU9IYzZHeEs0Wl90RDZ3LXFyanN3YjZxb3hRVll2Q0tPZ19HOThBZlc3bTdSYXFUck44aGNzRnhYSEJR0gGcAUFVX3lxTE9nUE5mOFYwemlwRjZvRm5aajh0aHMwcGhaQ2loYjlFYlpiSjVWUDc0djhmeVlWWndIa0hjaFcyTWllRlFKcjJTTVZkb1BLMzBrVU14RzNhUHh6MmpwTXkxNlQteGlJNThjSVVVa2ttbHdfY3ZWLWhNZkZCN2xvS05qNk9lV3RRa0lMOFBUeVZMcTFEdlhfcFFjZ0ttVg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 69 words
+**Estimated narration:** 26 words
 
-HOOK: Here's what happened: Texas football: Rivalry win over Aggies sends Longhorns to SEC Championship Game - Austin American-Statesman.
+HOOK: Here's what happened: സത്രം എയർസ്ട്രിപ്പ് : വിമാനം ഇറക്കാനുള്ള നീക്കം വീണ്ടും പരാജയപ്പെട്ടു - Asianet News Malayalam.
 
 REPORTED DETAILS:
-Texas football: Rivalry win over Aggies sends Longhorns to SEC Championship Game Austin American-Statesman
-Texas Republican's post on Asian Americans at UT Austin sparks accusations of racism Reuters
-How Long Have Texas and Oklahoma Been Playing Football?
-Texas Longhorns Move Past Alabama in Week 13's College Football Playoff Rankings Sports Illustrated
+സത്രം എയർസ്ട്രിപ്പ് : വിമാനം ഇറക്കാനുള്ള നീക്കം വീണ്ടും പരാജയപ്പെട്ടു Asianet News Malayalam
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in ut austin football? Here are the reported details. Follow InfoRush for more.
+What happened in വിമാനം? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -84,89 +54,78 @@ What happened in ut austin football? Here are the reported details. Follow InfoR
 
 ---
 
-## Sports: st john bosco football
-**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: રાશિ
+**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Corona Centennial vs. St. John Bosco: Watch California high school football final live from Los Angeles Colis - OregonLive.com**
-- Publisher: OregonLive.com
-- Published: Fri, 27 Nov 2026 21:30:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTmtZVUs4akROMkw5Tkx2LTZEaG9yaC1xalFRb3ZCay04bm1nMmVsbWFGWFRJQ2FQc0pZa01OQ2tmRmhTdmNDQ2k0Rl9wenVYTGw1bnY2OGNaRDZWQmZVSGtkU2swOVl0cFNpUWgwaGpkclVLQW9jcXl4dHdtdjNtbFFqdFppRjkyNHA4bG5CazI1RkQ1cnZ5Qy1Rb0NqT2dMSVdPZUdjZ3VBYVBTR0h4VFZOakZTb1NRdElEN3lWczNsTmdCT2h2QUsyalpGOU82MldYUm14eV9kYnVqS29Kak9lVThYdk3SAfsBQVVfeXFMTng3Rlo5VEFxWk1KcUpLZzJuQmRNSzRKT0UyUXRpMjY1TUx2SGRqVVZ3NS05LUF5eWxITnZjUkNOa1c0ai10UDlxY1ZpbUhUNjlBTndTaU4zamlSQUhYaUM4UzVIQ3Y1WWpyRUJyQUc1QnZVVndHQVVrczRKNGhyTjJwdjZ4a3NyRjEtLVduMGMzZVAtdDAyM3pGX3NuRGtBQlczRm02SEc0Z1pnOS1QcXAxNWdYOFVBNnFpcEZoay1ZNWJrOHIzcGRkR0NOcmlGaXoydXdZNVNnNUh1OGI3OTBKU1ZxQnFiaEs1UHZIWFpJa2tpX04tTy1WYzQ?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Surya Gochar 2026 A big change will happen on October 17 the Sun will open the doors of fate for 4 zodiac signs - Sandesh**
+- Publisher: Sandesh
+- Published: Thu, 01 Oct 2026 09:31:02 GMT
+- Article: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdU9PUG9Dd3dBd1JzenVHYjhRbjRCNmZOa1dvclB1d3lfM1Y0YTJPSGIteC0yOEJGeHFNUXlZaEN3cVVsejNydWtNS0tIWnNuV19sVFkyQmF6akJ5RVJudHg0SkRxWlViVlFRYTY4emtfMk5fc2FuQ01UNkR6VEFlck5kc1lXZTJaR3U1VVZURGhrS1prcEkxWk5BS252RkJ0aW9UVWhLTUVSblpGVWdhc3NOMk9kOVFoakc0ZFFjMUZTSGZBMGNtdktKYi1heXpzRXY4T0drZzVTckk1Sk5BSTN5T0FxMktt?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Centennial/Corona vs St. John Bosco football live updates: Score, highlights, predictions, analysis - FlamboroughToday.com**
-- Publisher: FlamboroughToday.com
-- Published: Sat, 28 Nov 2026 03:11:20 GMT
-- Article: https://news.google.com/rss/articles/CBMiggFBVV95cUxNc3VMUjVvSFhJY2p1UWZaYmR5QUlYS2t0YjQ0T3UzLVltR2JtQzFWRUI5SEk1YWRMVDNjOXkteldudURyRDJ5eGJRXzgwdzZHdDU1VG01U1Rxb1JXbndOUVBQRjlFejFINk1ONUZFUUNwdFdXeUUtamYwNnVmNVFDblBn?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Mercury Transit in Libra 2026: 4 Zodiac Signs Set for Benefits - Sandesh**
+- Publisher: Sandesh
+- Published: Tue, 29 Sep 2026 06:25:16 GMT
+- Article: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMTVRWWZsajBTLWtOOFVtYUZPdmd5TU9sNnpxMnZYZDJIZmNTdzRyQkNURjBpdS0wdUtraFpsTUZkRFFnMm9kdUVERERacnctQUszanA1X0ZHODNCWXNZQm5ObWRUdkR1NGdTcjQ5LXZKU2NmS0diX2lsVklCOUV6YjZ5dDhYc0hVSHg2cnFBQVg4YzQtem9QT2U4OFRBa3NaVjliOE10S0VuZFQ1N0k5aFBXUlhfX2YzWTFiWUZycnJzbGQ3SG9OUWJRYnRMQmtiMUJiLWRHcUxuQQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Centennial/Corona vs St. John Bosco football live updates: Score, highlights, predictions, analysis - Sudbury News**
-- Publisher: Sudbury News
-- Published: Sat, 28 Nov 2026 03:11:20 GMT
-- Article: https://news.google.com/rss/articles/CBMidkFVX3lxTE9BdzZ6MlBuYkJnQkpmdTNzTmJ3ZjNMZHB5UnBOcGVmTVd4YmRFQ0dwanAyVXE4SmsyUGJkRWU1d3NGZjhpZ2o0UXU2MzNFRFB0b2dJRkthWXRxVmxCTTM3VDViS2NfVUNYTl9TX28tdUJnMVBiZVE?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **Watch todays horoscope 07 th august 2026 Rashifal video for daily astrological predictions guidance for all zodiac signs finance and spiritual guidance - Sandesh**
+- Publisher: Sandesh
+- Published: Thu, 06 Aug 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMingJBVV95cUxQVVZkVnhvOEI4R1NFMURVYlA0WWRTZG5fS18wN2RYcEQ2bTFxWGVkODdnMWViRWh3WFExZkZsb3V5eE81RFV4LTJtWVhaWFl2SUtFZEwxNWdFY3BreDRVUXJlSGg0dWlpRFFURzhmRk9TRlRhRzE5ckFnNXcwSWRDLWVRY2lzTGFRZlUzRUNvREhQSHRFUGRYQU42VkhFZWM4Rm5yQ3hwd2FhVnZlQjliZ1BCSl9ncmowYjk5UXVERDZwaVpLUlBNRkc2OG9xVTR1elhjN0JKcU9PcVRSTWpFT2EwbllkOGJpVm9pQmFHRmdfY0x0SlgyTHRZV3ljLS1YbkFELUxJcmhsVU5BVHdRM0tZcy1UM2dNcmVFMHZn?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **Centennial vs St. John Bosco football live updates: Score, highlights, predictions, analysis - Northwest Ontario News**
-- Publisher: Northwest Ontario News
-- Published: Sat, 28 Nov 2026 02:30:26 GMT
-- Article: https://news.google.com/rss/articles/CBMifEFVX3lxTE93OXRPb3E0eWI2MDFZNEo5RkpsU0d0YjJyWnVVTG5lZUhsWjBrRDd3UHVvLWxmRTl3RWYtRVBjazhKcF9IdkZhdlFfNDVRSm4tQl9HMFZXWXZzUVBKMDV3SG1wQXVzWVRubHh2aWdVQWMzXzRaa1o0RXFtNkk?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **Watch todays Rashifal video 27 th June 2026 horoscope for daily astrological predictions guidance for all zodiac signs - Sandesh**
+- Publisher: Sandesh
+- Published: Fri, 26 Jun 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNXhxdjROMDZmTDNlZEpicWVUbDlRcTVHLUFRcHdFLWZJM196TkJhR0VlM2M1TVlmSmptelZrQ0pVNDF1Sk5fNWNBRXMwZHlsZkp2eHVrSExPY0hiOXRXUHRaWmU3Vi1kWFFWQm9CaW1ITy1DMDV1cEEtUmZFY1JCalJzUmFDMlp3Y1kzZHdjSm41TzIyNW9OYUIyZW1XbElmTkt4Z3pHY1o3Wlh3a0ZISDQxT1VZRENzSGhnVHd5M280RHQzMS00VVotU3ZobjNDLVVRTTFfQzNQNS1wOWFWLV9mOU9sTm1oM0VkT2hYRmJqZw?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **California high school football power gets surprise from Nike ahead of title game - USA Today**
-- Publisher: USA Today
-- Published: Sat, 28 Nov 2026 03:03:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaDdXcHNSLURieVR3UFE4OWNQUzR2S2JLbFlRUEtxNHM4Z04yWFFZZzM3enZlUl9HcmV3emRTZ3ZvU2xDc255cElCQmFHOG1YREVPUVRhaF9nei1OMlVWcVp4UGwtNmpNUktYcU00eV9BRU9Hc0hQRjRLS3Q4VUkzcWkycjVxZHY1c2Vtb0JSMVd5VV96eERma1ZwYVJTY0ZwWHFKd3BIYW5HWUdyMWM1YUo4X1lSbi1SOU9rellVbWl3dVpUR0lWN2tDOHZsdUFZRGRiNWNXVGZ6ZjZSYlFkSGNSU3I?oc=5&hl=en-US&gl=US&ceid=US:en
+5. **Grah Gochar Saturns Sade Sati will begin in Taurus in 2027 know the challenges and ways to avoid them - Sandesh**
+- Publisher: Sandesh
+- Published: Wed, 19 Aug 2026 07:33:51 GMT
+- Article: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNUZWZkhvX1NqQjJacWd4RF9SVjBmT1Z2WlEzS0RKTnBZbHVRTDVaZUFELXkzLWo1TTBHWWQ2N1ZvODJxNHUyTjI4bWtQZmF6YVFSa3lPdTVLNkhZZUdtUk81Y0VPR3pxUzdWWTY5SURILW9ja3FwLVRGU1g3RzJ5cGVlMmR2Sml1SkZZTFNjZnI0a043aWhtbUF6RmhjZjd5Ulc5M1E1dlNQNVlFVjF3M0ZLNnNKM2lwck5PMGhOZ0k2V05OVUVibzlNNWxoemY2MG5LYjNGblNNaG8?oc=5&hl=en-US&gl=US&ceid=US:en
 
-6. **LIVE Centennial vs St. John Bosco football live updates: Score, highlights, predictions, analysis - FlamboroughToday.com**
-- Publisher: FlamboroughToday.com
-- Published: Sat, 28 Nov 2026 02:37:12 GMT
-- Article: https://news.google.com/rss/articles/CBMiggFBVV95cUxNOXlUOUF0YjFSSjM0aVYxSXc2T05TNHJCZE12TThMVE1udXpmZlVJaHRaTGpxMGtmaEZubnp2TUprOHA5M09nUUhfa2hSaXZTd3hpMHpMMGRhU2JweURDckpwMjVNSXBXYk1ZV0tIM0hzMUhJMnp1NGtVb2tjT19FZGRR?oc=5
-
-7. **LIVE California High-School Football Playoffs Live: Centennial vs St. John Bosco Live updates - FlamboroughToday.com**
-- Publisher: FlamboroughToday.com
-- Published: Sat, 28 Nov 2026 02:37:12 GMT
-- Article: https://news.google.com/rss/articles/CBMiggFBVV95cUxQa2R0RXgwbktocHc1MS1kaWo5N0Q5U1N3aGQ2YXZHcW14SndUX0x6eHRsNlZ4aDVrRHV3OFRhTDhIX0otTlFnZ2hIdDdVZ2ZURVo5XzlLWGtpM0tScDJVOGI0UnU1QlZIdVRWSW5KdHFCbHAzYkdkTVhIUWQ3RWtUaWRn?oc=5
-
-8. **(((FREE.TV))) LIVE Centennial vs St. John Bosco football live updates - FlamboroughToday.com**
-- Publisher: FlamboroughToday.com
-- Published: Sat, 28 Nov 2026 03:18:03 GMT
-- Article: https://news.google.com/rss/articles/CBMiggFBVV95cUxPenZwTGtnSy04WFpxdmFPVkl4d285N2U4RWJKZi1uZ09xNXFJUzVrWWZLQmk0blI0Z3VWVXhhM3hyekdzQWRtb2VUTkp3Z19YMWRPNnplbnVVc1hRMWdXdmhBVzhiQ1hvcmJoWVhycy03b3ZTcEg1czVWNzFRV3lTZl9B?oc=5
+6. **Shani Gochar Shani Dev will re-enter Pisces in 2027 the difficulties of this zodiac sign will increase | Gujarati News - Sandesh**
+- Publisher: Sandesh
+- Published: Tue, 09 Jun 2026 06:03:54 GMT
+- Article: https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWFJMck9sYzlzdDlTSHNBR1Nya3FrUkVhNnE0alA0RGJxSktkaXRwdW5RT1FkSDBuYUFvSlBzQ3M2cC1IZXphY3ZsRTlab1VnZkx3Vm1QclVtdzJCVmUzLXJmb2ZUb2xIVU01VW43RTNMV1FKOUNlM2p0VXJHN21UVlNuMzN2LVBjUTlVV0d2SXppc3FjaDBaX2lVNnY2MWNmMlJiOVdrNXF1WVhRSnV2Y1lFTDU1aGJvZlp4Q2Y0R1ZZWUwtZ0ZXeFNHV2tWNVM2LWtSNTJsQ2prQU1M?oc=5
 
 ### Extracted information
-- John Bosco: Watch California high school football final live from Los Angeles Colis OregonLive.com
-  - Publisher: OregonLive.com
+- Surya Gochar 2026 A big change will happen on October 17 the Sun will open the doors of fate for 4 zodiac signs Sandesh
+  - Publisher: Sandesh
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTmtZVUs4akROMkw5Tkx2LTZEaG9yaC1xalFRb3ZCay04bm1nMmVsbWFGWFRJQ2FQc0pZa01OQ2tmRmhTdmNDQ2k0Rl9wenVYTGw1bnY2OGNaRDZWQmZVSGtkU2swOVl0cFNpUWgwaGpkclVLQW9jcXl4dHdtdjNtbFFqdFppRjkyNHA4bG5CazI1RkQ1cnZ5Qy1Rb0NqT2dMSVdPZUdjZ3VBYVBTR0h4VFZOakZTb1NRdElEN3lWczNsTmdCT2h2QUsyalpGOU82MldYUm14eV9kYnVqS29Kak9lVThYdk3SAfsBQVVfeXFMTng3Rlo5VEFxWk1KcUpLZzJuQmRNSzRKT0UyUXRpMjY1TUx2SGRqVVZ3NS05LUF5eWxITnZjUkNOa1c0ai10UDlxY1ZpbUhUNjlBTndTaU4zamlSQUhYaUM4UzVIQ3Y1WWpyRUJyQUc1QnZVVndHQVVrczRKNGhyTjJwdjZ4a3NyRjEtLVduMGMzZVAtdDAyM3pGX3NuRGtBQlczRm02SEc0Z1pnOS1QcXAxNWdYOFVBNnFpcEZoay1ZNWJrOHIzcGRkR0NOcmlGaXoydXdZNVNnNUh1OGI3OTBKU1ZxQnFiaEs1UHZIWFpJa2tpX04tTy1WYzQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- John Bosco football live updates: Score, highlights, predictions, analysis FlamboroughToday.com
-  - Publisher: FlamboroughToday.com
+  - Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdU9PUG9Dd3dBd1JzenVHYjhRbjRCNmZOa1dvclB1d3lfM1Y0YTJPSGIteC0yOEJGeHFNUXlZaEN3cVVsejNydWtNS0tIWnNuV19sVFkyQmF6akJ5RVJudHg0SkRxWlViVlFRYTY4emtfMk5fc2FuQ01UNkR6VEFlck5kc1lXZTJaR3U1VVZURGhrS1prcEkxWk5BS252RkJ0aW9UVWhLTUVSblpGVWdhc3NOMk9kOVFoakc0ZFFjMUZTSGZBMGNtdktKYi1heXpzRXY4T0drZzVTckk1Sk5BSTN5T0FxMktt?oc=5&hl=en-US&gl=US&ceid=US:en
+- Mercury Transit in Libra 2026: 4 Zodiac Signs Set for Benefits Sandesh
+  - Publisher: Sandesh
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiggFBVV95cUxNc3VMUjVvSFhJY2p1UWZaYmR5QUlYS2t0YjQ0T3UzLVltR2JtQzFWRUI5SEk1YWRMVDNjOXkteldudURyRDJ5eGJRXzgwdzZHdDU1VG01U1Rxb1JXbndOUVBQRjlFejFINk1ONUZFUUNwdFdXeUUtamYwNnVmNVFDblBn?oc=5&hl=en-US&gl=US&ceid=US:en
-- John Bosco football live updates: Score, highlights, predictions, analysis Sudbury News
-  - Publisher: Sudbury News
+  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMTVRWWZsajBTLWtOOFVtYUZPdmd5TU9sNnpxMnZYZDJIZmNTdzRyQkNURjBpdS0wdUtraFpsTUZkRFFnMm9kdUVERERacnctQUszanA1X0ZHODNCWXNZQm5ObWRUdkR1NGdTcjQ5LXZKU2NmS0diX2lsVklCOUV6YjZ5dDhYc0hVSHg2cnFBQVg4YzQtem9QT2U4OFRBa3NaVjliOE10S0VuZFQ1N0k5aFBXUlhfX2YzWTFiWUZycnJzbGQ3SG9OUWJRYnRMQmtiMUJiLWRHcUxuQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- Watch todays horoscope 07 th august 2026 Rashifal video for daily astrological predictions guidance for all zodiac signs finance and spiritual guidance Sandesh
+  - Publisher: Sandesh
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMidkFVX3lxTE9BdzZ6MlBuYkJnQkpmdTNzTmJ3ZjNMZHB5UnBOcGVmTVd4YmRFQ0dwanAyVXE4SmsyUGJkRWU1d3NGZjhpZ2o0UXU2MzNFRFB0b2dJRkthWXRxVmxCTTM3VDViS2NfVUNYTl9TX28tdUJnMVBiZVE?oc=5&hl=en-US&gl=US&ceid=US:en
-- John Bosco football live updates: Score, highlights, predictions, analysis Northwest Ontario News
-  - Publisher: Northwest Ontario News
+  - Link: https://news.google.com/rss/articles/CBMingJBVV95cUxQVVZkVnhvOEI4R1NFMURVYlA0WWRTZG5fS18wN2RYcEQ2bTFxWGVkODdnMWViRWh3WFExZkZsb3V5eE81RFV4LTJtWVhaWFl2SUtFZEwxNWdFY3BreDRVUXJlSGg0dWlpRFFURzhmRk9TRlRhRzE5ckFnNXcwSWRDLWVRY2lzTGFRZlUzRUNvREhQSHRFUGRYQU42VkhFZWM4Rm5yQ3hwd2FhVnZlQjliZ1BCSl9ncmowYjk5UXVERDZwaVpLUlBNRkc2OG9xVTR1elhjN0JKcU9PcVRSTWpFT2EwbllkOGJpVm9pQmFHRmdfY0x0SlgyTHRZV3ljLS1YbkFELUxJcmhsVU5BVHdRM0tZcy1UM2dNcmVFMHZn?oc=5&hl=en-US&gl=US&ceid=US:en
+- Watch todays Rashifal video 27 th June 2026 horoscope for daily astrological predictions guidance for all zodiac signs Sandesh
+  - Publisher: Sandesh
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE93OXRPb3E0eWI2MDFZNEo5RkpsU0d0YjJyWnVVTG5lZUhsWjBrRDd3UHVvLWxmRTl3RWYtRVBjazhKcF9IdkZhdlFfNDVRSm4tQl9HMFZXWXZzUVBKMDV3SG1wQXVzWVRubHh2aWdVQWMzXzRaa1o0RXFtNkk?oc=5&hl=en-US&gl=US&ceid=US:en
-- California high school football power gets surprise from Nike ahead of title game USA Today
-  - Publisher: USA Today
+  - Link: https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNXhxdjROMDZmTDNlZEpicWVUbDlRcTVHLUFRcHdFLWZJM196TkJhR0VlM2M1TVlmSmptelZrQ0pVNDF1Sk5fNWNBRXMwZHlsZkp2eHVrSExPY0hiOXRXUHRaWmU3Vi1kWFFWQm9CaW1ITy1DMDV1cEEtUmZFY1JCalJzUmFDMlp3Y1kzZHdjSm41TzIyNW9OYUIyZW1XbElmTkt4Z3pHY1o3Wlh3a0ZISDQxT1VZRENzSGhnVHd5M280RHQzMS00VVotU3ZobjNDLVVRTTFfQzNQNS1wOWFWLV9mOU9sTm1oM0VkT2hYRmJqZw?oc=5&hl=en-US&gl=US&ceid=US:en
+- Grah Gochar Saturns Sade Sati will begin in Taurus in 2027 know the challenges and ways to avoid them Sandesh
+  - Publisher: Sandesh
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaDdXcHNSLURieVR3UFE4OWNQUzR2S2JLbFlRUEtxNHM4Z04yWFFZZzM3enZlUl9HcmV3emRTZ3ZvU2xDc255cElCQmFHOG1YREVPUVRhaF9nei1OMlVWcVp4UGwtNmpNUktYcU00eV9BRU9Hc0hQRjRLS3Q4VUkzcWkycjVxZHY1c2Vtb0JSMVd5VV96eERma1ZwYVJTY0ZwWHFKd3BIYW5HWUdyMWM1YUo4X1lSbi1SOU9rellVbWl3dVpUR0lWN2tDOHZsdUFZRGRiNWNXVGZ6ZjZSYlFkSGNSU3I?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNUZWZkhvX1NqQjJacWd4RF9SVjBmT1Z2WlEzS0RKTnBZbHVRTDVaZUFELXkzLWo1TTBHWWQ2N1ZvODJxNHUyTjI4bWtQZmF6YVFSa3lPdTVLNkhZZUdtUk81Y0VPR3pxUzdWWTY5SURILW9ja3FwLVRGU1g3RzJ5cGVlMmR2Sml1SkZZTFNjZnI0a043aWhtbUF6RmhjZjd5Ulc5M1E1dlNQNVlFVjF3M0ZLNnNKM2lwck5PMGhOZ0k2V05OVUVibzlNNWxoemY2MG5LYjNGblNNaG8?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 69 words
+**Estimated narration:** 87 words
 
-HOOK: Here's what happened: Corona Centennial vs. St. John Bosco: Watch California high school football final live from Los Angeles Colis - OregonLive.com.
+HOOK: Here's what happened: Surya Gochar 2026 A big change will happen on October 17 the Sun will open the doors of fate for 4 zodiac signs - Sandesh.
 
 REPORTED DETAILS:
-John Bosco: Watch California high school football final live from Los Angeles Colis OregonLive.com
-John Bosco football live updates: Score, highlights, predictions, analysis FlamboroughToday.com
-John Bosco football live updates: Score, highlights, predictions, analysis Sudbury News
-John Bosco football live updates: Score, highlights, predictions, analysis Northwest Ontario News
+Surya Gochar 2026 A big change will happen on October 17 the Sun will open the doors of fate for 4 zodiac signs Sandesh
+Mercury Transit in Libra 2026: 4 Zodiac Signs Set for Benefits Sandesh
+Watch todays horoscope 07 th august 2026 Rashifal video for daily astrological predictions guidance for all zodiac signs finance and spiritual guidance Sandesh
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in st john bosco football? Here are the reported details. Follow InfoRush for more.
+What happened in રાશિ? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -186,7 +145,7 @@ What happened in st john bosco football? Here are the reported details. Follow I
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 39
+- Topics found: 37
 - Topics attempted: 2
 - Topics skipped: 0
 

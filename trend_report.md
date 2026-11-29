@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-11-28 04:27:05.609191 UTC
+Updated: 2026-11-29 04:28:10.631394 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. గౌతమ్ గంభీర్
-2. श्रेयस अय्यर
-3. salt lake vs vancouver
-4. celtics vs hawks
-5. நயன்தாரா
-6. మార్కెట్
-7. ವಂಚನೆ
-8. suns vs mavericks
-9. चाँदी
-10. ಹೊರಗುತ್ತಿಗೆ
+1. വിമാനം
+2. રાશિ
+3. bbl
+4. donald trump
+5. टोयोटा
+6. bb
+7. doctor doom
+8. ভারতীয় রেল
+9. लोक अदालत
+10. gold reserve
 
 ## United States
-1. tennessee basketball
-2. devon dampier
-3. creighton basketball
-4. heisman odds
-5. de'aaron fox
-6. ut austin football
-7. ryan clark
-8. cedric coward
-9. st john bosco football
-10. st aug vs brother martin
+1. alabama football schedule
+2. what happens if alabama loses today
+3. cfp top 25
+4. kraken game
+5. mike love
+6. if alabama loses today are they out of the playoffs
+7. estadio azteca
+8. millie bobby brown
+9. uw game
+10. evan mcpherson
 
 ## United Kingdom
-1. appeal
-2. bank of england
-3. housing
-4. anfield
-5. lebron james
-6. iphone
-7. trail blazers vs warriors
-8. brad pitt
-9. spurs vs lakers
-10. timberwolves vs grizzlies
+1. prince harry, duke of sussex
+2. i
+3. restaurant
+4. fortnite
+5. xbox game pass
+6. super el niño
+7. the rock
+8. disney
+9. rockets vs 76ers
+10. tv license uk
 
 ## Canada
-1. ilia malinin
-2. oilers game tonight
-3. american airlines
-4. appeal
-5. oilers
-6. ukraine russia news
-7. appletv
-8. landon dupont
-9. 미국 시민권
-10. michelle randolph
+1. westjet cancels flights
+2. mike love
+3. you can see everything streaming
+4. cruise ship
+5. prasidh krishna
+6. stellantis
+7. anthony ferraris
+8. billy evans
+9. isaac howard
+10. amanda seyfried
