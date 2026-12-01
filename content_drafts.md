@@ -1,92 +1,88 @@
 # InfoRush Content Drafts
-Generated: 2026-11-30 04:44:03 UTC
+Generated: 2026-12-01 05:36:14 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: vaikunta dwara darshan tirumala 2026 tickets release date
+## World News: toyota fortuner facelift
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **TTD Vaikunta ekadasi 2026 tickets online booking release date announced; check details here - Moneycontrol.com**
-- Publisher: Moneycontrol.com
-- Published: Fri, 27 Nov 2026 08:41:06 GMT
-- Article: https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRnhNSWhmLXhzRlc2bHdRcjhJNTNXb2NoTzhfMmpSckNxUnZyTkR6TU14TXU1VzlfX3NVRnRTeGltbU1zbzJZMTBBaFVMeEd0b2hLTFFmNWl4M3hKQXh4TDlnN1Q4Q1NValpNVi1GbVRHR0hiTVVHejA3NHE3UU5yVEl6NXFzTERCbkw5WVhsQkVlYVhSbFVxelp1Z2M4VnE1eUJxY3BuR1pEVUdPcXlQYk84WVk0RE4tLUZMWVhTUUhBeHdmcVc5VFRJeVc5clhjaGNMOXZWbWJhWFJTQ2swUVpzYTU?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Next-gen Toyota Fortuner to Reveal Tomorrow: Expected Changes and India Launch Timeline - CarLelo**
+- Publisher: CarLelo
+- Published: Mon, 30 Nov 2026 05:56:54 GMT
+- Article: https://news.google.com/rss/articles/CBMifEFVX3lxTE9hTEthSnJJSEJQUlhILVpTcHgxU19XamN1R2ctemh2S3hRUkRDQXZ5NDVINjM5MHNZeGNUbmNnVnAtUGpfV3oyQ3RXR0FmVnhCdVhkdi0xRXJ2bTVkLU4zWEZiTFYxSU11OTAzUFFfWUZaUGViSE1tYklJSG8?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **TTD to release Srivani and special entry darshan tickets on Nov 28 and 30 - The Times of India**
-- Publisher: The Times of India
-- Published: Sat, 28 Nov 2026 01:19:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYlJTSmhlSzhtc2VzR0ZJX0UyeVhENXhxYVdQcXI0Y3hjLXJQaEtBRTdfRmpRLWJaeDF0Z1RqYkc3ZVBLNVVHQ0s0ZkY4M1ZlaEVzQ3ExcGZpTkRHaURTZkY4V0YzamlmcUNHb0NRSmxCNVRDeW5TTkNZeUp0RDhIN3J6RTIwNWh2bHdHTzZzZFNoRzBXdV84X2hrTzBzYnBuaHVVQjlrVEFLMzZSZzFqSzc2dGUyVFhYWHBOS2t1R1QwSzhRV2k1ZG51VXJuTmw2VGNyU25kbVVyNXh3bUFBSHFnWEJFUdIB6wFBVV95cUxPclVGN2F5OW1qUEk0TGFQb1ZGeWlaelBxUUlCM3lESFVQUnlwdzlYb2g2MHdBYWsyM0Q5aUlJTThmNm83SHMycVExYUdOb2hfNUg5RVZMQnM0WVRwTUtOWlp0dGNCTkZDSTBYcmR5ZFRYZFdJWktjekdyZjlkOFR0eUhFaExuN0JFSUJTTzdFT3lmbEhrUDhYcEJLeXZqeWZyOXgyYnowNS1yaWI1bVE2QURQZ1lLNVpPSnRndm5ZTFVBRlRnQUFtUDNYejQ5LWZsbjNXYy1qNHhyLVFWYWZPM1gzUUhZQjBnMXQw?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Toyota Fortuner Images (2026) - Interior, Exterior & Photo Gallery - Autocar India**
+- Publisher: Autocar India
+- Published: Fri, 27 Nov 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hR1Q4T0R1MmtZV2g1VUR3aG01SFI5ZEc2MUtQTWFTNnVTUW53WEo2LUpIU3pwdXVSc2gxcTBUUkZwNnFRdXR3eXgtdDlGYy11MGtydlBOMFRmT3B5cUtqV1lCNmFFZWs?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Tirumala Vaikunta Ekadasi 2026: 10 Days Darshan Details & Tickets online booking tirupati ttd news - YouTube**
-- Publisher: YouTube
-- Published: Wed, 11 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiQkFVX3lxTE9WcXZUWkxUY3RNV1FtX2c0NlE0dWZGam9Fb2JIVk4xY3VHNXdnTVdhTjFGbktsYVhUdkVRZXpqS3htQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **Toyota Fortuner Facelift Sheds Camouflage - CarWale**
+- Publisher: CarWale
+- Published: Sat, 14 Nov 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMie0FVX3lxTE1YQkVXMEtLd2I3TlJEclg3U1NESDhvdzYzLVUxR0p3eG9aNm1YN2ltcW1jeTFSX21IMDN1WUVtMXkzeU1qUV9tRGlFSWdqWFQySkxBZUFGbTJjTWI2TFVGWFBReV9iSWJaM1l5YlhOeGVQbnpPTHNCX2cyVQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **TTD ISSUES Rs.300 DARSHAN TICKETS FOR VAIKUNTHA EKADASI - TTD News**
-- Publisher: TTD News
-- Published: Wed, 07 Jan 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUh3clBISkpaVzM5MEVXMmg3VGJRNTdkQllUOXVFNjhoQXdvaWp0cVBldTFBbUY0VHlRUFFscUFBVWQ3QkJ5V0FnRENGOUFDcklxd1ppM3VkZGYwcG9wNG1MaVFaSTJTTFVhUldlMWtnR1Z3Y0M1cFViRG5mV1Njdmp3S2VjOFJjU1E?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **New Toyota Fortuner India Launch Soon: Check Our Rendered Pics - CarDekho**
+- Publisher: CarDekho
+- Published: Thu, 22 Oct 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3hqZjZYS1B4N0lqRGduSlpoYnhFY2NsOU5nTmdRUlNDUHU5bEFGOWd1Szdpd2RQRzNOV1pNNDIxZ3c2ZVZpMHRWZnNyVkFNV191Q016SzE3YkkxVTV6dmR3M0JqMWNwSFlXQW5qTjRxOHhQWXA5RHBwelFVOFdRaHozNDFmeW1mZlRnQjRlR0xVbENtbE52VGZUNENUQ01PUlhkTjBwVXFqVVl3VmfSAbYBQVVfeXFMTzBqVnZlcThDT2NVMzJWTmJuRmt4MWhtb2dtbGlONVBhWUJxdkh4bHVsR2Vpdjg3cXpnemFMa1dZMGJMaHNlLTRyQkNoZ1N6WGI2WmJhckZXdk5mTE5xWnlKeTFYTjZPS3ZvSThuUlR1QjlFUXVLcHRRdWdUTXFGQlpERVZWN0RXU3hfek9yYkV3VnBkMWlUNmhxQ0pUY1ZBdlZyWlpJRlJBemlUTW1DbU5sb3dYMlE?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **Vaikunta Dwara Darshan in Tirumala: 1.76 lakh devotees selected in ‘e-dip’ - The Hindu**
-- Publisher: The Hindu
-- Published: Tue, 02 Dec 2025 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSWpJVVE5WDVzVVJqQ0Z2Y2o4UktBTDUtSDBtaEZwaEFHN0dmQzJwYmNOT0tiMFp4S3ZwOEdSamNXMmZZZTRYbnZvSmk4ekxRdExOaWJacHdSeFR6ZlpScURKbnNnV0t1dWZLdWhRSW5wZkoxaXdzY3VRY01QRVpMaGxhV2tDVDMtTkNaNEQ4NGpCNWFZc3R6b3JCLWd1dmlYSmVEcWFGZGZvemZnd29GbG5yM0d5aEZscXMzMzVwVWlFeHVIU2Z0Nm5KWFR5UHFwZi1GTFZ0by1iYk430gHjAUFVX3lxTFA5eFhnRk1pQUVuNk5vQmhEb1RCX2FvaTNOYmlVb2stemF1VXlLb0RfRlZwUFc1TE9rWVN3SFl6Y0luM3lydW1GRjU1QXd2NzQtQm83TWlqckNVSExqQ3ZJTXdOYXlaYnh6bHdQWmN1T1JWOXZqY2NaaGpWMjAzbm1XampCSTVDSFh0TTBkUTl1dmZLcGVfcjU1QVA3SDJzeS1pWUJTX2MyRFlNVzY2RHhQMy1pdWhnYzNNODYxX2pWS09SQnhBM04xOE9uX2Q1S0V6NGMxMG01RHJzQm9DdVRWYW9N?oc=5&hl=en-US&gl=US&ceid=US:en
+5. **5+ New Car Launches Happening In December 2026 - Toyota To VW - Gaadiwaadi.com**
+- Publisher: Gaadiwaadi.com
+- Published: Tue, 01 Dec 2026 00:59:24 GMT
+- Article: https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHp6M1ZCTUNTNS1qRm9ZbUhmTllDMS1mTnR0clRlMnBTbm9zTXVKOWRESnBQWDE1am1ibXlEZ1ZoNmhOR1VrbVE3cXZhYkZsM3ZxODJMY2hrby1SaWRTTTBfczJXcjlXdThZZkVKUzZzR3p1RDlOVThySmQ2N2NTemhhTGxHRVpRa1HSAYoBQVVfeXFMT3h6ejNWQk1DUzUtakZvWW1IZk5ZQzEtZk50dHJUZTJwU25vc011SjlkREpwUFgxNWptYm15RGdWaDZoTkdVa21RN3F2YWJGbDN2cTgyTGNoa28tUmlkU00wX3MyV3I5V3U4WWZFSlM2c0d6dUQ5TlU4ckpkNjdjU3poYUxsR0VaUWtR?oc=5&hl=en-US&gl=US&ceid=US:en
 
-6. **Tirumala ‘Vaikunta Dwaram’ to be open for 10 days this year - The Times of India**
-- Publisher: The Times of India
-- Published: Wed, 19 Nov 2025 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWHBrdUFyT3BURjAxUUY0VWVlRWNtcV9QSld5cVZBVW5XNXhsdjRwelNkNGVob3RBQVdtUExLbWRqOFFBYWdPQUIxVnI1THRwZ1p1MUdodDBjUUhOTUdHYjhvQWloTlB0MzJlWEJxOEhITjhkOW1mRzYxRmN6ZGU5dmlJbERIRkdFWVlqS3Q3bmZkZXVmVk9LbHY5dUNLSmN0S3J6WXI0eU5QeDY1VXNpdm9MR1pOZVNpRE41Ui1Va200NU9LM2FocmtaNUYtMmhj0gHWAUFVX3lxTE14M09kZnNLeTI2dVB2M3NHNDYyTGhremJ0bi1aV3JEdHg4cnRmVEwzSU4zMUJfLXVUcVJDbEFUS2NGSFNZTER1ZGk2UDV1bXlHaEo2S2I5YTMyMmhiaTVIVS0xaHJPOTZIcFNoWkx5RFdVTHdUMHJSaWpaNk5hV2FhMzdfRGZZUk1yYURtZUlPVVFrcW45aWd4UDhGb1lmdDVOOEdLRHpGVXdYSERnT2NwcUlVTGxtT3lnc2JrYm5UX0F1MEtSTUZ2RXZTYUVENjFXREtPTGc?oc=5
+6. **Next-Gen vs Current Toyota Fortuner: What Could Change - CarLelo**
+- Publisher: CarLelo
+- Published: Fri, 27 Nov 2026 07:40:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2YxX0xFLS1XMnF4c3hRNW5Mb3hOcDJ0aDdCS0hrbzBVYk1wWGVGU2lYQ2VoYlRjSGdVOFJEY1ZZa1BfZEt2cUtaN3FPLUJ2TkRPUlNKc3NTcXd4VF9GWDB4R0J0WEZTakpUNUgzWmh3TW5fdFNvY1kzSnlEOHlMQkZ5b2JNLVZabnc?oc=5
 
-7. **Vaikunta Dwara Darshan Bookings To Begin Today - Deccan Chronicle**
-- Publisher: Deccan Chronicle
-- Published: Fri, 27 Nov 2026 17:15:56 GMT
-- Article: https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUlGTV9WYzBiemVPTXc4Tzk4cGtCWlpXbEx1aXJyclpMNEZyRzI5SlFObF9MQTF4RnVqVlhjajJlekh1S2JpM3IzN2NEUm1veUNiYkdvTTdXcXdPZGFIVE84MzRFNTFvNU9rdW41QVFwR3NpLVRoUFZiQmF3WDBXVlIzU1d5MzJxR0lVOGlJN0xxSzJfdUhJN2xrbk1yTzlldDA4aVBKaXVrSkJXbzZYWVdXQ2ZSSFkzRm1hUGdn0gG-AUFVX3lxTE95SUZNX1ZjMGJ6ZU9NdzhPOThwa0JaWldsTHVpcnJyWkw0RnJHMjlKUU5sX0xBMXhGdWpWWGNqMmV6SHVLYmkzcjM3Y0RSbW95Q2JiR29NN1dxd09kYUhUTzgzNEU1MW81T2t1bjVBUXBHc2ktVGhQVmJCYXdYMFdWUjNTV3kzMnFHSVU4aUk3THFLMl91SEk3bGtuTXJPOWV0MDhpUEppdWtKQldvNlhZV1dDZlJIWTNGbWFQZ2c?oc=5
+7. **Next-Gen Toyota Fortuner Spied: What the Pictures Reveal - NDTV**
+- Publisher: NDTV
+- Published: Sun, 15 Nov 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0NpT281aV8wOEs3Q0F1NGE3amZ1ZzN1ZWJiTjRGeWdkR2VEOE5feVk4eWc3d0Y4V3A4cm9pYnJYUDlxanoySmpscEZWTE5MV3ExbEhTQl9reUJicmdFTEp4aWZKTG94TUt6ZE5xcnMxTFREQUFqQ1UyeEU4MjhtdVZEYmhNdHVkQkNEN213X0F6Y3Zz0gGcAUFVX3lxTE9jQmUtbVZ4eEN1Qmx5bW5SbXczZno5VlNUR2F3VmN6UGNVTXRBTHFWWjlOTTZLNWQyazVNa2RMUnBXQS1ZaEt2VzFfQWxONjNrZG12UnNxeEVJTjFSd0pET1E4SV9GRlp4R0NSVVZNZkZhOW12ckxjNzdkbVZjWmZQWkxWcTQ2TlpmWFJhU3lsbDFxMFQtOGMtdTR2bQ?oc=5
 
-8. **TTD Vaikunta Ekadasi 2026 tickets Release Date Announced; Check Online Booking Details here - Moneycontrol.com**
-- Publisher: Moneycontrol.com
-- Published: Tue, 18 Nov 2025 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi5AFBVV95cUxONUpJU0hTVzZ2aElYYjJ0cHcwZEZGaUVGSEtFbWdxOUZDN0FRMEdHY0JNZUdXd2tTVXhuclQ4Nm9JMThDRjJxX0JFNThrRlFIMlhfZkVUOVpDdWFDNFBUbnlnMzhMcURmZnd3aXdVSFFHMFpFd3FsZnE1cE1WYTgzNzJiOEJiRUM3N0NjVzg0dHVHdFRvWnV0Sjc0cGd1VGJ3XzZEMVp4cGdzaktNTlBtYUNBbG92Z0FvUlRZOGUzZUNZenl6a2tONG95alE1QkloUGc5RE1mT2Fiek9LWnNjMkJJTWHSAeoBQVVfeXFMTlp6VVhtdUo3TFNRUFEybGl3NTRtMWtBZ3RFdm44TnNVUmVVMkVuRTNCemQ3MUhIQlhCRnlQTW9oQWE0TXY4MXRudTBXWnZDNEk3WV9waWpCeDZQTWMtNEJMUTFhQ2xTQjFWZ3IxdXdjYi1ROUszM3A0SU82dkFFWTA1b093M2wxaFF4RzNVTmg0U1JvaVc1RzgwNjQtd2tHOVRaUVBNOHJPbmZzV1pNWFJGSDE3MDJmYnFiYVBXd1BtdTZLVnFXYXlDYmIwSTUxa0FnNks4X2IyaDdMNUJ2QWVxYzNoYWN0SGdR?oc=5
+8. **New Toyota Fortuner global debut on December 01 - Team-BHP**
+- Publisher: Team-BHP
+- Published: Thu, 22 Oct 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMif0FVX3lxTFAwbUVHbHZKNElCcENGRl9jM241QU0xUHBGVGJNakNhck9GY1o1Z0x5VVFpYUlpVjZGLUJ3bHVqcnZTSktFSlNYZzlXNE1lcVZKMzRBeWFhN0I3TzhxRTNJTGNhbFVFZTJTemRmQVJReWw5R0ZLTTZjbk1wbThhUFHSAYQBQVVfeXFMT3NFbjdWeVlEOWtLay1aVUZGczNzT1NmZlRoSjFWOU5mRFNCV2ZDNGM2SVlmQ2huTEFUVlV5WkZZLXBjdlJrcUdjTDYxQWtFbWlzek94ZGtrbTBlM2VsbC1Zd1VJWnoyRGZKMWl3ZFIybHNIT0FPM2lLNzh0ZjNzSlZOcnl1?oc=5
 
 ### Extracted information
-- TTD Vaikunta ekadasi 2026 tickets online booking release date announced; check details here Moneycontrol.com
-  - Publisher: Moneycontrol.com
+- Next-gen Toyota Fortuner to Reveal Tomorrow: Expected Changes and India Launch Timeline CarLelo
+  - Publisher: CarLelo
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRnhNSWhmLXhzRlc2bHdRcjhJNTNXb2NoTzhfMmpSckNxUnZyTkR6TU14TXU1VzlfX3NVRnRTeGltbU1zbzJZMTBBaFVMeEd0b2hLTFFmNWl4M3hKQXh4TDlnN1Q4Q1NValpNVi1GbVRHR0hiTVVHejA3NHE3UU5yVEl6NXFzTERCbkw5WVhsQkVlYVhSbFVxelp1Z2M4VnE1eUJxY3BuR1pEVUdPcXlQYk84WVk0RE4tLUZMWVhTUUhBeHdmcVc5VFRJeVc5clhjaGNMOXZWbWJhWFJTQ2swUVpzYTU?oc=5&hl=en-US&gl=US&ceid=US:en
-- TTD to release Srivani and special entry darshan tickets on Nov 28 and 30 The Times of India
-  - Publisher: The Times of India
+  - Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE9hTEthSnJJSEJQUlhILVpTcHgxU19XamN1R2ctemh2S3hRUkRDQXZ5NDVINjM5MHNZeGNUbmNnVnAtUGpfV3oyQ3RXR0FmVnhCdVhkdi0xRXJ2bTVkLU4zWEZiTFYxSU11OTAzUFFfWUZaUGViSE1tYklJSG8?oc=5&hl=en-US&gl=US&ceid=US:en
+- Toyota Fortuner Images (2026) - Interior, Exterior & Photo Gallery Autocar India
+  - Publisher: Autocar India
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYlJTSmhlSzhtc2VzR0ZJX0UyeVhENXhxYVdQcXI0Y3hjLXJQaEtBRTdfRmpRLWJaeDF0Z1RqYkc3ZVBLNVVHQ0s0ZkY4M1ZlaEVzQ3ExcGZpTkRHaURTZkY4V0YzamlmcUNHb0NRSmxCNVRDeW5TTkNZeUp0RDhIN3J6RTIwNWh2bHdHTzZzZFNoRzBXdV84X2hrTzBzYnBuaHVVQjlrVEFLMzZSZzFqSzc2dGUyVFhYWHBOS2t1R1QwSzhRV2k1ZG51VXJuTmw2VGNyU25kbVVyNXh3bUFBSHFnWEJFUdIB6wFBVV95cUxPclVGN2F5OW1qUEk0TGFQb1ZGeWlaelBxUUlCM3lESFVQUnlwdzlYb2g2MHdBYWsyM0Q5aUlJTThmNm83SHMycVExYUdOb2hfNUg5RVZMQnM0WVRwTUtOWlp0dGNCTkZDSTBYcmR5ZFRYZFdJWktjekdyZjlkOFR0eUhFaExuN0JFSUJTTzdFT3lmbEhrUDhYcEJLeXZqeWZyOXgyYnowNS1yaWI1bVE2QURQZ1lLNVpPSnRndm5ZTFVBRlRnQUFtUDNYejQ5LWZsbjNXYy1qNHhyLVFWYWZPM1gzUUhZQjBnMXQw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Tirumala Vaikunta Ekadasi 2026: 10 Days Darshan Details & Tickets online booking tirupati ttd news YouTube
-  - Publisher: YouTube
+  - Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hR1Q4T0R1MmtZV2g1VUR3aG01SFI5ZEc2MUtQTWFTNnVTUW53WEo2LUpIU3pwdXVSc2gxcTBUUkZwNnFRdXR3eXgtdDlGYy11MGtydlBOMFRmT3B5cUtqV1lCNmFFZWs?oc=5&hl=en-US&gl=US&ceid=US:en
+- New Toyota Fortuner India Launch Soon: Check Our Rendered Pics CarDekho
+  - Publisher: CarDekho
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiQkFVX3lxTE9WcXZUWkxUY3RNV1FtX2c0NlE0dWZGam9Fb2JIVk4xY3VHNXdnTVdhTjFGbktsYVhUdkVRZXpqS3htQQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- TTD ISSUES Rs.300 DARSHAN TICKETS FOR VAIKUNTHA EKADASI TTD News
-  - Publisher: TTD News
+  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3hqZjZYS1B4N0lqRGduSlpoYnhFY2NsOU5nTmdRUlNDUHU5bEFGOWd1Szdpd2RQRzNOV1pNNDIxZ3c2ZVZpMHRWZnNyVkFNV191Q016SzE3YkkxVTV6dmR3M0JqMWNwSFlXQW5qTjRxOHhQWXA5RHBwelFVOFdRaHozNDFmeW1mZlRnQjRlR0xVbENtbE52VGZUNENUQ01PUlhkTjBwVXFqVVl3VmfSAbYBQVVfeXFMTzBqVnZlcThDT2NVMzJWTmJuRmt4MWhtb2dtbGlONVBhWUJxdkh4bHVsR2Vpdjg3cXpnemFMa1dZMGJMaHNlLTRyQkNoZ1N6WGI2WmJhckZXdk5mTE5xWnlKeTFYTjZPS3ZvSThuUlR1QjlFUXVLcHRRdWdUTXFGQlpERVZWN0RXU3hfek9yYkV3VnBkMWlUNmhxQ0pUY1ZBdlZyWlpJRlJBemlUTW1DbU5sb3dYMlE?oc=5&hl=en-US&gl=US&ceid=US:en
+- 5+ New Car Launches Happening In December 2026 - Toyota To VW Gaadiwaadi.com
+  - Publisher: Gaadiwaadi.com
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUh3clBISkpaVzM5MEVXMmg3VGJRNTdkQllUOXVFNjhoQXdvaWp0cVBldTFBbUY0VHlRUFFscUFBVWQ3QkJ5V0FnRENGOUFDcklxd1ppM3VkZGYwcG9wNG1MaVFaSTJTTFVhUldlMWtnR1Z3Y0M1cFViRG5mV1Njdmp3S2VjOFJjU1E?oc=5&hl=en-US&gl=US&ceid=US:en
-- Vaikunta Dwara Darshan in Tirumala: 1.76 lakh devotees selected in ‘e-dip’ The Hindu
-  - Publisher: The Hindu
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSWpJVVE5WDVzVVJqQ0Z2Y2o4UktBTDUtSDBtaEZwaEFHN0dmQzJwYmNOT0tiMFp4S3ZwOEdSamNXMmZZZTRYbnZvSmk4ekxRdExOaWJacHdSeFR6ZlpScURKbnNnV0t1dWZLdWhRSW5wZkoxaXdzY3VRY01QRVpMaGxhV2tDVDMtTkNaNEQ4NGpCNWFZc3R6b3JCLWd1dmlYSmVEcWFGZGZvemZnd29GbG5yM0d5aEZscXMzMzVwVWlFeHVIU2Z0Nm5KWFR5UHFwZi1GTFZ0by1iYk430gHjAUFVX3lxTFA5eFhnRk1pQUVuNk5vQmhEb1RCX2FvaTNOYmlVb2stemF1VXlLb0RfRlZwUFc1TE9rWVN3SFl6Y0luM3lydW1GRjU1QXd2NzQtQm83TWlqckNVSExqQ3ZJTXdOYXlaYnh6bHdQWmN1T1JWOXZqY2NaaGpWMjAzbm1XampCSTVDSFh0TTBkUTl1dmZLcGVfcjU1QVA3SDJzeS1pWUJTX2MyRFlNVzY2RHhQMy1pdWhnYzNNODYxX2pWS09SQnhBM04xOE9uX2Q1S0V6NGMxMG01RHJzQm9DdVRWYW9N?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHp6M1ZCTUNTNS1qRm9ZbUhmTllDMS1mTnR0clRlMnBTbm9zTXVKOWRESnBQWDE1am1ibXlEZ1ZoNmhOR1VrbVE3cXZhYkZsM3ZxODJMY2hrby1SaWRTTTBfczJXcjlXdThZZkVKUzZzR3p1RDlOVThySmQ2N2NTemhhTGxHRVpRa1HSAYoBQVVfeXFMT3h6ejNWQk1DUzUtakZvWW1IZk5ZQzEtZk50dHJUZTJwU25vc011SjlkREpwUFgxNWptYm15RGdWaDZoTkdVa21RN3F2YWJGbDN2cTgyTGNoa28tUmlkU00wX3MyV3I5V3U4WWZFSlM2c0d6dUQ5TlU4ckpkNjdjU3poYUxsR0VaUWtR?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 76 words
+**Estimated narration:** 66 words
 
-HOOK: Here's what happened: TTD Vaikunta ekadasi 2026 tickets online booking release date announced; check details here - Moneycontrol.com.
+HOOK: Here's what happened: Next-gen Toyota Fortuner to Reveal Tomorrow: Expected Changes and India Launch Timeline - CarLelo.
 
 REPORTED DETAILS:
-TTD Vaikunta ekadasi 2026 tickets online booking release date announced; check details here Moneycontrol.com
-TTD to release Srivani and special entry darshan tickets on Nov 28 and 30 The Times of India
-Tirumala Vaikunta Ekadasi 2026: 10 Days Darshan Details & Tickets online booking tirupati ttd news YouTube
-TTD ISSUES Rs.300 DARSHAN TICKETS FOR VAIKUNTHA EKADASI TTD News
+Next-gen Toyota Fortuner to Reveal Tomorrow: Expected Changes and India Launch Timeline CarLelo
+Toyota Fortuner Images (2026) - Interior, Exterior & Photo Gallery Autocar India
+New Toyota Fortuner India Launch Soon: Check Our Rendered Pics CarDekho
+5+ New Car Launches Happening In December 2026 - Toyota To VW Gaadiwaadi.com
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in vaikunta dwara darshan tirumala 2026 tickets release date? Here are the reported details. Follow InfoRush for more.
+What happened in toyota fortuner facelift? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -103,55 +99,89 @@ What happened in vaikunta dwara darshan tirumala 2026 tickets release date? Here
 
 ---
 
-## World News: इराक
+## World News: encube ethicals ipo
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Tankers hit in Strait of Hormuz as drone raises alarm at Iraq gas field - Al Jazeera**
-- Publisher: Al Jazeera
-- Published: Tue, 17 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiswFBVV95cUxQSWFGd3ktYlF2emZzeXI2bTVaemZMNW1WRl9meXBBVHJIWkgxVGh6Vml3RGkxS0lJeWtaNXhfQmQzN21IZnJVZ0FEcUZZb0dkenJOdk9tZjRoNkNUalJQdXpXaVhhZkp4MVF2Mkx5RE5LVlI4TmI2ZWpPM3ozTURQMVQ1ZjhocjZWUTh4YS16N1ItMmR5NmFJZm9ZZkZIOV9TdkdtdzhVRExMc0xkZGhRMnpDNNIBuAFBVV95cUxQNm5ZRWY1TnA3YjlNWkpRemlWX184cFFZdlBwMzROcFVpY2VFaVZIaTAzMERONmF5U1ZRT1hDeHNTWk94dk1qWXk5ZzM0c2dPdjhFRWxKc3pfTlUwcWtzZ3UzcnE0dktxSjBrX0JJSDdMV1h2cXJSc1hEYURDNDNBRVZ1dmtJNGpUVzlGQ0h3RlAya3hVSFVoanhZLWxZRS16eDYydW9uNXVWbWFnSHREZWJyMXlUazdP?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **All You Need to Know About Encube Ethicals IPO - HDFC Sky**
+- Publisher: HDFC Sky
+- Published: Mon, 30 Nov 2026 13:30:31 GMT
+- Article: https://news.google.com/rss/articles/CBMihwFBVV95cUxPUndydi1zdjROcXlGMFhzVkNqQUdaMDBlTXpoMElWeThjN3lNZnRZaWQ3NDMtX3lzOEhLd2FpWFBoWGtnZUZmSDRZbWJVY3pQc3BXVmJrZjNHc2Fac1kzU3F2WmhFRm1zU19zZzJRZW1nNEJGc1A1RTNxQkc4UnZIeHc4am1naHc?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Iraq's Khor Mor gas field halted after drone attack, operator says - Reuters**
-- Publisher: Reuters
-- Published: Mon, 09 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjc4dFNBUmN3UHp3Uk5FLUhNOElWeTVLRDNzSHZsSTAyUWZ4elN0eHdYUVJ5MDZBb0Y3MDNaNzlWbTRHMnctUFY5dGdNWWtKUnZTdHRPeXl1UUhlUE9mdTU0d2ZWTk9Hak9HaHVXaVBJQ3BoVXdfZnFxelF2aUc1MEV1U0JFQ1lDQ0s3RXhtRnk2dmoxZ2h4a3FRazE4Y3VpbGlDYW1zdE1DcDYxU3R4aE9zOWxkdTNuRVFxMzRlTDEtMDNHRmpr?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Encube Ethicals IPO to Open on 3 December with ₹2,830 Crore Offer; Check Price Band, Lot Size and Key Dates - Kotak Neo**
+- Publisher: Kotak Neo
+- Published: Mon, 30 Nov 2026 05:35:08 GMT
+- Article: https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXRFV1U1dENGYTFJVlJCWVBlMlltVi16UGJTV2JuYlRBN0dxRVRWakJUS0N4X3JDTkZqOHdKRW02cktRRWR3eldRVFJZd2hNa3JrOXFVc2RMbldzc1BSSkNVYUYtNURIbjF5NkRNcWtjN0JObXFDRkhMS0hYNmg1dU5jSFMydTBvbDdoYWdvcy11M3c4M3hqVVRZMWplV0RLMmtLWGxyX2xFVEZYS3c?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Iraq Has Reached Understandings With US To Allow Oil Exports Through Hormuz - gCaptain**
-- Publisher: gCaptain
-- Published: Sun, 08 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMingFBVV95cUxOQlJwZW9qVWozVExBTWZZa0JEVTNvQ3cycjJ2TjA0VUExNWZsSkcxeFBpTjRReWFqbklWQ3F0MGYxNU9rcGtMeDZLa3VxeGoyQWFzamtPbHRqaXRTSmV3b1FRWF90TUVZS21PUmFZQWRZREYtZUx4WThvb19sT1BPdkNYSFBiWTNfdVVmUk5RNXFtYjctOThkZWVDdTliZw?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **Encube Ethicals Limited has Rs 2,830 crores IPO - The Financial World**
+- Publisher: The Financial World
+- Published: Tue, 01 Dec 2026 04:18:45 GMT
+- Article: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWW5YQk4wMVFORHV5M1hTMUdHTmlBaUFiZkVNZS1tUmpYU2ZNOE9JSE5KQ2pWUzFHV05vSW8tOVN6WE9JWVJ1eFBuTW1tMy1OQndNR0w5WWcwOHZUa1VVRUxhazNkRWgxaVhvZkIyekZnVHBwWWJwWUtwWml6NnlUWGt3ZzB6Sklh?oc=5&hl=en-US&gl=US&ceid=US:en
+
+4. **Encube Ethicals IPO: ₹2,830.79 Crore Offer for Sale Opens on December 3, 2026 - Multibagg AI**
+- Publisher: Multibagg AI
+- Published: Mon, 30 Nov 2026 13:32:18 GMT
+- Article: https://news.google.com/rss/articles/CBMiowFBVV95cUxPWVhCOEMybGpzcGRJc0RyWDNLbzVMc0NKN2dZMVZHQzBOS2FGZ2ZEVzMxd1E0cWNXaHRQRnV2Z0ZnVlZwTWZmeDFPSVpYMkdEalN5cFV3M0o0ZDdwR1BxTjZJaGdoYTJNbGVYbVpfYmNNaUFkN01lWWFJRHZINEtjamtGTm9LUHVpSHRDRjNkLW9aZ1V0dElISllFVHJjbFB6YW5F?oc=5&hl=en-US&gl=US&ceid=US:en
+
+5. **Encube Ethicals IPO GMP Today with Trend - IPO Watch**
+- Publisher: IPO Watch
+- Published: Tue, 01 Dec 2026 03:52:22 GMT
+- Article: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Tc1lMd1EzeV9lTWZiTm54Z192cnNuN2pIS3BGSVlXZ2hoMW42NmlpTE5DM1pLNlFTN0tJTjBNeFdaZE1zdm5qZnRDdmR4WjFaR05ya3JWUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+
+6. **EnCube Ethicals To Enter The Stock Market With IPO Opening On December 3. - TRIPURA STAR NEWS**
+- Publisher: TRIPURA STAR NEWS
+- Published: Mon, 30 Nov 2026 18:33:04 GMT
+- Article: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFhOTy13WVEwNThfd1FOZ3Fra2dTbUs3cWd2bjktWTF6QmVsbkNWbWk4TE5GTUFSMm9zTl9DLVM4aXhRTmFMQ1RBVTJYNmpTR2VGNmNIeTlsZVRLSk9NMUVRaDdqRWk0eWwyT2RLMGxpbGk5eUhfLXdBbU1ndXlPMkFtNWZSNGd1S3RHbWlJWTdNUHJuQzNsd09yaFZWZHVXblpkQUs5V3I?oc=5
+
+7. **Encube Ethicals Limited’s Initial Public Offering to Open on December 3, 2026 - Metro Vaartha**
+- Publisher: Metro Vaartha
+- Published: Tue, 01 Dec 2026 03:08:41 GMT
+- Article: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1Jaa3Z4S1h6S0hCcmRsOTE2ckxxV3dnR0ZNSFlIc3BVYm1Ybl81RGJUWDFrWXEtb1NvcUQ4MjBhZHpDeWZJb0VyUlhFcEkxWHdEakdmcWlnVUtCb2NGMmNEaWl4QmZpT0syb0R4TjB5TkxpZ1hmNk9udFl5b0FBTjBaaEhzcVp2eVRmX3FBbkFFUllNNE5KdVhPWmlsSE5yRGY1b0EtNHZ0N1l6V0hrdVppeEx6aHpxTDllV2pyM0HSAc4BQVVfeXFMUHVjVEhJWEtweHdIRHpjVHBGa1NBNXdfYUdReW1EQmxpckdhTnFWYmQ4a1pBRTlMXzA3X19GRFNIVmVRT3FsdC1xX2VScTAyZkFMb2hCSlZneV9MTG9uVmhFZkV4U2lrWEdfcUI4SEUzajBMWlJxWGlUUzFjX3p2QVoxMzg4Q0N2Q0lvWnFjRTNUSTZ3SmdZdUVILW1wUXFrMmRfakQ5VzJiX1ppWmswWncwal91Z0NnOVBvckozeVlnZmk4dmROWDJnLXZ2X1E?oc=5
+
+8. **Encube Ethicals' ₹2,830 crore IPO opens Dec 3: Check price band, lot size and key dates - Upstox**
+- Publisher: Upstox
+- Published: Mon, 30 Nov 2026 03:47:23 GMT
+- Article: https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTl9CRVFFY2w4ZEtqRzJiTmhBQXpMNjdldF9qV0g5YTl1ajhfcTdGYkdwUnJLYUJfNFh3Y0t0SVI1QldBSEdWQ2lpdnJXOEVfV3pxYVRmOGFiaW1raF9tLWotUVg3RnVFcDY4Rk1VendiNklkd3lsSTB0UHpkZk93amlpNmVxdmxxWVRMcHpUZmduNDdfenFtZ0ZCMVcwSUpuaU5iLUdIYzJnVDhYZ1BEMzRUWU9qUldKTDVnZk9oTjE1NVlpQURiaGpObGg1UFNiS3k2V3Bn?oc=5
 
 ### Extracted information
-- Tankers hit in Strait of Hormuz as drone raises alarm at Iraq gas field Al Jazeera
-  - Publisher: Al Jazeera
+- All You Need to Know About Encube Ethicals IPO HDFC Sky
+  - Publisher: HDFC Sky
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQSWFGd3ktYlF2emZzeXI2bTVaemZMNW1WRl9meXBBVHJIWkgxVGh6Vml3RGkxS0lJeWtaNXhfQmQzN21IZnJVZ0FEcUZZb0dkenJOdk9tZjRoNkNUalJQdXpXaVhhZkp4MVF2Mkx5RE5LVlI4TmI2ZWpPM3ozTURQMVQ1ZjhocjZWUTh4YS16N1ItMmR5NmFJZm9ZZkZIOV9TdkdtdzhVRExMc0xkZGhRMnpDNNIBuAFBVV95cUxQNm5ZRWY1TnA3YjlNWkpRemlWX184cFFZdlBwMzROcFVpY2VFaVZIaTAzMERONmF5U1ZRT1hDeHNTWk94dk1qWXk5ZzM0c2dPdjhFRWxKc3pfTlUwcWtzZ3UzcnE0dktxSjBrX0JJSDdMV1h2cXJSc1hEYURDNDNBRVZ1dmtJNGpUVzlGQ0h3RlAya3hVSFVoanhZLWxZRS16eDYydW9uNXVWbWFnSHREZWJyMXlUazdP?oc=5&hl=en-US&gl=US&ceid=US:en
-- Iraq's Khor Mor gas field halted after drone attack, operator says Reuters
-  - Publisher: Reuters
+  - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxPUndydi1zdjROcXlGMFhzVkNqQUdaMDBlTXpoMElWeThjN3lNZnRZaWQ3NDMtX3lzOEhLd2FpWFBoWGtnZUZmSDRZbWJVY3pQc3BXVmJrZjNHc2Fac1kzU3F2WmhFRm1zU19zZzJRZW1nNEJGc1A1RTNxQkc4UnZIeHc4am1naHc?oc=5&hl=en-US&gl=US&ceid=US:en
+- Encube Ethicals IPO to Open on 3 December with ₹2,830 Crore Offer; Check Price Band, Lot Size and Key Dates Kotak Neo
+  - Publisher: Kotak Neo
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjc4dFNBUmN3UHp3Uk5FLUhNOElWeTVLRDNzSHZsSTAyUWZ4elN0eHdYUVJ5MDZBb0Y3MDNaNzlWbTRHMnctUFY5dGdNWWtKUnZTdHRPeXl1UUhlUE9mdTU0d2ZWTk9Hak9HaHVXaVBJQ3BoVXdfZnFxelF2aUc1MEV1U0JFQ1lDQ0s3RXhtRnk2dmoxZ2h4a3FRazE4Y3VpbGlDYW1zdE1DcDYxU3R4aE9zOWxkdTNuRVFxMzRlTDEtMDNHRmpr?oc=5&hl=en-US&gl=US&ceid=US:en
-- Iraq Has Reached Understandings With US To Allow Oil Exports Through Hormuz gCaptain
-  - Publisher: gCaptain
+  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXRFV1U1dENGYTFJVlJCWVBlMlltVi16UGJTV2JuYlRBN0dxRVRWakJUS0N4X3JDTkZqOHdKRW02cktRRWR3eldRVFJZd2hNa3JrOXFVc2RMbldzc1BSSkNVYUYtNURIbjF5NkRNcWtjN0JObXFDRkhMS0hYNmg1dU5jSFMydTBvbDdoYWdvcy11M3c4M3hqVVRZMWplV0RLMmtLWGxyX2xFVEZYS3c?oc=5&hl=en-US&gl=US&ceid=US:en
+- Encube Ethicals Limited has Rs 2,830 crores IPO The Financial World
+  - Publisher: The Financial World
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOQlJwZW9qVWozVExBTWZZa0JEVTNvQ3cycjJ2TjA0VUExNWZsSkcxeFBpTjRReWFqbklWQ3F0MGYxNU9rcGtMeDZLa3VxeGoyQWFzamtPbHRqaXRTSmV3b1FRWF90TUVZS21PUmFZQWRZREYtZUx4WThvb19sT1BPdkNYSFBiWTNfdVVmUk5RNXFtYjctOThkZWVDdTliZw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWW5YQk4wMVFORHV5M1hTMUdHTmlBaUFiZkVNZS1tUmpYU2ZNOE9JSE5KQ2pWUzFHV05vSW8tOVN6WE9JWVJ1eFBuTW1tMy1OQndNR0w5WWcwOHZUa1VVRUxhazNkRWgxaVhvZkIyekZnVHBwWWJwWUtwWml6NnlUWGt3ZzB6Sklh?oc=5&hl=en-US&gl=US&ceid=US:en
+- Encube Ethicals IPO: ₹2,830.79 Crore Offer for Sale Opens on December 3, 2026 Multibagg AI
+  - Publisher: Multibagg AI
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPWVhCOEMybGpzcGRJc0RyWDNLbzVMc0NKN2dZMVZHQzBOS2FGZ2ZEVzMxd1E0cWNXaHRQRnV2Z0ZnVlZwTWZmeDFPSVpYMkdEalN5cFV3M0o0ZDdwR1BxTjZJaGdoYTJNbGVYbVpfYmNNaUFkN01lWWFJRHZINEtjamtGTm9LUHVpSHRDRjNkLW9aZ1V0dElISllFVHJjbFB6YW5F?oc=5&hl=en-US&gl=US&ceid=US:en
+- Encube Ethicals IPO GMP Today with Trend IPO Watch
+  - Publisher: IPO Watch
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Tc1lMd1EzeV9lTWZiTm54Z192cnNuN2pIS3BGSVlXZ2hoMW42NmlpTE5DM1pLNlFTN0tJTjBNeFdaZE1zdm5qZnRDdmR4WjFaR05ya3JWUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 61 words
+**Estimated narration:** 74 words
 
-HOOK: Here's what happened: Tankers hit in Strait of Hormuz as drone raises alarm at Iraq gas field - Al Jazeera.
+HOOK: Here's what happened: All You Need to Know About Encube Ethicals IPO - HDFC Sky.
 
 REPORTED DETAILS:
-Tankers hit in Strait of Hormuz as drone raises alarm at Iraq gas field Al Jazeera
-Iraq's Khor Mor gas field halted after drone attack, operator says Reuters
-Iraq Has Reached Understandings With US To Allow Oil Exports Through Hormuz gCaptain
+All You Need to Know About Encube Ethicals IPO HDFC Sky
+Encube Ethicals IPO to Open on 3 December with ₹2,830 Crore Offer; Check Price Band, Lot Size and Key Dates Kotak Neo
+Encube Ethicals Limited has Rs 2,830 crores IPO The Financial World
+Encube Ethicals IPO: ₹2,830.79 Crore Offer for Sale Opens on December 3, 2026 Multibagg AI
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in इराक? Here are the reported details. Follow InfoRush for more.
+What happened in encube ethicals ipo? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -171,7 +201,7 @@ What happened in इराक? Here are the reported details. Follow InfoRush fo
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 38
+- Topics found: 35
 - Topics attempted: 2
 - Topics skipped: 0
 
