@@ -1,88 +1,53 @@
 # InfoRush Content Drafts
-Generated: 2026-12-01 05:36:14 UTC
+Generated: 2026-12-02 05:36:03 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: toyota fortuner facelift
+## World News: வழக்கு
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Next-gen Toyota Fortuner to Reveal Tomorrow: Expected Changes and India Launch Timeline - CarLelo**
-- Publisher: CarLelo
-- Published: Mon, 30 Nov 2026 05:56:54 GMT
-- Article: https://news.google.com/rss/articles/CBMifEFVX3lxTE9hTEthSnJJSEJQUlhILVpTcHgxU19XamN1R2ctemh2S3hRUkRDQXZ5NDVINjM5MHNZeGNUbmNnVnAtUGpfV3oyQ3RXR0FmVnhCdVhkdi0xRXJ2bTVkLU4zWEZiTFYxSU11OTAzUFFfWUZaUGViSE1tYklJSG8?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Bahujan Samaj Party’s Tamil Nadu unit president Armstrong murdered in Chennai. He was attacked by a six-member gang near his house in Sembium, police have launched a hunt for the murderers. #1ShotNews | #Chennai | #BSP | #BahujanSamajParty | # - Instagram**
+- Publisher: Instagram
+- Published: Fri, 05 Jul 2024 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kQ0JDY0NBV0VwVlpDMi1qWkRhU01SQ3R1OUVNNTRfY3B3NlBXVFpsTVNtbHBoVnJmSTl1aFNlTENIODhUUUxZeWlDVEtwVy1nNnc?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Toyota Fortuner Images (2026) - Interior, Exterior & Photo Gallery - Autocar India**
-- Publisher: Autocar India
-- Published: Fri, 27 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hR1Q4T0R1MmtZV2g1VUR3aG01SFI5ZEc2MUtQTWFTNnVTUW53WEo2LUpIU3pwdXVSc2gxcTBUUkZwNnFRdXR3eXgtdDlGYy11MGtydlBOMFRmT3B5cUtqV1lCNmFFZWs?oc=5&hl=en-US&gl=US&ceid=US:en
-
-3. **Toyota Fortuner Facelift Sheds Camouflage - CarWale**
-- Publisher: CarWale
-- Published: Sat, 14 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMie0FVX3lxTE1YQkVXMEtLd2I3TlJEclg3U1NESDhvdzYzLVUxR0p3eG9aNm1YN2ltcW1jeTFSX21IMDN1WUVtMXkzeU1qUV9tRGlFSWdqWFQySkxBZUFGbTJjTWI2TFVGWFBReV9iSWJaM1l5YlhOeGVQbnpPTHNCX2cyVQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-4. **New Toyota Fortuner India Launch Soon: Check Our Rendered Pics - CarDekho**
-- Publisher: CarDekho
-- Published: Thu, 22 Oct 2026 07:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3hqZjZYS1B4N0lqRGduSlpoYnhFY2NsOU5nTmdRUlNDUHU5bEFGOWd1Szdpd2RQRzNOV1pNNDIxZ3c2ZVZpMHRWZnNyVkFNV191Q016SzE3YkkxVTV6dmR3M0JqMWNwSFlXQW5qTjRxOHhQWXA5RHBwelFVOFdRaHozNDFmeW1mZlRnQjRlR0xVbENtbE52VGZUNENUQ01PUlhkTjBwVXFqVVl3VmfSAbYBQVVfeXFMTzBqVnZlcThDT2NVMzJWTmJuRmt4MWhtb2dtbGlONVBhWUJxdkh4bHVsR2Vpdjg3cXpnemFMa1dZMGJMaHNlLTRyQkNoZ1N6WGI2WmJhckZXdk5mTE5xWnlKeTFYTjZPS3ZvSThuUlR1QjlFUXVLcHRRdWdUTXFGQlpERVZWN0RXU3hfek9yYkV3VnBkMWlUNmhxQ0pUY1ZBdlZyWlpJRlJBemlUTW1DbU5sb3dYMlE?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **5+ New Car Launches Happening In December 2026 - Toyota To VW - Gaadiwaadi.com**
-- Publisher: Gaadiwaadi.com
-- Published: Tue, 01 Dec 2026 00:59:24 GMT
-- Article: https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHp6M1ZCTUNTNS1qRm9ZbUhmTllDMS1mTnR0clRlMnBTbm9zTXVKOWRESnBQWDE1am1ibXlEZ1ZoNmhOR1VrbVE3cXZhYkZsM3ZxODJMY2hrby1SaWRTTTBfczJXcjlXdThZZkVKUzZzR3p1RDlOVThySmQ2N2NTemhhTGxHRVpRa1HSAYoBQVVfeXFMT3h6ejNWQk1DUzUtakZvWW1IZk5ZQzEtZk50dHJUZTJwU25vc011SjlkREpwUFgxNWptYm15RGdWaDZoTkdVa21RN3F2YWJGbDN2cTgyTGNoa28tUmlkU00wX3MyV3I5V3U4WWZFSlM2c0d6dUQ5TlU4ckpkNjdjU3poYUxsR0VaUWtR?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **Next-Gen vs Current Toyota Fortuner: What Could Change - CarLelo**
-- Publisher: CarLelo
-- Published: Fri, 27 Nov 2026 07:40:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2YxX0xFLS1XMnF4c3hRNW5Mb3hOcDJ0aDdCS0hrbzBVYk1wWGVGU2lYQ2VoYlRjSGdVOFJEY1ZZa1BfZEt2cUtaN3FPLUJ2TkRPUlNKc3NTcXd4VF9GWDB4R0J0WEZTakpUNUgzWmh3TW5fdFNvY1kzSnlEOHlMQkZ5b2JNLVZabnc?oc=5
-
-7. **Next-Gen Toyota Fortuner Spied: What the Pictures Reveal - NDTV**
-- Publisher: NDTV
-- Published: Sun, 15 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0NpT281aV8wOEs3Q0F1NGE3amZ1ZzN1ZWJiTjRGeWdkR2VEOE5feVk4eWc3d0Y4V3A4cm9pYnJYUDlxanoySmpscEZWTE5MV3ExbEhTQl9reUJicmdFTEp4aWZKTG94TUt6ZE5xcnMxTFREQUFqQ1UyeEU4MjhtdVZEYmhNdHVkQkNEN213X0F6Y3Zz0gGcAUFVX3lxTE9jQmUtbVZ4eEN1Qmx5bW5SbXczZno5VlNUR2F3VmN6UGNVTXRBTHFWWjlOTTZLNWQyazVNa2RMUnBXQS1ZaEt2VzFfQWxONjNrZG12UnNxeEVJTjFSd0pET1E4SV9GRlp4R0NSVVZNZkZhOW12ckxjNzdkbVZjWmZQWkxWcTQ2TlpmWFJhU3lsbDFxMFQtOGMtdTR2bQ?oc=5
-
-8. **New Toyota Fortuner global debut on December 01 - Team-BHP**
-- Publisher: Team-BHP
-- Published: Thu, 22 Oct 2026 07:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMif0FVX3lxTFAwbUVHbHZKNElCcENGRl9jM241QU0xUHBGVGJNakNhck9GY1o1Z0x5VVFpYUlpVjZGLUJ3bHVqcnZTSktFSlNYZzlXNE1lcVZKMzRBeWFhN0I3TzhxRTNJTGNhbFVFZTJTemRmQVJReWw5R0ZLTTZjbk1wbThhUFHSAYQBQVVfeXFMT3NFbjdWeVlEOWtLay1aVUZGczNzT1NmZlRoSjFWOU5mRFNCV2ZDNGM2SVlmQ2huTEFUVlV5WkZZLXBjdlJrcUdjTDYxQWtFbWlzek94ZGtrbTBlM2VsbC1Zd1VJWnoyRGZKMWl3ZFIybHNIT0FPM2lLNzh0ZjNzSlZOcnl1?oc=5
+2. **Gem Veeramani Case Update BREAKING | ஜெம் வீரமணி வழக்கு - SIT பதில் அளிக்க ஆணை | Chennai - News18 Tamil**
+- Publisher: News18 Tamil
+- Published: Fri, 27 Nov 2026 07:25:13 GMT
+- Article: https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGVXdHR3YnRoeHI2ZXRHWjlacDctd3p0VFp4S0JBVG9nUE9SUUVGMmt6cXNLQWhhUV9zR05sXzMwem1VWGZoT0ZrVEpPRGZJNHNIaUg5RlhQbTdzRXBDa3V1UkpiUFEzR0dhOTBlZmNqN3hWTWV1VEhlc1Y3MkdkUElORlN5emdSSUFwSmtzSUhHSmh3MF8zcnJxTHpxcUUyY3pzSw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- Next-gen Toyota Fortuner to Reveal Tomorrow: Expected Changes and India Launch Timeline CarLelo
-  - Publisher: CarLelo
+- He was attacked by a six-member gang near his house in Sembium, police have launched a hunt for the murderers.
+  - Publisher: Instagram
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE9hTEthSnJJSEJQUlhILVpTcHgxU19XamN1R2ctemh2S3hRUkRDQXZ5NDVINjM5MHNZeGNUbmNnVnAtUGpfV3oyQ3RXR0FmVnhCdVhkdi0xRXJ2bTVkLU4zWEZiTFYxSU11OTAzUFFfWUZaUGViSE1tYklJSG8?oc=5&hl=en-US&gl=US&ceid=US:en
-- Toyota Fortuner Images (2026) - Interior, Exterior & Photo Gallery Autocar India
-  - Publisher: Autocar India
+  - Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kQ0JDY0NBV0VwVlpDMi1qWkRhU01SQ3R1OUVNNTRfY3B3NlBXVFpsTVNtbHBoVnJmSTl1aFNlTENIODhUUUxZeWlDVEtwVy1nNnc?oc=5&hl=en-US&gl=US&ceid=US:en
+- Bahujan Samaj Party’s Tamil Nadu unit president Armstrong murdered in Chennai.
+  - Publisher: Instagram
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hR1Q4T0R1MmtZV2g1VUR3aG01SFI5ZEc2MUtQTWFTNnVTUW53WEo2LUpIU3pwdXVSc2gxcTBUUkZwNnFRdXR3eXgtdDlGYy11MGtydlBOMFRmT3B5cUtqV1lCNmFFZWs?oc=5&hl=en-US&gl=US&ceid=US:en
-- New Toyota Fortuner India Launch Soon: Check Our Rendered Pics CarDekho
-  - Publisher: CarDekho
+  - Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kQ0JDY0NBV0VwVlpDMi1qWkRhU01SQ3R1OUVNNTRfY3B3NlBXVFpsTVNtbHBoVnJmSTl1aFNlTENIODhUUUxZeWlDVEtwVy1nNnc?oc=5&hl=en-US&gl=US&ceid=US:en
+- Gem Veeramani Case Update BREAKING | ஜெம் வீரமணி வழக்கு - SIT பதில் அளிக்க ஆணை | Chennai News18 Tamil
+  - Publisher: News18 Tamil
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3hqZjZYS1B4N0lqRGduSlpoYnhFY2NsOU5nTmdRUlNDUHU5bEFGOWd1Szdpd2RQRzNOV1pNNDIxZ3c2ZVZpMHRWZnNyVkFNV191Q016SzE3YkkxVTV6dmR3M0JqMWNwSFlXQW5qTjRxOHhQWXA5RHBwelFVOFdRaHozNDFmeW1mZlRnQjRlR0xVbENtbE52VGZUNENUQ01PUlhkTjBwVXFqVVl3VmfSAbYBQVVfeXFMTzBqVnZlcThDT2NVMzJWTmJuRmt4MWhtb2dtbGlONVBhWUJxdkh4bHVsR2Vpdjg3cXpnemFMa1dZMGJMaHNlLTRyQkNoZ1N6WGI2WmJhckZXdk5mTE5xWnlKeTFYTjZPS3ZvSThuUlR1QjlFUXVLcHRRdWdUTXFGQlpERVZWN0RXU3hfek9yYkV3VnBkMWlUNmhxQ0pUY1ZBdlZyWlpJRlJBemlUTW1DbU5sb3dYMlE?oc=5&hl=en-US&gl=US&ceid=US:en
-- 5+ New Car Launches Happening In December 2026 - Toyota To VW Gaadiwaadi.com
-  - Publisher: Gaadiwaadi.com
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxPeHp6M1ZCTUNTNS1qRm9ZbUhmTllDMS1mTnR0clRlMnBTbm9zTXVKOWRESnBQWDE1am1ibXlEZ1ZoNmhOR1VrbVE3cXZhYkZsM3ZxODJMY2hrby1SaWRTTTBfczJXcjlXdThZZkVKUzZzR3p1RDlOVThySmQ2N2NTemhhTGxHRVpRa1HSAYoBQVVfeXFMT3h6ejNWQk1DUzUtakZvWW1IZk5ZQzEtZk50dHJUZTJwU25vc011SjlkREpwUFgxNWptYm15RGdWaDZoTkdVa21RN3F2YWJGbDN2cTgyTGNoa28tUmlkU00wX3MyV3I5V3U4WWZFSlM2c0d6dUQ5TlU4ckpkNjdjU3poYUxsR0VaUWtR?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGVXdHR3YnRoeHI2ZXRHWjlacDctd3p0VFp4S0JBVG9nUE9SUUVGMmt6cXNLQWhhUV9zR05sXzMwem1VWGZoT0ZrVEpPRGZJNHNIaUg5RlhQbTdzRXBDa3V1UkpiUFEzR0dhOTBlZmNqN3hWTWV1VEhlc1Y3MkdkUElORlN5emdSSUFwSmtzSUhHSmh3MF8zcnJxTHpxcUUyY3pzSw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 66 words
+**Estimated narration:** 94 words
 
-HOOK: Here's what happened: Next-gen Toyota Fortuner to Reveal Tomorrow: Expected Changes and India Launch Timeline - CarLelo.
+HOOK: Here's what happened: Bahujan Samaj Party’s Tamil Nadu unit president Armstrong murdered in Chennai. He was attacked by a six-member gang near his house in Sembium, police have launched a hunt for the murderers. #1ShotNews | #Chennai | #BSP | #BahujanSamajParty | # - Instagram.
 
 REPORTED DETAILS:
-Next-gen Toyota Fortuner to Reveal Tomorrow: Expected Changes and India Launch Timeline CarLelo
-Toyota Fortuner Images (2026) - Interior, Exterior & Photo Gallery Autocar India
-New Toyota Fortuner India Launch Soon: Check Our Rendered Pics CarDekho
-5+ New Car Launches Happening In December 2026 - Toyota To VW Gaadiwaadi.com
+He was attacked by a six-member gang near his house in Sembium, police have launched a hunt for the murderers.
+Bahujan Samaj Party’s Tamil Nadu unit president Armstrong murdered in Chennai.
+Gem Veeramani Case Update BREAKING | ஜெம் வீரமணி வழக்கு - SIT பதில் அளிக்க ஆணை | Chennai News18 Tamil
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in toyota fortuner facelift? Here are the reported details. Follow InfoRush for more.
+What happened in வழக்கு? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -99,89 +64,89 @@ What happened in toyota fortuner facelift? Here are the reported details. Follow
 
 ---
 
-## World News: encube ethicals ipo
+## World News: supreme court
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **All You Need to Know About Encube Ethicals IPO - HDFC Sky**
-- Publisher: HDFC Sky
-- Published: Mon, 30 Nov 2026 13:30:31 GMT
-- Article: https://news.google.com/rss/articles/CBMihwFBVV95cUxPUndydi1zdjROcXlGMFhzVkNqQUdaMDBlTXpoMElWeThjN3lNZnRZaWQ3NDMtX3lzOEhLd2FpWFBoWGtnZUZmSDRZbWJVY3pQc3BXVmJrZjNHc2Fac1kzU3F2WmhFRm1zU19zZzJRZW1nNEJGc1A1RTNxQkc4UnZIeHc4am1naHc?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over Uploading... - Live Law**
+- Publisher: Live Law
+- Published: Tue, 01 Dec 2026 14:55:22 GMT
+- Article: https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaXFCN1FRUWJUNmZNQWhCTHFmSW5lUVJQcWN5LWJWS1dYcUZqUXZuMl9YRzhPSlFRRDNENHJpcFI3NFBBb0xLWV9YYnp0NjJmR3B0N2tQVVZIRUhqVDkxcjhsQ1o3MUhodFVoZUcxZHdxak40TldwVkxYYURHNDZyZml4TjJpUzhjeDRwSU43VTJnQ0VHZ0RLY0VQNkQ3VDE0NjhHNG40d1c0SjQzTTc3bVN3U2ZhVVV0UDFqa3Rsa3JuZU4xYlRUUkFQdDAtbUFqc29DMGF6bzdFbDdNRU5TbzRrTVhBaEZ6a3ZtRU1zSERmc0JJR0FmMNIB_gFBVV95cUxOU2QyMlJabFhwS1JrSVY5emZJZHdINzVobUtJR09qVUFKSmwwMGFUZzBLcW11TExhRjFRUUVxYTE1Y2UtLURxNkt4RTR6cTBhU1BhRzZvTnhzUUFrRkEtdlJVN09rTEpnSndLcEFZT0ZnZThwaWRfRUVKbkxfUXpuVXkzdVhGWjVWaGlCTm1DaUVrWjFjUHZsdEViTGxHcmdxSkNCSWM2TFB4cjlrWEVMb09YX2JCWHpNSXR1d213aFBwMVlDSi1uMVoyOUF3ckd0UnAzM0gyYWZ1cV9XT0NVcDdVV1hkWmJfY1RBVjhzaFhwTkRBajZaWGhiRGJ2QQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Encube Ethicals IPO to Open on 3 December with ₹2,830 Crore Offer; Check Price Band, Lot Size and Key Dates - Kotak Neo**
-- Publisher: Kotak Neo
-- Published: Mon, 30 Nov 2026 05:35:08 GMT
-- Article: https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXRFV1U1dENGYTFJVlJCWVBlMlltVi16UGJTV2JuYlRBN0dxRVRWakJUS0N4X3JDTkZqOHdKRW02cktRRWR3eldRVFJZd2hNa3JrOXFVc2RMbldzc1BSSkNVYUYtNURIbjF5NkRNcWtjN0JObXFDRkhMS0hYNmg1dU5jSFMydTBvbDdoYWdvcy11M3c4M3hqVVRZMWplV0RLMmtLWGxyX2xFVEZYS3c?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Supreme Court issues suo motu contempt notice to advocate Mathews Nedumpara for uploading court proceedings - Bar and Bench**
+- Publisher: Bar and Bench
+- Published: Tue, 01 Dec 2026 17:13:44 GMT
+- Article: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQW5oZjlXbEJXUVpnd2RkNU5SR1V1Sjhvc1BIS0Frc0FtQ2x1WVo4aGxmV21uQndsX0cyT2poSmpIZzlUaTUzdHdaRF9wZUxKXzB1NDNLVjVsdmFVeTlaSDNMTkd4bldjd0VzdU5iZl9FNXRvZ1hKQzNVd3ROZkRZU0EzNmxqWk9OZVJodFd6amhEWF8tU3M1a2V3dk9RcjdkRGs4cS12Y2xOZGt2Z210QlIxZVFodG5BbGZOSUhnc3ZsNDU5azNCQ0gtY1o3WXdwTXg1RmxrTFVyZ190T2NsS2VJVFdIQdIB8wFBVV95cUxOdXJsWllOMkJHMzZMZlVpVFhPSlQxNVhnZDdOdkw0NE1UQzlWSHczTU5DVWdRV3pDWG93N0hfN2g4dnpBWVprQjNEQkFSM3Rxa1Z6UWJXUUR2NVFldUJFOWh1d0lyNHczWTNJa012d1dzX0l4NzRjMnZzS3FCenhuXzJhOXJUcEplOW5CTlhfSmE2TnM3c0lLS1AwaVZncTN3ZUd3WG5qLWxfZXBfRERfNlpmY0dobkViMS04ZnU5VjlwSmVMcE1hbkc1bmw1bGlCU1UxdVBnb2hWNGNTSVR5Znd4VnJrTkNkMWZmY1BCektOX2s?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Encube Ethicals Limited has Rs 2,830 crores IPO - The Financial World**
-- Publisher: The Financial World
-- Published: Tue, 01 Dec 2026 04:18:45 GMT
-- Article: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWW5YQk4wMVFORHV5M1hTMUdHTmlBaUFiZkVNZS1tUmpYU2ZNOE9JSE5KQ2pWUzFHV05vSW8tOVN6WE9JWVJ1eFBuTW1tMy1OQndNR0w5WWcwOHZUa1VVRUxhazNkRWgxaVhvZkIyekZnVHBwWWJwWUtwWml6NnlUWGt3ZzB6Sklh?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **U.S. Supreme Court to hear challenge to AR-15 bans - The Hindu**
+- Publisher: The Hindu
+- Published: Wed, 02 Dec 2026 05:08:42 GMT
+- Article: https://news.google.com/rss/articles/CBMisgFBVV95cUxNVWh1Wktaak0yNW5MaTZSa3daeDVVLTJhQTFnZ2tsbWdHOHh3WW02aDFRSjc4MFZqdDFjcGxMTUVmSnNQRWxEZVJDQ0VUajFPM0c4UTRUczQ5RmhtRThja1dlZzRBc0Z5Um0xLXNPUHhTY3IyNzVSM3pWbE5rbWNuSTNoY055UkdqWXVDYnZSZF9DSkNBSDJNSkhtNTI5ei1FNzFHWXBfMnBBaVVaN016TVhR0gG4AUFVX3lxTE8xVUxoMW96YjUwVDBkc1Z2YmVRZmtHNTVMNDJ2cmpDU0JUSDNIT01UNTN6YWFhWGpMakdaUHZjNmpqU01GcjU3QzY1V3ZEM3NmMll1ZUFBazVnYnFkQVVKY1NPVmRVeHB6RFlxT0NEbXE2OTg5VXRrSEcyUnB3ekJvUDhSaHhyM0RyaHZBeVNyZU90LURZTGtHOVZJWWlrSDV2QzZlNXVyN1o0M25xQWx6UjBHekNtSm8?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **Encube Ethicals IPO: ₹2,830.79 Crore Offer for Sale Opens on December 3, 2026 - Multibagg AI**
-- Publisher: Multibagg AI
-- Published: Mon, 30 Nov 2026 13:32:18 GMT
-- Article: https://news.google.com/rss/articles/CBMiowFBVV95cUxPWVhCOEMybGpzcGRJc0RyWDNLbzVMc0NKN2dZMVZHQzBOS2FGZ2ZEVzMxd1E0cWNXaHRQRnV2Z0ZnVlZwTWZmeDFPSVpYMkdEalN5cFV3M0o0ZDdwR1BxTjZJaGdoYTJNbGVYbVpfYmNNaUFkN01lWWFJRHZINEtjamtGTm9LUHVpSHRDRjNkLW9aZ1V0dElISllFVHJjbFB6YW5F?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **Can't recognise commercial crop cultivation as forest right to justify presence in forests: Supreme Court - Down To Earth**
+- Publisher: Down To Earth
+- Published: Wed, 02 Dec 2026 03:48:36 GMT
+- Article: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbFpNY2pnY0xPNkp3dVlSSmNQX3JBbHJ0Rmg1RGxTdF80M3dpd0pLT1dVZkxoemdOZ3dZY0swYzR3T2hKLWtSLS03c0s2RjZUci1waWRVN095MlRoZVdiWnI1YWlHUlNhWTJlLWV0YkpIZmEwVDVQNWlwODFXLUhqQmxUc3Vna2ZMN0tZR01NeHF3YkxBZXB4SGdlcUE1X3ctbW95bHNtZlNENHJXTHZZQW9rZUd4aVpDRGxZcXlPVTNFTzdZVEJfbUY5SzBneTNqbWU5NHJiWVBwd9IB5wFBVV95cUxNT0g4clNQMGxYR2E0Z25MeUY1dndybGgxMTNQU1BoQmRrckVmTl9tMzZZOTBrV2VhYW85eWxYWDdoZGtGSjNIbjZDTGhmazVKOVZkUVRTNVhMOXI5b19TRDYybDBNbk9leFh1TndmYklZaWxLUW1KN2NNVm4zb3VCSXNwMVRoMGpVYVNHZ0FiTTVaLW1jWmFINWpNUElzOGZlYUJvZU9aY0RRcjFBZWVyZ0RyWkQ1QjhaZkNvckExZWlMQVNyM3dvc2NvQXJWWU9sTU1UTGl3endqamIzWEhISkdycWJLOHc?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **Encube Ethicals IPO GMP Today with Trend - IPO Watch**
-- Publisher: IPO Watch
-- Published: Tue, 01 Dec 2026 03:52:22 GMT
-- Article: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Tc1lMd1EzeV9lTWZiTm54Z192cnNuN2pIS3BGSVlXZ2hoMW42NmlpTE5DM1pLNlFTN0tJTjBNeFdaZE1zdm5qZnRDdmR4WjFaR05ya3JWUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+5. **Supreme Court Aravalli panel rejects 100-m rule, moots graded protection for landscape - The Indian Express**
+- Publisher: The Indian Express
+- Published: Wed, 02 Dec 2026 05:09:47 GMT
+- Article: https://news.google.com/rss/articles/CBMingFBVV95cUxObEpOZ2ltZk92dnlOYmRMZXBiTlFfMTE5ZV9tdDlxSUxuT2l0V0s5VERMMkd5TklRajN5cHB0NjRid0RCczB1b1ZaWjFaRndYdF8xTHRjZG4yc1VxLWZtSFZHcUlyS2xiYmpFd1RVck1kQng1MEJTS09COG5HSXBTeTVsNWM0UzNWQWI0NDZFVmRWbEZaYzhGR3hwNDZXQdIBpAFBVV95cUxOaUhnSzhGblo2NDVLUEpIdTVXZ1U3N3JFaFVtOUJUb3BZNmRRSmtGb01EOHg3US1abElWRHl5WjU1SGZxTFY2VHNmNFhvNGhvdjFJNnBYSVkwRjl1SVQ0TjJZcmJhVGxNTVF0VlkyVWJZbUE1S2xySkpEMUhIemZidUs5NXMxX09uaEh2czMzLVV3SE9sM2FfRGpOOVp4a0hUY2d2VA?oc=5&hl=en-US&gl=US&ceid=US:en
 
-6. **EnCube Ethicals To Enter The Stock Market With IPO Opening On December 3. - TRIPURA STAR NEWS**
-- Publisher: TRIPURA STAR NEWS
-- Published: Mon, 30 Nov 2026 18:33:04 GMT
-- Article: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFhOTy13WVEwNThfd1FOZ3Fra2dTbUs3cWd2bjktWTF6QmVsbkNWbWk4TE5GTUFSMm9zTl9DLVM4aXhRTmFMQ1RBVTJYNmpTR2VGNmNIeTlsZVRLSk9NMUVRaDdqRWk0eWwyT2RLMGxpbGk5eUhfLXdBbU1ndXlPMkFtNWZSNGd1S3RHbWlJWTdNUHJuQzNsd09yaFZWZHVXblpkQUs5V3I?oc=5
+6. **Section 45 Evidence Act: Supreme Court Explains Why Handwriting Expert Opinion Cannot Be Sole Basis For... - LawBeat**
+- Publisher: LawBeat
+- Published: Tue, 01 Dec 2026 13:50:29 GMT
+- Article: https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWmNTY0ZNdGI1Z0pENVVuZjh5V1dybkhZNTlyVmhpVjRXblA0cktMV2FERGtTMkxaWlJSeXNMeEhTZlQxdW93enZGcnZmUWswRHNNaENmZ1RPQUpuNWJuWldZNTRWeTBpd0RtTXBVQktxU3FHLV82cE9xZ0RCRFFVbjlxWlpVd09RSWZ3Q0k5dzFjR3p6bDdZQURyeGxCZmpKaHlfbjlSVlQ0RWpCTTJkU3pNQlFJZ0VGRV9UOVhPa0Iya1RUWmU4NW1xUkQ2VHJHMGgyYVZlQmJoUWx2RC1Xc2kwRHJHUDVfbXk2b3N0RHpYTGJfdWF30gH8AUFVX3lxTFBUTS0wWEhHd3ZmckpPSDFfNlpjZ043dlpfQTZiTWhkdmxIaEhqeFRJYWxiR2FFajR0dUM0V2lOV2w0NGhTMGJTZ2dlSzFEbnd1RzEtT0ZkeFE4OUllT2dFOXRQSVhCekIzU2pDb21xVkY1dmJ3MW1RUGtub3BFdHNWUHAtZDctWmg1WHpRRGUzM0MwQnpRRU84RUcwNXhVWlZ5czRab1k5ZzFTYlBoUzc4TXFySnZNZEk2Tl9pZ2lHamxodGJ2cERsLXJ1TEV1ZjNsd2FSdGpIdjFfNFhIQmdaNHFGUG5NZDhCdVh5WTJSTjR5a0xCeUN4WHJfNw?oc=5
 
-7. **Encube Ethicals Limited’s Initial Public Offering to Open on December 3, 2026 - Metro Vaartha**
-- Publisher: Metro Vaartha
-- Published: Tue, 01 Dec 2026 03:08:41 GMT
-- Article: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1Jaa3Z4S1h6S0hCcmRsOTE2ckxxV3dnR0ZNSFlIc3BVYm1Ybl81RGJUWDFrWXEtb1NvcUQ4MjBhZHpDeWZJb0VyUlhFcEkxWHdEakdmcWlnVUtCb2NGMmNEaWl4QmZpT0syb0R4TjB5TkxpZ1hmNk9udFl5b0FBTjBaaEhzcVp2eVRmX3FBbkFFUllNNE5KdVhPWmlsSE5yRGY1b0EtNHZ0N1l6V0hrdVppeEx6aHpxTDllV2pyM0HSAc4BQVVfeXFMUHVjVEhJWEtweHdIRHpjVHBGa1NBNXdfYUdReW1EQmxpckdhTnFWYmQ4a1pBRTlMXzA3X19GRFNIVmVRT3FsdC1xX2VScTAyZkFMb2hCSlZneV9MTG9uVmhFZkV4U2lrWEdfcUI4SEUzajBMWlJxWGlUUzFjX3p2QVoxMzg4Q0N2Q0lvWnFjRTNUSTZ3SmdZdUVILW1wUXFrMmRfakQ5VzJiX1ppWmswWncwal91Z0NnOVBvckozeVlnZmk4dmROWDJnLXZ2X1E?oc=5
+7. **Wife kept as guarantor, Supreme Court lets man go to Singapore - The Times of India**
+- Publisher: The Times of India
+- Published: Tue, 01 Dec 2026 19:46:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQellIZ3JKT0Z4Z0pzVHZ1WGRiQlNQNEdYLXRLMWZ1Y21DcDZLMzFZVlhnZFhCNl9KSzhzNHVxb0F0eXlMMzNzcGxxOGN1cEJya1ZLNUpzV2t4THE1dHoybEhTSHd0ajZMa0xJUnRaZUV0akhsM0ItbUp1Ql8tcEFOcDI1Nld5TTdJemNVeFIwSG1DRjZ5TmpraWpCa1diV28zR1ZITkhzanVIRjFIcUJfb2NUOEY3YURIRG9hb0JTRzVKVjhTMG5OedIBzgFBVV95cUxPLTJpSVNjdzFGVWdCWWhfeWlBMnAzYk1HSEJuZ2hMMDllTnJyN0cxbnhGWXRncVJtOG1NNkoxUDgwdXcxWUp1QnNUSy1GUGhzNUg3U2JJZm4xUXRfVzBtV0ltdzltNjFmMGhrVENpdXdQOUlRWEtMc00xTDBvRVE1ZTNZNERZQ2M5OVV6THU3MWk5Ymc5QVFGUlBLcEpxVGNUbzByaHZVWFVDUThVNnNoWHZFbDQ0V2hJMUd6Q0VOazJFbjBCTXAzb2VPZXJTUQ?oc=5
 
-8. **Encube Ethicals' ₹2,830 crore IPO opens Dec 3: Check price band, lot size and key dates - Upstox**
-- Publisher: Upstox
-- Published: Mon, 30 Nov 2026 03:47:23 GMT
-- Article: https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTl9CRVFFY2w4ZEtqRzJiTmhBQXpMNjdldF9qV0g5YTl1ajhfcTdGYkdwUnJLYUJfNFh3Y0t0SVI1QldBSEdWQ2lpdnJXOEVfV3pxYVRmOGFiaW1raF9tLWotUVg3RnVFcDY4Rk1VendiNklkd3lsSTB0UHpkZk93amlpNmVxdmxxWVRMcHpUZmduNDdfenFtZ0ZCMVcwSUpuaU5iLUdIYzJnVDhYZ1BEMzRUWU9qUldKTDVnZk9oTjE1NVlpQURiaGpObGg1UFNiS3k2V3Bn?oc=5
+8. **“Constitutional chaos” and “crocodile tears” | Contempt over Deepathoon - Supreme Court Observer**
+- Publisher: Supreme Court Observer
+- Published: Wed, 02 Dec 2026 03:10:46 GMT
+- Article: https://news.google.com/rss/articles/CBMiogFBVV95cUxNVkljYmgzdVlObHZNRDZZMG1DZHZhdGdsMXFGT09WNGVrQWpxUExpRU5hLVBzOUoyWFhIVUVyQzFaTHp0amxmMU9nNEhPdlVBdmtMT2drWVdLTVF3WlUya1RTVWtfT2VjazJ0c0lSNmFiY1M0MzJFc04zS2lPU2g1aS00Q25nelVJZGM4T3paNGdnZGVLVXd5MnpRdlJYRmZWNmc?oc=5
 
 ### Extracted information
-- All You Need to Know About Encube Ethicals IPO HDFC Sky
-  - Publisher: HDFC Sky
+- Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over Uploading...
+  - Publisher: Live Law
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxPUndydi1zdjROcXlGMFhzVkNqQUdaMDBlTXpoMElWeThjN3lNZnRZaWQ3NDMtX3lzOEhLd2FpWFBoWGtnZUZmSDRZbWJVY3pQc3BXVmJrZjNHc2Fac1kzU3F2WmhFRm1zU19zZzJRZW1nNEJGc1A1RTNxQkc4UnZIeHc4am1naHc?oc=5&hl=en-US&gl=US&ceid=US:en
-- Encube Ethicals IPO to Open on 3 December with ₹2,830 Crore Offer; Check Price Band, Lot Size and Key Dates Kotak Neo
-  - Publisher: Kotak Neo
+  - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaXFCN1FRUWJUNmZNQWhCTHFmSW5lUVJQcWN5LWJWS1dYcUZqUXZuMl9YRzhPSlFRRDNENHJpcFI3NFBBb0xLWV9YYnp0NjJmR3B0N2tQVVZIRUhqVDkxcjhsQ1o3MUhodFVoZUcxZHdxak40TldwVkxYYURHNDZyZml4TjJpUzhjeDRwSU43VTJnQ0VHZ0RLY0VQNkQ3VDE0NjhHNG40d1c0SjQzTTc3bVN3U2ZhVVV0UDFqa3Rsa3JuZU4xYlRUUkFQdDAtbUFqc29DMGF6bzdFbDdNRU5TbzRrTVhBaEZ6a3ZtRU1zSERmc0JJR0FmMNIB_gFBVV95cUxOU2QyMlJabFhwS1JrSVY5emZJZHdINzVobUtJR09qVUFKSmwwMGFUZzBLcW11TExhRjFRUUVxYTE1Y2UtLURxNkt4RTR6cTBhU1BhRzZvTnhzUUFrRkEtdlJVN09rTEpnSndLcEFZT0ZnZThwaWRfRUVKbkxfUXpuVXkzdVhGWjVWaGlCTm1DaUVrWjFjUHZsdEViTGxHcmdxSkNCSWM2TFB4cjlrWEVMb09YX2JCWHpNSXR1d213aFBwMVlDSi1uMVoyOUF3ckd0UnAzM0gyYWZ1cV9XT0NVcDdVV1hkWmJfY1RBVjhzaFhwTkRBajZaWGhiRGJ2QQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- Supreme Court issues suo motu contempt notice to advocate Mathews Nedumpara for uploading court proceedings Bar and Bench
+  - Publisher: Bar and Bench
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXRFV1U1dENGYTFJVlJCWVBlMlltVi16UGJTV2JuYlRBN0dxRVRWakJUS0N4X3JDTkZqOHdKRW02cktRRWR3eldRVFJZd2hNa3JrOXFVc2RMbldzc1BSSkNVYUYtNURIbjF5NkRNcWtjN0JObXFDRkhMS0hYNmg1dU5jSFMydTBvbDdoYWdvcy11M3c4M3hqVVRZMWplV0RLMmtLWGxyX2xFVEZYS3c?oc=5&hl=en-US&gl=US&ceid=US:en
-- Encube Ethicals Limited has Rs 2,830 crores IPO The Financial World
-  - Publisher: The Financial World
+  - Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQW5oZjlXbEJXUVpnd2RkNU5SR1V1Sjhvc1BIS0Frc0FtQ2x1WVo4aGxmV21uQndsX0cyT2poSmpIZzlUaTUzdHdaRF9wZUxKXzB1NDNLVjVsdmFVeTlaSDNMTkd4bldjd0VzdU5iZl9FNXRvZ1hKQzNVd3ROZkRZU0EzNmxqWk9OZVJodFd6amhEWF8tU3M1a2V3dk9RcjdkRGs4cS12Y2xOZGt2Z210QlIxZVFodG5BbGZOSUhnc3ZsNDU5azNCQ0gtY1o3WXdwTXg1RmxrTFVyZ190T2NsS2VJVFdIQdIB8wFBVV95cUxOdXJsWllOMkJHMzZMZlVpVFhPSlQxNVhnZDdOdkw0NE1UQzlWSHczTU5DVWdRV3pDWG93N0hfN2g4dnpBWVprQjNEQkFSM3Rxa1Z6UWJXUUR2NVFldUJFOWh1d0lyNHczWTNJa012d1dzX0l4NzRjMnZzS3FCenhuXzJhOXJUcEplOW5CTlhfSmE2TnM3c0lLS1AwaVZncTN3ZUd3WG5qLWxfZXBfRERfNlpmY0dobkViMS04ZnU5VjlwSmVMcE1hbkc1bmw1bGlCU1UxdVBnb2hWNGNTSVR5Znd4VnJrTkNkMWZmY1BCektOX2s?oc=5&hl=en-US&gl=US&ceid=US:en
+- Supreme Court to hear challenge to AR-15 bans The Hindu
+  - Publisher: The Hindu
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWW5YQk4wMVFORHV5M1hTMUdHTmlBaUFiZkVNZS1tUmpYU2ZNOE9JSE5KQ2pWUzFHV05vSW8tOVN6WE9JWVJ1eFBuTW1tMy1OQndNR0w5WWcwOHZUa1VVRUxhazNkRWgxaVhvZkIyekZnVHBwWWJwWUtwWml6NnlUWGt3ZzB6Sklh?oc=5&hl=en-US&gl=US&ceid=US:en
-- Encube Ethicals IPO: ₹2,830.79 Crore Offer for Sale Opens on December 3, 2026 Multibagg AI
-  - Publisher: Multibagg AI
+  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNVWh1Wktaak0yNW5MaTZSa3daeDVVLTJhQTFnZ2tsbWdHOHh3WW02aDFRSjc4MFZqdDFjcGxMTUVmSnNQRWxEZVJDQ0VUajFPM0c4UTRUczQ5RmhtRThja1dlZzRBc0Z5Um0xLXNPUHhTY3IyNzVSM3pWbE5rbWNuSTNoY055UkdqWXVDYnZSZF9DSkNBSDJNSkhtNTI5ei1FNzFHWXBfMnBBaVVaN016TVhR0gG4AUFVX3lxTE8xVUxoMW96YjUwVDBkc1Z2YmVRZmtHNTVMNDJ2cmpDU0JUSDNIT01UNTN6YWFhWGpMakdaUHZjNmpqU01GcjU3QzY1V3ZEM3NmMll1ZUFBazVnYnFkQVVKY1NPVmRVeHB6RFlxT0NEbXE2OTg5VXRrSEcyUnB3ekJvUDhSaHhyM0RyaHZBeVNyZU90LURZTGtHOVZJWWlrSDV2QzZlNXVyN1o0M25xQWx6UjBHekNtSm8?oc=5&hl=en-US&gl=US&ceid=US:en
+- Can't recognise commercial crop cultivation as forest right to justify presence in forests: Supreme Court Down To Earth
+  - Publisher: Down To Earth
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxPWVhCOEMybGpzcGRJc0RyWDNLbzVMc0NKN2dZMVZHQzBOS2FGZ2ZEVzMxd1E0cWNXaHRQRnV2Z0ZnVlZwTWZmeDFPSVpYMkdEalN5cFV3M0o0ZDdwR1BxTjZJaGdoYTJNbGVYbVpfYmNNaUFkN01lWWFJRHZINEtjamtGTm9LUHVpSHRDRjNkLW9aZ1V0dElISllFVHJjbFB6YW5F?oc=5&hl=en-US&gl=US&ceid=US:en
-- Encube Ethicals IPO GMP Today with Trend IPO Watch
-  - Publisher: IPO Watch
+  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbFpNY2pnY0xPNkp3dVlSSmNQX3JBbHJ0Rmg1RGxTdF80M3dpd0pLT1dVZkxoemdOZ3dZY0swYzR3T2hKLWtSLS03c0s2RjZUci1waWRVN095MlRoZVdiWnI1YWlHUlNhWTJlLWV0YkpIZmEwVDVQNWlwODFXLUhqQmxUc3Vna2ZMN0tZR01NeHF3YkxBZXB4SGdlcUE1X3ctbW95bHNtZlNENHJXTHZZQW9rZUd4aVpDRGxZcXlPVTNFTzdZVEJfbUY5SzBneTNqbWU5NHJiWVBwd9IB5wFBVV95cUxNT0g4clNQMGxYR2E0Z25MeUY1dndybGgxMTNQU1BoQmRrckVmTl9tMzZZOTBrV2VhYW85eWxYWDdoZGtGSjNIbjZDTGhmazVKOVZkUVRTNVhMOXI5b19TRDYybDBNbk9leFh1TndmYklZaWxLUW1KN2NNVm4zb3VCSXNwMVRoMGpVYVNHZ0FiTTVaLW1jWmFINWpNUElzOGZlYUJvZU9aY0RRcjFBZWVyZ0RyWkQ1QjhaZkNvckExZWlMQVNyM3dvc2NvQXJWWU9sTU1UTGl3endqamIzWEhISkdycWJLOHc?oc=5&hl=en-US&gl=US&ceid=US:en
+- Supreme Court Aravalli panel rejects 100-m rule, moots graded protection for landscape The Indian Express
+  - Publisher: The Indian Express
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Tc1lMd1EzeV9lTWZiTm54Z192cnNuN2pIS3BGSVlXZ2hoMW42NmlpTE5DM1pLNlFTN0tJTjBNeFdaZE1zdm5qZnRDdmR4WjFaR05ya3JWUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxObEpOZ2ltZk92dnlOYmRMZXBiTlFfMTE5ZV9tdDlxSUxuT2l0V0s5VERMMkd5TklRajN5cHB0NjRid0RCczB1b1ZaWjFaRndYdF8xTHRjZG4yc1VxLWZtSFZHcUlyS2xiYmpFd1RVck1kQng1MEJTS09COG5HSXBTeTVsNWM0UzNWQWI0NDZFVmRWbEZaYzhGR3hwNDZXQdIBpAFBVV95cUxOaUhnSzhGblo2NDVLUEpIdTVXZ1U3N3JFaFVtOUJUb3BZNmRRSmtGb01EOHg3US1abElWRHl5WjU1SGZxTFY2VHNmNFhvNGhvdjFJNnBYSVkwRjl1SVQ0TjJZcmJhVGxNTVF0VlkyVWJZbUE1S2xySkpEMUhIemZidUs5NXMxX09uaEh2czMzLVV3SE9sM2FfRGpOOVp4a0hUY2d2VA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 74 words
+**Estimated narration:** 78 words
 
-HOOK: Here's what happened: All You Need to Know About Encube Ethicals IPO - HDFC Sky.
+HOOK: Here's what happened: Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over Uploading... - Live Law.
 
 REPORTED DETAILS:
-All You Need to Know About Encube Ethicals IPO HDFC Sky
-Encube Ethicals IPO to Open on 3 December with ₹2,830 Crore Offer; Check Price Band, Lot Size and Key Dates Kotak Neo
-Encube Ethicals Limited has Rs 2,830 crores IPO The Financial World
-Encube Ethicals IPO: ₹2,830.79 Crore Offer for Sale Opens on December 3, 2026 Multibagg AI
+Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over Uploading...
+Supreme Court issues suo motu contempt notice to advocate Mathews Nedumpara for uploading court proceedings Bar and Bench
+Supreme Court to hear challenge to AR-15 bans The Hindu
+Can't recognise commercial crop cultivation as forest right to justify presence in forests: Supreme Court Down To Earth
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in encube ethicals ipo? Here are the reported details. Follow InfoRush for more.
+What happened in supreme court? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -201,7 +166,7 @@ What happened in encube ethicals ipo? Here are the reported details. Follow Info
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 35
+- Topics found: 40
 - Topics attempted: 2
 - Topics skipped: 0
 
