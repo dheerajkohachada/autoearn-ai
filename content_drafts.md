@@ -1,53 +1,48 @@
 # InfoRush Content Drafts
-Generated: 2026-12-02 05:36:03 UTC
+Generated: 2026-12-03 05:46:18 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: வழக்கு
+## Sports: sport
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Bahujan Samaj Party’s Tamil Nadu unit president Armstrong murdered in Chennai. He was attacked by a six-member gang near his house in Sembium, police have launched a hunt for the murderers. #1ShotNews | #Chennai | #BSP | #BahujanSamajParty | # - Instagram**
-- Publisher: Instagram
-- Published: Fri, 05 Jul 2024 07:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kQ0JDY0NBV0VwVlpDMi1qWkRhU01SQ3R1OUVNNTRfY3B3NlBXVFpsTVNtbHBoVnJmSTl1aFNlTENIODhUUUxZeWlDVEtwVy1nNnc?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Properly Harnessed, Sport Can Provide Viable Path to Global Peace, Social Justice, Speakers Tell General Assembly - UN Meetings Coverage and Press Releases**
+- Publisher: UN Meetings Coverage and Press Releases
+- Published: Wed, 02 Dec 2026 05:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aeEtZRjk2dHhEeTdsMF8tNU4xVVZQNEs2d05pb3JCOUFKbGVIX3lQRWRKNlB3bGZnMXVua0xEeFBxNnMzNnpvdUFjMU90VlFFX2lwUjdrVQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Gem Veeramani Case Update BREAKING | ஜெம் வீரமணி வழக்கு - SIT பதில் அளிக்க ஆணை | Chennai - News18 Tamil**
-- Publisher: News18 Tamil
-- Published: Fri, 27 Nov 2026 07:25:13 GMT
-- Article: https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGVXdHR3YnRoeHI2ZXRHWjlacDctd3p0VFp4S0JBVG9nUE9SUUVGMmt6cXNLQWhhUV9zR05sXzMwem1VWGZoT0ZrVEpPRGZJNHNIaUg5RlhQbTdzRXBDa3V1UkpiUFEzR0dhOTBlZmNqN3hWTWV1VEhlc1Y3MkdkUElORlN5emdSSUFwSmtzSUhHSmh3MF8zcnJxTHpxcUUyY3pzSw?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **FIA to Unite Global Motor Sport and Mobility Leaders in Shanghai for Landmark End-of-Year Gathering and Celebration - Federation Internationale de l'Automobile**
+- Publisher: Federation Internationale de l'Automobile
+- Published: Wed, 02 Dec 2026 12:51:00 GMT
+- Article: https://news.google.com/rss/articles/CBMitgFBVV95cUxOcllyQnVGeUxfMnQzZUlaNzNRLUI3aElONnNRaDRwS3JYWWc0QURIdzh2aW1oQ3F1X0RvM2xOMUx4M0U4aFNWU1lyYzNmTExqQktpbVVsSl9zZlB4a1BpUEtwUUk2bExLSU9fT2JEdWd6dVZ5YkFjUl9iNTFNOFF1dF9feHZqdTREeFl3aloxVVF4SlFEcjAwc2pRV0R4Y3dTZDhFV0RKT3VhU3BmTFdzQVVFeGhDZw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- He was attacked by a six-member gang near his house in Sembium, police have launched a hunt for the murderers.
-  - Publisher: Instagram
+- Properly Harnessed, Sport Can Provide Viable Path to Global Peace, Social Justice, Speakers Tell General Assembly UN Meetings Coverage and Press Releases
+  - Publisher: UN Meetings Coverage and Press Releases
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kQ0JDY0NBV0VwVlpDMi1qWkRhU01SQ3R1OUVNNTRfY3B3NlBXVFpsTVNtbHBoVnJmSTl1aFNlTENIODhUUUxZeWlDVEtwVy1nNnc?oc=5&hl=en-US&gl=US&ceid=US:en
-- Bahujan Samaj Party’s Tamil Nadu unit president Armstrong murdered in Chennai.
-  - Publisher: Instagram
+  - Link: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aeEtZRjk2dHhEeTdsMF8tNU4xVVZQNEs2d05pb3JCOUFKbGVIX3lQRWRKNlB3bGZnMXVua0xEeFBxNnMzNnpvdUFjMU90VlFFX2lwUjdrVQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- FIA to Unite Global Motor Sport and Mobility Leaders in Shanghai for Landmark End-of-Year Gathering and Celebration Federation Internationale de l'Automobile
+  - Publisher: Federation Internationale de l'Automobile
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kQ0JDY0NBV0VwVlpDMi1qWkRhU01SQ3R1OUVNNTRfY3B3NlBXVFpsTVNtbHBoVnJmSTl1aFNlTENIODhUUUxZeWlDVEtwVy1nNnc?oc=5&hl=en-US&gl=US&ceid=US:en
-- Gem Veeramani Case Update BREAKING | ஜெம் வீரமணி வழக்கு - SIT பதில் அளிக்க ஆணை | Chennai News18 Tamil
-  - Publisher: News18 Tamil
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGVXdHR3YnRoeHI2ZXRHWjlacDctd3p0VFp4S0JBVG9nUE9SUUVGMmt6cXNLQWhhUV9zR05sXzMwem1VWGZoT0ZrVEpPRGZJNHNIaUg5RlhQbTdzRXBDa3V1UkpiUFEzR0dhOTBlZmNqN3hWTWV1VEhlc1Y3MkdkUElORlN5emdSSUFwSmtzSUhHSmh3MF8zcnJxTHpxcUUyY3pzSw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxOcllyQnVGeUxfMnQzZUlaNzNRLUI3aElONnNRaDRwS3JYWWc0QURIdzh2aW1oQ3F1X0RvM2xOMUx4M0U4aFNWU1lyYzNmTExqQktpbVVsSl9zZlB4a1BpUEtwUUk2bExLSU9fT2JEdWd6dVZ5YkFjUl9iNTFNOFF1dF9feHZqdTREeFl3aloxVVF4SlFEcjAwc2pRV0R4Y3dTZDhFV0RKT3VhU3BmTFdzQVVFeGhDZw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 94 words
+**Estimated narration:** 69 words
 
-HOOK: Here's what happened: Bahujan Samaj Party’s Tamil Nadu unit president Armstrong murdered in Chennai. He was attacked by a six-member gang near his house in Sembium, police have launched a hunt for the murderers. #1ShotNews | #Chennai | #BSP | #BahujanSamajParty | # - Instagram.
+HOOK: Here's what happened: Properly Harnessed, Sport Can Provide Viable Path to Global Peace, Social Justice, Speakers Tell General Assembly - UN Meetings Coverage and Press Releases.
 
 REPORTED DETAILS:
-He was attacked by a six-member gang near his house in Sembium, police have launched a hunt for the murderers.
-Bahujan Samaj Party’s Tamil Nadu unit president Armstrong murdered in Chennai.
-Gem Veeramani Case Update BREAKING | ஜெம் வீரமணி வழக்கு - SIT பதில் அளிக்க ஆணை | Chennai News18 Tamil
+Properly Harnessed, Sport Can Provide Viable Path to Global Peace, Social Justice, Speakers Tell General Assembly UN Meetings Coverage and Press Releases
+FIA to Unite Global Motor Sport and Mobility Leaders in Shanghai for Landmark End-of-Year Gathering and Celebration Federation Internationale de l'Automobile
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in வழக்கு? Here are the reported details. Follow InfoRush for more.
+What happened in sport? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -64,89 +59,89 @@ What happened in வழக்கு? Here are the reported details. Follow InfoR
 
 ---
 
-## World News: supreme court
+## World News: श्रीलंका क्रिकेट टीम
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over Uploading... - Live Law**
-- Publisher: Live Law
-- Published: Tue, 01 Dec 2026 14:55:22 GMT
-- Article: https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaXFCN1FRUWJUNmZNQWhCTHFmSW5lUVJQcWN5LWJWS1dYcUZqUXZuMl9YRzhPSlFRRDNENHJpcFI3NFBBb0xLWV9YYnp0NjJmR3B0N2tQVVZIRUhqVDkxcjhsQ1o3MUhodFVoZUcxZHdxak40TldwVkxYYURHNDZyZml4TjJpUzhjeDRwSU43VTJnQ0VHZ0RLY0VQNkQ3VDE0NjhHNG40d1c0SjQzTTc3bVN3U2ZhVVV0UDFqa3Rsa3JuZU4xYlRUUkFQdDAtbUFqc29DMGF6bzdFbDdNRU5TbzRrTVhBaEZ6a3ZtRU1zSERmc0JJR0FmMNIB_gFBVV95cUxOU2QyMlJabFhwS1JrSVY5emZJZHdINzVobUtJR09qVUFKSmwwMGFUZzBLcW11TExhRjFRUUVxYTE1Y2UtLURxNkt4RTR6cTBhU1BhRzZvTnhzUUFrRkEtdlJVN09rTEpnSndLcEFZT0ZnZThwaWRfRUVKbkxfUXpuVXkzdVhGWjVWaGlCTm1DaUVrWjFjUHZsdEViTGxHcmdxSkNCSWM2TFB4cjlrWEVMb09YX2JCWHpNSXR1d213aFBwMVlDSi1uMVoyOUF3ckd0UnAzM0gyYWZ1cV9XT0NVcDdVV1hkWmJfY1RBVjhzaFhwTkRBajZaWGhiRGJ2QQ?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **SLA vs INDA, 1st Match, Tri Nation A Series in Sri Lanka 2026 - Commentary - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Thu, 03 Dec 2026 04:47:10 GMT
+- Article: https://news.google.com/rss/articles/CBMisAFBVV95cUxPNExMLVI4T29OTVFkM2ZSQlBsV3VfTHZZLVphMG1yWDZNeEpqMHNPLWxXN0lSNjNQeEdKdUNvV1Rzb0NCSVhFTDhzY0ZNSno0LWF1RloxNE1QbE0zOTFKWlJzd3RhSWI0NjlUNEJfQUhnM3hNSElVcTBPV0NCTWlhQnBiLVgzMDlzc3VUOFdGWU1GMFFSaEZzZF8zdS03VlRmSXlZQ256a2hKRy1HXzJvVA?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Supreme Court issues suo motu contempt notice to advocate Mathews Nedumpara for uploading court proceedings - Bar and Bench**
-- Publisher: Bar and Bench
-- Published: Tue, 01 Dec 2026 17:13:44 GMT
-- Article: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQW5oZjlXbEJXUVpnd2RkNU5SR1V1Sjhvc1BIS0Frc0FtQ2x1WVo4aGxmV21uQndsX0cyT2poSmpIZzlUaTUzdHdaRF9wZUxKXzB1NDNLVjVsdmFVeTlaSDNMTkd4bldjd0VzdU5iZl9FNXRvZ1hKQzNVd3ROZkRZU0EzNmxqWk9OZVJodFd6amhEWF8tU3M1a2V3dk9RcjdkRGs4cS12Y2xOZGt2Z210QlIxZVFodG5BbGZOSUhnc3ZsNDU5azNCQ0gtY1o3WXdwTXg1RmxrTFVyZ190T2NsS2VJVFdIQdIB8wFBVV95cUxOdXJsWllOMkJHMzZMZlVpVFhPSlQxNVhnZDdOdkw0NE1UQzlWSHczTU5DVWdRV3pDWG93N0hfN2g4dnpBWVprQjNEQkFSM3Rxa1Z6UWJXUUR2NVFldUJFOWh1d0lyNHczWTNJa012d1dzX0l4NzRjMnZzS3FCenhuXzJhOXJUcEplOW5CTlhfSmE2TnM3c0lLS1AwaVZncTN3ZUd3WG5qLWxfZXBfRERfNlpmY0dobkViMS04ZnU5VjlwSmVMcE1hbkc1bmw1bGlCU1UxdVBnb2hWNGNTSVR5Znd4VnJrTkNkMWZmY1BCektOX2s?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Full Scorecard of Sri Lanka Cricket XI vs India Tour Match 2026 - Score Report | ESPN.in - ESPN India**
+- Publisher: ESPN India
+- Published: Fri, 07 Aug 2026 08:24:03 GMT
+- Article: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlhWRVpMcHJBbThKbk5rUE11bnlFUHRwcjJGLTROaTc1ejgtcERac2twakYyUWFJYmpjR1ZGZEVscXhJNVo0Wld2YnZCcDc5Q0R1R01QSkMzTExxS1N2cGxJdDNzdUEwQlhGR1U5a1ZoZWpJdm12cXN0Sl9jZmtjazJ4MG80aElIZ0Z0X2pxRnBlWWV5eUtpdEZpd2xJRlB2dmExZlp4eXg?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **U.S. Supreme Court to hear challenge to AR-15 bans - The Hindu**
-- Publisher: The Hindu
-- Published: Wed, 02 Dec 2026 05:08:42 GMT
-- Article: https://news.google.com/rss/articles/CBMisgFBVV95cUxNVWh1Wktaak0yNW5MaTZSa3daeDVVLTJhQTFnZ2tsbWdHOHh3WW02aDFRSjc4MFZqdDFjcGxMTUVmSnNQRWxEZVJDQ0VUajFPM0c4UTRUczQ5RmhtRThja1dlZzRBc0Z5Um0xLXNPUHhTY3IyNzVSM3pWbE5rbWNuSTNoY055UkdqWXVDYnZSZF9DSkNBSDJNSkhtNTI5ei1FNzFHWXBfMnBBaVVaN016TVhR0gG4AUFVX3lxTE8xVUxoMW96YjUwVDBkc1Z2YmVRZmtHNTVMNDJ2cmpDU0JUSDNIT01UNTN6YWFhWGpMakdaUHZjNmpqU01GcjU3QzY1V3ZEM3NmMll1ZUFBazVnYnFkQVVKY1NPVmRVeHB6RFlxT0NEbXE2OTg5VXRrSEcyUnB3ekJvUDhSaHhyM0RyaHZBeVNyZU90LURZTGtHOVZJWWlrSDV2QzZlNXVyN1o0M25xQWx6UjBHekNtSm8?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **Sri Lanka A Cricket Team matches, scorecards, news and statistics - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Tue, 02 Aug 2016 09:36:32 GMT
+- Article: https://news.google.com/rss/articles/CBMibEFVX3lxTFBNalBheHJRcXZ5eENYS0NNX0VzUkloUHA1Q2RKeFhEcmZ6dkR6dDJlanJ2QXg3a3pLaEFRNzBILTlxeWdTRzFTRlRFcG11Wl92cjEwR0Z2aFVvZXlZVlkxMUd4RVVVUUJ2Y2dhTg?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **Can't recognise commercial crop cultivation as forest right to justify presence in forests: Supreme Court - Down To Earth**
-- Publisher: Down To Earth
-- Published: Wed, 02 Dec 2026 03:48:36 GMT
-- Article: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbFpNY2pnY0xPNkp3dVlSSmNQX3JBbHJ0Rmg1RGxTdF80M3dpd0pLT1dVZkxoemdOZ3dZY0swYzR3T2hKLWtSLS03c0s2RjZUci1waWRVN095MlRoZVdiWnI1YWlHUlNhWTJlLWV0YkpIZmEwVDVQNWlwODFXLUhqQmxUc3Vna2ZMN0tZR01NeHF3YkxBZXB4SGdlcUE1X3ctbW95bHNtZlNENHJXTHZZQW9rZUd4aVpDRGxZcXlPVTNFTzdZVEJfbUY5SzBneTNqbWU5NHJiWVBwd9IB5wFBVV95cUxNT0g4clNQMGxYR2E0Z25MeUY1dndybGgxMTNQU1BoQmRrckVmTl9tMzZZOTBrV2VhYW85eWxYWDdoZGtGSjNIbjZDTGhmazVKOVZkUVRTNVhMOXI5b19TRDYybDBNbk9leFh1TndmYklZaWxLUW1KN2NNVm4zb3VCSXNwMVRoMGpVYVNHZ0FiTTVaLW1jWmFINWpNUElzOGZlYUJvZU9aY0RRcjFBZWVyZ0RyWkQ1QjhaZkNvckExZWlMQVNyM3dvc2NvQXJWWU9sTU1UTGl3endqamIzWEhISkdycWJLOHc?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **Highlights: India vs Sri Lanka | 2nd Semi-Final | Asian Games 2026 - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Thu, 03 Dec 2026 04:31:31 GMT
+- Article: https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVNIdHBQOXBXSjVFb1IxdXRWVXFSMGZvZGJVdHBVTFBKVjcyaEJXREFRNGdFLXo2Z1RxQzB2WnI2aGtnYXZXMU1FUTZRanZaWC1ZN20zUGhybWRudzNpWEJFakNQX08zRHZyUWZ5UjcxSEFqdFZES0VTVlR4X2l2ZjdsZTVkcjN4RnNOUi1OcGttNW1KTUZZNg?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **Supreme Court Aravalli panel rejects 100-m rule, moots graded protection for landscape - The Indian Express**
-- Publisher: The Indian Express
-- Published: Wed, 02 Dec 2026 05:09:47 GMT
-- Article: https://news.google.com/rss/articles/CBMingFBVV95cUxObEpOZ2ltZk92dnlOYmRMZXBiTlFfMTE5ZV9tdDlxSUxuT2l0V0s5VERMMkd5TklRajN5cHB0NjRid0RCczB1b1ZaWjFaRndYdF8xTHRjZG4yc1VxLWZtSFZHcUlyS2xiYmpFd1RVck1kQng1MEJTS09COG5HSXBTeTVsNWM0UzNWQWI0NDZFVmRWbEZaYzhGR3hwNDZXQdIBpAFBVV95cUxOaUhnSzhGblo2NDVLUEpIdTVXZ1U3N3JFaFVtOUJUb3BZNmRRSmtGb01EOHg3US1abElWRHl5WjU1SGZxTFY2VHNmNFhvNGhvdjFJNnBYSVkwRjl1SVQ0TjJZcmJhVGxNTVF0VlkyVWJZbUE1S2xySkpEMUhIemZidUs5NXMxX09uaEh2czMzLVV3SE9sM2FfRGpOOVp4a0hUY2d2VA?oc=5&hl=en-US&gl=US&ceid=US:en
+5. **Sri Lanka Cricket Team matches, scorecards, news and statistics - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Fri, 27 May 2016 09:43:29 GMT
+- Article: https://news.google.com/rss/articles/CBMiakFVX3lxTE1venZDZDJOQ2R2M2xmQ21EV0FGU1dCMURVR09xRnpVOXl5YlFMeEVFNjlNT1lLTjVkV0FNR09yMXFpUGNXdFpzVjBBaWk2NVlwNmR2UE1KSHpYTHl0M1dKa0dmWWNqdUV0a1E?oc=5&hl=en-US&gl=US&ceid=US:en
 
-6. **Section 45 Evidence Act: Supreme Court Explains Why Handwriting Expert Opinion Cannot Be Sole Basis For... - LawBeat**
-- Publisher: LawBeat
-- Published: Tue, 01 Dec 2026 13:50:29 GMT
-- Article: https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWmNTY0ZNdGI1Z0pENVVuZjh5V1dybkhZNTlyVmhpVjRXblA0cktMV2FERGtTMkxaWlJSeXNMeEhTZlQxdW93enZGcnZmUWswRHNNaENmZ1RPQUpuNWJuWldZNTRWeTBpd0RtTXBVQktxU3FHLV82cE9xZ0RCRFFVbjlxWlpVd09RSWZ3Q0k5dzFjR3p6bDdZQURyeGxCZmpKaHlfbjlSVlQ0RWpCTTJkU3pNQlFJZ0VGRV9UOVhPa0Iya1RUWmU4NW1xUkQ2VHJHMGgyYVZlQmJoUWx2RC1Xc2kwRHJHUDVfbXk2b3N0RHpYTGJfdWF30gH8AUFVX3lxTFBUTS0wWEhHd3ZmckpPSDFfNlpjZ043dlpfQTZiTWhkdmxIaEhqeFRJYWxiR2FFajR0dUM0V2lOV2w0NGhTMGJTZ2dlSzFEbnd1RzEtT0ZkeFE4OUllT2dFOXRQSVhCekIzU2pDb21xVkY1dmJ3MW1RUGtub3BFdHNWUHAtZDctWmg1WHpRRGUzM0MwQnpRRU84RUcwNXhVWlZ5czRab1k5ZzFTYlBoUzc4TXFySnZNZEk2Tl9pZ2lHamxodGJ2cERsLXJ1TEV1ZjNsd2FSdGpIdjFfNFhIQmdaNHFGUG5NZDhCdVh5WTJSTjR5a0xCeUN4WHJfNw?oc=5
+6. **PAK vs SL, 50th Match, Super 8 Group 2 (Y3 v Y4), ICC Men's T20 World Cup 2026 - Scorecard - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Wed, 02 Dec 2026 17:13:07 GMT
+- Article: https://news.google.com/rss/articles/CBMixgFBVV95cUxOV19XT3JBMlBtU01vSEs4U2hDZVVTWF82VjYtVUVyT0UweEhkbmVxNHZuYnpRcFBLWlFKQ0hRNDVDeFA3ZHRETThqSmxHeVA4ejQzem5tMWVKZHpiUWl6RHM3SjF1eWRQT1NFWElrTGZRTTItYkd6eXFDU0YxbEx4VGNEM3BiVWc4aTdicnY4MUZLT0RiRDl2Q2htN00xdHd1YjNsYmVuSWlqcm02MXhLSzhmczhQZnJXX2pNWGFtQW4zc1pLT0E?oc=5
 
-7. **Wife kept as guarantor, Supreme Court lets man go to Singapore - The Times of India**
-- Publisher: The Times of India
-- Published: Tue, 01 Dec 2026 19:46:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQellIZ3JKT0Z4Z0pzVHZ1WGRiQlNQNEdYLXRLMWZ1Y21DcDZLMzFZVlhnZFhCNl9KSzhzNHVxb0F0eXlMMzNzcGxxOGN1cEJya1ZLNUpzV2t4THE1dHoybEhTSHd0ajZMa0xJUnRaZUV0akhsM0ItbUp1Ql8tcEFOcDI1Nld5TTdJemNVeFIwSG1DRjZ5TmpraWpCa1diV28zR1ZITkhzanVIRjFIcUJfb2NUOEY3YURIRG9hb0JTRzVKVjhTMG5OedIBzgFBVV95cUxPLTJpSVNjdzFGVWdCWWhfeWlBMnAzYk1HSEJuZ2hMMDllTnJyN0cxbnhGWXRncVJtOG1NNkoxUDgwdXcxWUp1QnNUSy1GUGhzNUg3U2JJZm4xUXRfVzBtV0ltdzltNjFmMGhrVENpdXdQOUlRWEtMc00xTDBvRVE1ZTNZNERZQ2M5OVV6THU3MWk5Ymc5QVFGUlBLcEpxVGNUbzByaHZVWFVDUThVNnNoWHZFbDQ0V2hJMUd6Q0VOazJFbjBCTXAzb2VPZXJTUQ?oc=5
+7. **SLCXI vs IND, 3-Day Warm-up Match, India tour of Sri Lanka 2026 - Commentary - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Fri, 07 Aug 2026 13:11:40 GMT
+- Article: https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkpXeWNXMUduT24tY2hSMUF5czVYckV4UUpVQjBjaVFUVFl1YnQzd0VyaG5Ga2FsNkU4Ti1DMVBjbG4tWVpKcWI1c1N6M1RpdEdJclUxLTFhazQ3YlMxaUxrLUVxenVEalJFVGNHdE1ZbHZJc1hUQ1RkNTFHX1k4SmQzbkpTdHpMR3pacjJabzVwUWk5U0M4dlI0dEdIeUFaY2NSTkVNU0kwdUQ3T0RmVThyRQ?oc=5
 
-8. **“Constitutional chaos” and “crocodile tears” | Contempt over Deepathoon - Supreme Court Observer**
-- Publisher: Supreme Court Observer
-- Published: Wed, 02 Dec 2026 03:10:46 GMT
-- Article: https://news.google.com/rss/articles/CBMiogFBVV95cUxNVkljYmgzdVlObHZNRDZZMG1DZHZhdGdsMXFGT09WNGVrQWpxUExpRU5hLVBzOUoyWFhIVUVyQzFaTHp0amxmMU9nNEhPdlVBdmtMT2drWVdLTVF3WlUya1RTVWtfT2VjazJ0c0lSNmFiY1M0MzJFc04zS2lPU2g1aS00Q25nelVJZGM4T3paNGdnZGVLVXd5MnpRdlJYRmZWNmc?oc=5
+8. **SLA vs INDA, 4th Match, Tri Nation A Series in Sri Lanka 2026 - Commentary - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Wed, 02 Dec 2026 20:33:46 GMT
+- Article: https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXZDQ05fSVZkV1hpLTlVV3dWc2M4eXJPLTRLOXFxb0U4ZjJZSjFBNWVEcTFESFZKb0JmbF9RZmpzTG9HREt2eVlhNlFVd1Z5dWhaaWlqTjJqd1BZRTVmS01iZWhmOEdDYnVXMDNqNEhiQ3o1UWgzY3NQMC16UjFGbmVOQjlBbW5pU0xfenVhb04wamg3bVBsd1VXVDEzd3d5Mzl0U1ZxMWQ5WmZDbUZmdQ?oc=5
 
 ### Extracted information
-- Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over Uploading...
-  - Publisher: Live Law
+- SLA vs INDA, 1st Match, Tri Nation A Series in Sri Lanka 2026 - Commentary Cricbuzz
+  - Publisher: Cricbuzz
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxNaXFCN1FRUWJUNmZNQWhCTHFmSW5lUVJQcWN5LWJWS1dYcUZqUXZuMl9YRzhPSlFRRDNENHJpcFI3NFBBb0xLWV9YYnp0NjJmR3B0N2tQVVZIRUhqVDkxcjhsQ1o3MUhodFVoZUcxZHdxak40TldwVkxYYURHNDZyZml4TjJpUzhjeDRwSU43VTJnQ0VHZ0RLY0VQNkQ3VDE0NjhHNG40d1c0SjQzTTc3bVN3U2ZhVVV0UDFqa3Rsa3JuZU4xYlRUUkFQdDAtbUFqc29DMGF6bzdFbDdNRU5TbzRrTVhBaEZ6a3ZtRU1zSERmc0JJR0FmMNIB_gFBVV95cUxOU2QyMlJabFhwS1JrSVY5emZJZHdINzVobUtJR09qVUFKSmwwMGFUZzBLcW11TExhRjFRUUVxYTE1Y2UtLURxNkt4RTR6cTBhU1BhRzZvTnhzUUFrRkEtdlJVN09rTEpnSndLcEFZT0ZnZThwaWRfRUVKbkxfUXpuVXkzdVhGWjVWaGlCTm1DaUVrWjFjUHZsdEViTGxHcmdxSkNCSWM2TFB4cjlrWEVMb09YX2JCWHpNSXR1d213aFBwMVlDSi1uMVoyOUF3ckd0UnAzM0gyYWZ1cV9XT0NVcDdVV1hkWmJfY1RBVjhzaFhwTkRBajZaWGhiRGJ2QQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- Supreme Court issues suo motu contempt notice to advocate Mathews Nedumpara for uploading court proceedings Bar and Bench
-  - Publisher: Bar and Bench
+  - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPNExMLVI4T29OTVFkM2ZSQlBsV3VfTHZZLVphMG1yWDZNeEpqMHNPLWxXN0lSNjNQeEdKdUNvV1Rzb0NCSVhFTDhzY0ZNSno0LWF1RloxNE1QbE0zOTFKWlJzd3RhSWI0NjlUNEJfQUhnM3hNSElVcTBPV0NCTWlhQnBiLVgzMDlzc3VUOFdGWU1GMFFSaEZzZF8zdS03VlRmSXlZQ256a2hKRy1HXzJvVA?oc=5&hl=en-US&gl=US&ceid=US:en
+- Full Scorecard of Sri Lanka Cricket XI vs India Tour Match 2026 - Score Report | ESPN.in ESPN India
+  - Publisher: ESPN India
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQW5oZjlXbEJXUVpnd2RkNU5SR1V1Sjhvc1BIS0Frc0FtQ2x1WVo4aGxmV21uQndsX0cyT2poSmpIZzlUaTUzdHdaRF9wZUxKXzB1NDNLVjVsdmFVeTlaSDNMTkd4bldjd0VzdU5iZl9FNXRvZ1hKQzNVd3ROZkRZU0EzNmxqWk9OZVJodFd6amhEWF8tU3M1a2V3dk9RcjdkRGs4cS12Y2xOZGt2Z210QlIxZVFodG5BbGZOSUhnc3ZsNDU5azNCQ0gtY1o3WXdwTXg1RmxrTFVyZ190T2NsS2VJVFdIQdIB8wFBVV95cUxOdXJsWllOMkJHMzZMZlVpVFhPSlQxNVhnZDdOdkw0NE1UQzlWSHczTU5DVWdRV3pDWG93N0hfN2g4dnpBWVprQjNEQkFSM3Rxa1Z6UWJXUUR2NVFldUJFOWh1d0lyNHczWTNJa012d1dzX0l4NzRjMnZzS3FCenhuXzJhOXJUcEplOW5CTlhfSmE2TnM3c0lLS1AwaVZncTN3ZUd3WG5qLWxfZXBfRERfNlpmY0dobkViMS04ZnU5VjlwSmVMcE1hbkc1bmw1bGlCU1UxdVBnb2hWNGNTSVR5Znd4VnJrTkNkMWZmY1BCektOX2s?oc=5&hl=en-US&gl=US&ceid=US:en
-- Supreme Court to hear challenge to AR-15 bans The Hindu
-  - Publisher: The Hindu
+  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlhWRVpMcHJBbThKbk5rUE11bnlFUHRwcjJGLTROaTc1ejgtcERac2twakYyUWFJYmpjR1ZGZEVscXhJNVo0Wld2YnZCcDc5Q0R1R01QSkMzTExxS1N2cGxJdDNzdUEwQlhGR1U5a1ZoZWpJdm12cXN0Sl9jZmtjazJ4MG80aElIZ0Z0X2pxRnBlWWV5eUtpdEZpd2xJRlB2dmExZlp4eXg?oc=5&hl=en-US&gl=US&ceid=US:en
+- Sri Lanka A Cricket Team matches, scorecards, news and statistics Cricbuzz
+  - Publisher: Cricbuzz
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxNVWh1Wktaak0yNW5MaTZSa3daeDVVLTJhQTFnZ2tsbWdHOHh3WW02aDFRSjc4MFZqdDFjcGxMTUVmSnNQRWxEZVJDQ0VUajFPM0c4UTRUczQ5RmhtRThja1dlZzRBc0Z5Um0xLXNPUHhTY3IyNzVSM3pWbE5rbWNuSTNoY055UkdqWXVDYnZSZF9DSkNBSDJNSkhtNTI5ei1FNzFHWXBfMnBBaVVaN016TVhR0gG4AUFVX3lxTE8xVUxoMW96YjUwVDBkc1Z2YmVRZmtHNTVMNDJ2cmpDU0JUSDNIT01UNTN6YWFhWGpMakdaUHZjNmpqU01GcjU3QzY1V3ZEM3NmMll1ZUFBazVnYnFkQVVKY1NPVmRVeHB6RFlxT0NEbXE2OTg5VXRrSEcyUnB3ekJvUDhSaHhyM0RyaHZBeVNyZU90LURZTGtHOVZJWWlrSDV2QzZlNXVyN1o0M25xQWx6UjBHekNtSm8?oc=5&hl=en-US&gl=US&ceid=US:en
-- Can't recognise commercial crop cultivation as forest right to justify presence in forests: Supreme Court Down To Earth
-  - Publisher: Down To Earth
+  - Link: https://news.google.com/rss/articles/CBMibEFVX3lxTFBNalBheHJRcXZ5eENYS0NNX0VzUkloUHA1Q2RKeFhEcmZ6dkR6dDJlanJ2QXg3a3pLaEFRNzBILTlxeWdTRzFTRlRFcG11Wl92cjEwR0Z2aFVvZXlZVlkxMUd4RVVVUUJ2Y2dhTg?oc=5&hl=en-US&gl=US&ceid=US:en
+- Highlights: India vs Sri Lanka | 2nd Semi-Final | Asian Games 2026 Cricbuzz
+  - Publisher: Cricbuzz
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbFpNY2pnY0xPNkp3dVlSSmNQX3JBbHJ0Rmg1RGxTdF80M3dpd0pLT1dVZkxoemdOZ3dZY0swYzR3T2hKLWtSLS03c0s2RjZUci1waWRVN095MlRoZVdiWnI1YWlHUlNhWTJlLWV0YkpIZmEwVDVQNWlwODFXLUhqQmxUc3Vna2ZMN0tZR01NeHF3YkxBZXB4SGdlcUE1X3ctbW95bHNtZlNENHJXTHZZQW9rZUd4aVpDRGxZcXlPVTNFTzdZVEJfbUY5SzBneTNqbWU5NHJiWVBwd9IB5wFBVV95cUxNT0g4clNQMGxYR2E0Z25MeUY1dndybGgxMTNQU1BoQmRrckVmTl9tMzZZOTBrV2VhYW85eWxYWDdoZGtGSjNIbjZDTGhmazVKOVZkUVRTNVhMOXI5b19TRDYybDBNbk9leFh1TndmYklZaWxLUW1KN2NNVm4zb3VCSXNwMVRoMGpVYVNHZ0FiTTVaLW1jWmFINWpNUElzOGZlYUJvZU9aY0RRcjFBZWVyZ0RyWkQ1QjhaZkNvckExZWlMQVNyM3dvc2NvQXJWWU9sTU1UTGl3endqamIzWEhISkdycWJLOHc?oc=5&hl=en-US&gl=US&ceid=US:en
-- Supreme Court Aravalli panel rejects 100-m rule, moots graded protection for landscape The Indian Express
-  - Publisher: The Indian Express
+  - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVNIdHBQOXBXSjVFb1IxdXRWVXFSMGZvZGJVdHBVTFBKVjcyaEJXREFRNGdFLXo2Z1RxQzB2WnI2aGtnYXZXMU1FUTZRanZaWC1ZN20zUGhybWRudzNpWEJFakNQX08zRHZyUWZ5UjcxSEFqdFZES0VTVlR4X2l2ZjdsZTVkcjN4RnNOUi1OcGttNW1KTUZZNg?oc=5&hl=en-US&gl=US&ceid=US:en
+- Sri Lanka Cricket Team matches, scorecards, news and statistics Cricbuzz
+  - Publisher: Cricbuzz
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxObEpOZ2ltZk92dnlOYmRMZXBiTlFfMTE5ZV9tdDlxSUxuT2l0V0s5VERMMkd5TklRajN5cHB0NjRid0RCczB1b1ZaWjFaRndYdF8xTHRjZG4yc1VxLWZtSFZHcUlyS2xiYmpFd1RVck1kQng1MEJTS09COG5HSXBTeTVsNWM0UzNWQWI0NDZFVmRWbEZaYzhGR3hwNDZXQdIBpAFBVV95cUxOaUhnSzhGblo2NDVLUEpIdTVXZ1U3N3JFaFVtOUJUb3BZNmRRSmtGb01EOHg3US1abElWRHl5WjU1SGZxTFY2VHNmNFhvNGhvdjFJNnBYSVkwRjl1SVQ0TjJZcmJhVGxNTVF0VlkyVWJZbUE1S2xySkpEMUhIemZidUs5NXMxX09uaEh2czMzLVV3SE9sM2FfRGpOOVp4a0hUY2d2VA?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMiakFVX3lxTE1venZDZDJOQ2R2M2xmQ21EV0FGU1dCMURVR09xRnpVOXl5YlFMeEVFNjlNT1lLTjVkV0FNR09yMXFpUGNXdFpzVjBBaWk2NVlwNmR2UE1KSHpYTHl0M1dKa0dmWWNqdUV0a1E?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 78 words
+**Estimated narration:** 79 words
 
-HOOK: Here's what happened: Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over Uploading... - Live Law.
+HOOK: Here's what happened: SLA vs INDA, 1st Match, Tri Nation A Series in Sri Lanka 2026 - Commentary - Cricbuzz.
 
 REPORTED DETAILS:
-Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over Uploading...
-Supreme Court issues suo motu contempt notice to advocate Mathews Nedumpara for uploading court proceedings Bar and Bench
-Supreme Court to hear challenge to AR-15 bans The Hindu
-Can't recognise commercial crop cultivation as forest right to justify presence in forests: Supreme Court Down To Earth
+SLA vs INDA, 1st Match, Tri Nation A Series in Sri Lanka 2026 - Commentary Cricbuzz
+Full Scorecard of Sri Lanka Cricket XI vs India Tour Match 2026 - Score Report | ESPN.in ESPN India
+Sri Lanka A Cricket Team matches, scorecards, news and statistics Cricbuzz
+Highlights: India vs Sri Lanka | 2nd Semi-Final | Asian Games 2026 Cricbuzz
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in supreme court? Here are the reported details. Follow InfoRush for more.
+What happened in श्रीलंका क्रिकेट टीम? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -166,7 +161,7 @@ What happened in supreme court? Here are the reported details. Follow InfoRush f
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 40
+- Topics found: 39
 - Topics attempted: 2
 - Topics skipped: 0
 
