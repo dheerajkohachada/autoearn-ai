@@ -1,48 +1,68 @@
 # InfoRush Content Drafts
-Generated: 2026-12-03 05:46:18 UTC
+Generated: 2026-12-04 04:43:47 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## Sports: sport
+## World News: monetary policy
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Properly Harnessed, Sport Can Provide Viable Path to Global Peace, Social Justice, Speakers Tell General Assembly - UN Meetings Coverage and Press Releases**
-- Publisher: UN Meetings Coverage and Press Releases
-- Published: Wed, 02 Dec 2026 05:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aeEtZRjk2dHhEeTdsMF8tNU4xVVZQNEs2d05pb3JCOUFKbGVIX3lQRWRKNlB3bGZnMXVua0xEeFBxNnMzNnpvdUFjMU90VlFFX2lwUjdrVQ?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **AI and its Implications for Monetary Policy and Financial Stability - International Monetary Fund | IMF**
+- Publisher: International Monetary Fund | IMF
+- Published: Thu, 03 Dec 2026 05:31:46 GMT
+- Article: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU21Rd19pcHpjeW1vWWZfWkJqQ1NtazUzUlo2TlQzYWhLeWJIVmNobkx5SmpoODJqX0hGeFJYOTRJSERaU2RDekJCWWFPZjJXVG05YnZ5VVhBdDJVRXduRW54dmFvVzRtVy0tNW8tQnl4bFZLSFVibHF5bkFuMWdnNW5PeGtld1d4R2Q1Nm1pWlR1RUxQeENoSjFTSlVqa2w5TzljT2VITTNqTDlKRnpyX2J5TDlhbHRaV3Y1enU0TkNMdw?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **FIA to Unite Global Motor Sport and Mobility Leaders in Shanghai for Landmark End-of-Year Gathering and Celebration - Federation Internationale de l'Automobile**
-- Publisher: Federation Internationale de l'Automobile
-- Published: Wed, 02 Dec 2026 12:51:00 GMT
-- Article: https://news.google.com/rss/articles/CBMitgFBVV95cUxOcllyQnVGeUxfMnQzZUlaNzNRLUI3aElONnNRaDRwS3JYWWc0QURIdzh2aW1oQ3F1X0RvM2xOMUx4M0U4aFNWU1lyYzNmTExqQktpbVVsSl9zZlB4a1BpUEtwUUk2bExLSU9fT2JEdWd6dVZ5YkFjUl9iNTFNOFF1dF9feHZqdTREeFl3aloxVVF4SlFEcjAwc2pRV0R4Y3dTZDhFV0RKT3VhU3BmTFdzQVVFeGhDZw?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **High Inflation, Higher Growth: India’s Situationship With Monetary Policy - orfonline.org**
+- Publisher: orfonline.org
+- Published: Thu, 03 Dec 2026 11:54:57 GMT
+- Article: https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFk2M2g1cjdhMzZ0d0pBX2dLQ3VUN0dLNEROOXpMTVN5TkFqLVRNVE5UZFpyOHFfTmNHTzRGTEh2TGNjUmU3RTJVR01tLTJBVVpmYjNLQUxsMHZFQ3AyQ05VYzVneFhJMUlaVWFhazFKdnAyeUJUTzh5NGlsS2IxZ3pFbFp3VnRCWTRvSkpIRzU2NVpPa1JuTkJoQmctMlV3MXpwY2ZVTDYxYS1DLUYw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+3. **‘Gold is a financial asset, not a monetary talisman’ for central bank reserves – IMF - Kitco**
+- Publisher: Kitco
+- Published: Thu, 03 Dec 2026 19:46:16 GMT
+- Article: https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0QxYmczU0ppLVJSWEUtVU9ab0hmMmxxRHRSRTlBNjBtSGNqNWxnR2dKSVZFRDdJMHJ5TDdrbEdmODNhQ0dyWXZldlZjZmhHMVA0NzZwcm1FeklMdVcyYkZVVjRqWG5iZkhNR2ptRG1RQTU1OUhSVmZHV0MzN2UxRTBUZzgxYjlTRFJISEFNQUJVa0dGQzdFeWpLSEprQ2JKenFHYTJMSGYxajRGSlpFS3NVdHo?oc=5&hl=en-US&gl=US&ceid=US:en
+
+4. **Stock markets inch higher in early trade ahead of RBI monetary policy decision - The New Indian Express**
+- Publisher: The New Indian Express
+- Published: Fri, 04 Dec 2026 04:25:48 GMT
+- Article: https://news.google.com/rss/articles/CBMizAFBVV95cUxPaEhwaDkwRlFBQnAxRUJ5V2QzTHlOMkNOU1R3NjExbzJMNjNDUmlEUGFKSXMyOTAzc1B4WjB4T1R4NXdhZkU3NGVKeEYyandkZ1U5YWFIbGVYWFZtZnNQTWlqUk9YVkFkWGxtVWlvdmEtLXI5aE0za3otblZYSmtSb3RuTVhvTURNZ1E4dWtSX3BzZnBWR0JxaXJaTjQ3cko0b3J2OVVscEsxcVFNMGZHTW5Xalg2b1NNSTZfeXRzdGVJN3dxZU9lbXVoTjHSAdoBQVVfeXFMT1RsRmNUNVhZU1Y1WVoxOUFQUk1xclhid05iLWhtZE9UdmEzQkhkLXdyZS1nTTJoS3ZTR2F6SVM0dWNWSUZQT0FmY1J5el84bFRkQkdNc0tXRVNPMU1vcjlnVlRZQWlubDdzT1VtcGNnUnpfdl9FRjhFWE5oRGs5U0Znb1V5cXBRSGo3OG5HUlA2S1EwS3hta25PZUx4aDN4RFVfSEZVMHE3ZWpsczB4SDZHaEJvbXUyYy1yUjNYLTZXVGJYYmpTT0ZVZFZFNHBMTTV3ek0zcjB2Y0E?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- Properly Harnessed, Sport Can Provide Viable Path to Global Peace, Social Justice, Speakers Tell General Assembly UN Meetings Coverage and Press Releases
-  - Publisher: UN Meetings Coverage and Press Releases
+- AI and its Implications for Monetary Policy and Financial Stability International Monetary Fund | IMF
+  - Publisher: International Monetary Fund | IMF
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aeEtZRjk2dHhEeTdsMF8tNU4xVVZQNEs2d05pb3JCOUFKbGVIX3lQRWRKNlB3bGZnMXVua0xEeFBxNnMzNnpvdUFjMU90VlFFX2lwUjdrVQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- FIA to Unite Global Motor Sport and Mobility Leaders in Shanghai for Landmark End-of-Year Gathering and Celebration Federation Internationale de l'Automobile
-  - Publisher: Federation Internationale de l'Automobile
+  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU21Rd19pcHpjeW1vWWZfWkJqQ1NtazUzUlo2TlQzYWhLeWJIVmNobkx5SmpoODJqX0hGeFJYOTRJSERaU2RDekJCWWFPZjJXVG05YnZ5VVhBdDJVRXduRW54dmFvVzRtVy0tNW8tQnl4bFZLSFVibHF5bkFuMWdnNW5PeGtld1d4R2Q1Nm1pWlR1RUxQeENoSjFTSlVqa2w5TzljT2VITTNqTDlKRnpyX2J5TDlhbHRaV3Y1enU0TkNMdw?oc=5&hl=en-US&gl=US&ceid=US:en
+- High Inflation, Higher Growth: India’s Situationship With Monetary Policy orfonline.org
+  - Publisher: orfonline.org
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxOcllyQnVGeUxfMnQzZUlaNzNRLUI3aElONnNRaDRwS3JYWWc0QURIdzh2aW1oQ3F1X0RvM2xOMUx4M0U4aFNWU1lyYzNmTExqQktpbVVsSl9zZlB4a1BpUEtwUUk2bExLSU9fT2JEdWd6dVZ5YkFjUl9iNTFNOFF1dF9feHZqdTREeFl3aloxVVF4SlFEcjAwc2pRV0R4Y3dTZDhFV0RKT3VhU3BmTFdzQVVFeGhDZw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFk2M2g1cjdhMzZ0d0pBX2dLQ3VUN0dLNEROOXpMTVN5TkFqLVRNVE5UZFpyOHFfTmNHTzRGTEh2TGNjUmU3RTJVR01tLTJBVVpmYjNLQUxsMHZFQ3AyQ05VYzVneFhJMUlaVWFhazFKdnAyeUJUTzh5NGlsS2IxZ3pFbFp3VnRCWTRvSkpIRzU2NVpPa1JuTkJoQmctMlV3MXpwY2ZVTDYxYS1DLUYw?oc=5&hl=en-US&gl=US&ceid=US:en
+- ‘Gold is a financial asset, not a monetary talisman’ for central bank reserves – IMF Kitco
+  - Publisher: Kitco
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0QxYmczU0ppLVJSWEUtVU9ab0hmMmxxRHRSRTlBNjBtSGNqNWxnR2dKSVZFRDdJMHJ5TDdrbEdmODNhQ0dyWXZldlZjZmhHMVA0NzZwcm1FeklMdVcyYkZVVjRqWG5iZkhNR2ptRG1RQTU1OUhSVmZHV0MzN2UxRTBUZzgxYjlTRFJISEFNQUJVa0dGQzdFeWpLSEprQ2JKenFHYTJMSGYxajRGSlpFS3NVdHo?oc=5&hl=en-US&gl=US&ceid=US:en
+- Stock markets inch higher in early trade ahead of RBI monetary policy decision The New Indian Express
+  - Publisher: The New Indian Express
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxPaEhwaDkwRlFBQnAxRUJ5V2QzTHlOMkNOU1R3NjExbzJMNjNDUmlEUGFKSXMyOTAzc1B4WjB4T1R4NXdhZkU3NGVKeEYyandkZ1U5YWFIbGVYWFZtZnNQTWlqUk9YVkFkWGxtVWlvdmEtLXI5aE0za3otblZYSmtSb3RuTVhvTURNZ1E4dWtSX3BzZnBWR0JxaXJaTjQ3cko0b3J2OVVscEsxcVFNMGZHTW5Xalg2b1NNSTZfeXRzdGVJN3dxZU9lbXVoTjHSAdoBQVVfeXFMT1RsRmNUNVhZU1Y1WVoxOUFQUk1xclhid05iLWhtZE9UdmEzQkhkLXdyZS1nTTJoS3ZTR2F6SVM0dWNWSUZQT0FmY1J5el84bFRkQkdNc0tXRVNPMU1vcjlnVlRZQWlubDdzT1VtcGNnUnpfdl9FRjhFWE5oRGs5U0Znb1V5cXBRSGo3OG5HUlA2S1EwS3hta25PZUx4aDN4RFVfSEZVMHE3ZWpsczB4SDZHaEJvbXUyYy1yUjNYLTZXVGJYYmpTT0ZVZFZFNHBMTTV3ek0zcjB2Y0E?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 69 words
+**Estimated narration:** 77 words
 
-HOOK: Here's what happened: Properly Harnessed, Sport Can Provide Viable Path to Global Peace, Social Justice, Speakers Tell General Assembly - UN Meetings Coverage and Press Releases.
+HOOK: Here's what happened: AI and its Implications for Monetary Policy and Financial Stability - International Monetary Fund | IMF.
 
 REPORTED DETAILS:
-Properly Harnessed, Sport Can Provide Viable Path to Global Peace, Social Justice, Speakers Tell General Assembly UN Meetings Coverage and Press Releases
-FIA to Unite Global Motor Sport and Mobility Leaders in Shanghai for Landmark End-of-Year Gathering and Celebration Federation Internationale de l'Automobile
+AI and its Implications for Monetary Policy and Financial Stability International Monetary Fund | IMF
+High Inflation, Higher Growth: India’s Situationship With Monetary Policy orfonline.org
+‘Gold is a financial asset, not a monetary talisman’ for central bank reserves – IMF Kitco
+Stock markets inch higher in early trade ahead of RBI monetary policy decision The New Indian Express
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in sport? Here are the reported details. Follow InfoRush for more.
+What happened in monetary policy? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -59,89 +79,55 @@ What happened in sport? Here are the reported details. Follow InfoRush for more.
 
 ---
 
-## World News: श्रीलंका क्रिकेट टीम
-**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: ദുല്ഖര് സല്മാന്
+**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **SLA vs INDA, 1st Match, Tri Nation A Series in Sri Lanka 2026 - Commentary - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Thu, 03 Dec 2026 04:47:10 GMT
-- Article: https://news.google.com/rss/articles/CBMisAFBVV95cUxPNExMLVI4T29OTVFkM2ZSQlBsV3VfTHZZLVphMG1yWDZNeEpqMHNPLWxXN0lSNjNQeEdKdUNvV1Rzb0NCSVhFTDhzY0ZNSno0LWF1RloxNE1QbE0zOTFKWlJzd3RhSWI0NjlUNEJfQUhnM3hNSElVcTBPV0NCTWlhQnBiLVgzMDlzc3VUOFdGWU1GMFFSaEZzZF8zdS03VlRmSXlZQ256a2hKRy1HXzJvVA?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Kurup Part 2: 'കുറുപ്പ്' നിര്‍ത്തിയിടത്തുനിന്ന് 'അലക്സാണ്ടര്‍' തുടങ്ങും; ദുല്‍ഖര്‍ ചിത്രത്തിന് രണ്ടാംഭാഗം - Asianet News Malayalam**
+- Publisher: Asianet News Malayalam
+- Published: Wed, 15 Dec 2021 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeTBDNmEyaFg4UkdXclpZNG1CczJsbC05c2R3S1ljQ1I0TW9ydjlfbnJuSl9KS3FjYzNpUnhvQmt2OGdrbG1ZWTBHWnlzandieDIyQ1FZWk5xcFpZbm1KMTNMUHB6RmotYURObzdHaE02bS1FWU5pelJwRk8tMTBaWlFWUzAxaHNYNHVTN0pfWGx0Y1NaN2dNN2VwVGpXR3RaVlE1ZlhxNVNkQ3VNU00zYlJFQmRjd05Edm9xT0lteEE5Nm1LTTlTYzh5U1FfeGZNTmpEMnA5TdIB3AFBVV95cUxQOVctT3pTOXhTZUdSc1IyUFRCZ0RiSjdyYnl2WVQ5YmhMTmF5ZW93S1JRcHZpbVBmdFhQOEhFb0tINVdGNEQxLTI4Sjl4U0Y1Y0lPTDdENllBbW1yMG9zSFZ4TlZKRzFFNElaQXd6MUx4VkZLUVdkelRULWlXd0VkWmFmTjd5UlZBTm9kOC01TGh1bFBMbXgtZlViRFNMY2hYdzFZVndqckg1Y0VqeDA2WEQ3YWtwRVJrSS1VbU9ya0JTRUJsNlNsZF82MDBFd1k0RkVIVE5BZVE0V0E4?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Full Scorecard of Sri Lanka Cricket XI vs India Tour Match 2026 - Score Report | ESPN.in - ESPN India**
-- Publisher: ESPN India
-- Published: Fri, 07 Aug 2026 08:24:03 GMT
-- Article: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlhWRVpMcHJBbThKbk5rUE11bnlFUHRwcjJGLTROaTc1ejgtcERac2twakYyUWFJYmpjR1ZGZEVscXhJNVo0Wld2YnZCcDc5Q0R1R01QSkMzTExxS1N2cGxJdDNzdUEwQlhGR1U5a1ZoZWpJdm12cXN0Sl9jZmtjazJ4MG80aElIZ0Z0X2pxRnBlWWV5eUtpdEZpd2xJRlB2dmExZlp4eXg?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Hey Sinamika Review : കോളിവുഡിലും പ്രിയമേറുന്ന ദുല്‍ഖര്‍; 'ഹേയ് സിനാമിക' റിവ്യൂ - Asianet News Malayalam**
+- Publisher: Asianet News Malayalam
+- Published: Thu, 03 Mar 2022 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjNDQ1BRWFdGTGxvWXVWMkxlcUNTQnhReVM3Q0V2dGJIbFBDT01NRGhTdXMtempLMmFVYjRvQkhWWld5bm9BMkpPNjFtOWl1MXh6VHcxUUlubVZlel9peUxvazdCVWtUcUpJRVBQY2RhSVJxeUxrMjhDRFdEV2ptLWtEM2ZIODFKRVlyWHNnNUtjNUJTbzZzWlhNdFJlTXRDa0p4a1hXWXhJYk1HSFpySzBrR0V4NlVMYThxRkFCQXjSAcYBQVVfeXFMTmt3UUtSd3JXVktVLUtqSXdOWS1yRm9ybnRnS3BLRENnVGpWWWItblhWbFlXYThtcHRaY2pCa2RQaHh6bE5FcHJObXBuU1I2SkkwUzRkS1BxM1o1V3E4U1E0ZkNDMVNjU0M1UmthZ0kyWXd0OTd0MWQ1VDFUN2Y5NDI4N2QtdXNITjFLemhoblJxeTBwRUNycE9RbVlXR1hRZVpkQ3IzeFN3OHlPdE1oRVZ2NEhtMDV6QldZSjhGU08zWENKNzR3?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Sri Lanka A Cricket Team matches, scorecards, news and statistics - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Tue, 02 Aug 2016 09:36:32 GMT
-- Article: https://news.google.com/rss/articles/CBMibEFVX3lxTFBNalBheHJRcXZ5eENYS0NNX0VzUkloUHA1Q2RKeFhEcmZ6dkR6dDJlanJ2QXg3a3pLaEFRNzBILTlxeWdTRzFTRlRFcG11Wl92cjEwR0Z2aFVvZXlZVlkxMUd4RVVVUUJ2Y2dhTg?oc=5&hl=en-US&gl=US&ceid=US:en
-
-4. **Highlights: India vs Sri Lanka | 2nd Semi-Final | Asian Games 2026 - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Thu, 03 Dec 2026 04:31:31 GMT
-- Article: https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVNIdHBQOXBXSjVFb1IxdXRWVXFSMGZvZGJVdHBVTFBKVjcyaEJXREFRNGdFLXo2Z1RxQzB2WnI2aGtnYXZXMU1FUTZRanZaWC1ZN20zUGhybWRudzNpWEJFakNQX08zRHZyUWZ5UjcxSEFqdFZES0VTVlR4X2l2ZjdsZTVkcjN4RnNOUi1OcGttNW1KTUZZNg?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **Sri Lanka Cricket Team matches, scorecards, news and statistics - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Fri, 27 May 2016 09:43:29 GMT
-- Article: https://news.google.com/rss/articles/CBMiakFVX3lxTE1venZDZDJOQ2R2M2xmQ21EV0FGU1dCMURVR09xRnpVOXl5YlFMeEVFNjlNT1lLTjVkV0FNR09yMXFpUGNXdFpzVjBBaWk2NVlwNmR2UE1KSHpYTHl0M1dKa0dmWWNqdUV0a1E?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **PAK vs SL, 50th Match, Super 8 Group 2 (Y3 v Y4), ICC Men's T20 World Cup 2026 - Scorecard - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Wed, 02 Dec 2026 17:13:07 GMT
-- Article: https://news.google.com/rss/articles/CBMixgFBVV95cUxOV19XT3JBMlBtU01vSEs4U2hDZVVTWF82VjYtVUVyT0UweEhkbmVxNHZuYnpRcFBLWlFKQ0hRNDVDeFA3ZHRETThqSmxHeVA4ejQzem5tMWVKZHpiUWl6RHM3SjF1eWRQT1NFWElrTGZRTTItYkd6eXFDU0YxbEx4VGNEM3BiVWc4aTdicnY4MUZLT0RiRDl2Q2htN00xdHd1YjNsYmVuSWlqcm02MXhLSzhmczhQZnJXX2pNWGFtQW4zc1pLT0E?oc=5
-
-7. **SLCXI vs IND, 3-Day Warm-up Match, India tour of Sri Lanka 2026 - Commentary - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Fri, 07 Aug 2026 13:11:40 GMT
-- Article: https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkpXeWNXMUduT24tY2hSMUF5czVYckV4UUpVQjBjaVFUVFl1YnQzd0VyaG5Ga2FsNkU4Ti1DMVBjbG4tWVpKcWI1c1N6M1RpdEdJclUxLTFhazQ3YlMxaUxrLUVxenVEalJFVGNHdE1ZbHZJc1hUQ1RkNTFHX1k4SmQzbkpTdHpMR3pacjJabzVwUWk5U0M4dlI0dEdIeUFaY2NSTkVNU0kwdUQ3T0RmVThyRQ?oc=5
-
-8. **SLA vs INDA, 4th Match, Tri Nation A Series in Sri Lanka 2026 - Commentary - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Wed, 02 Dec 2026 20:33:46 GMT
-- Article: https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXZDQ05fSVZkV1hpLTlVV3dWc2M4eXJPLTRLOXFxb0U4ZjJZSjFBNWVEcTFESFZKb0JmbF9RZmpzTG9HREt2eVlhNlFVd1Z5dWhaaWlqTjJqd1BZRTVmS01iZWhmOEdDYnVXMDNqNEhiQ3o1UWgzY3NQMC16UjFGbmVOQjlBbW5pU0xfenVhb04wamg3bVBsd1VXVDEzd3d5Mzl0U1ZxMWQ5WmZDbUZmdQ?oc=5
+3. **Upacharapoorvam Gunda Jayan Audience Response : സൈജുവിന്‍റെ ​'ഗുണ്ട ജയന്‍' എങ്ങനെ? പ്രേക്ഷക പ്രതികരണങ്ങള്‍ - Asianet News Malayalam**
+- Publisher: Asianet News Malayalam
+- Published: Fri, 25 Feb 2022 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMivwFBVV95cUxQMm5UZU9Jbkh2Tk5SX3A1S1lCVjNIbWFWZFd0Q2w5XzBOZzdOVEJCVFBBaGY2dzdEWlpRVkJFOXVjLXBPR2ZTWV84VDkyLXg0YU83dy1qME51ZmJwMlhBeVJXZE11THFRSE9oQkJvNjQxTmVNaXpoNjROSTFoWDF5QTlWOFVpbmlJcjIyUnlzWVlTOFc4cWFzWjdDbldMSmJfYXRMWENUZHNZN3F1REJsdTZQNDlsRmlIQlNLbE1mMNIBxAFBVV95cUxNT0FEZEN1ekRNdlBScXRsYkFEUVlPU3AxSGRsZ3RYMGtvdlpCTGRoNk5hYW5fT3h3RFIxQkxtMTlfQXVjZVZlZ2hKYVBzWW5MZHZqRkR4dUk1RkF5UXFjYnE0ZHlucFVpQ3BRR3p1ZkI2dS0tWU41RF9OVW9uaVdpT1oyT0c0S2JBSG1GN3VkXzl0QklnUEdiM1NiMFB3VDVnaWwtTFJLUFQzRzV4eEEwV2U1TGFDaGZ3d2I5ekE3bGhNLWUz?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- SLA vs INDA, 1st Match, Tri Nation A Series in Sri Lanka 2026 - Commentary Cricbuzz
-  - Publisher: Cricbuzz
+- Kurup Part 2: 'കുറുപ്പ്' നിര്‍ത്തിയിടത്തുനിന്ന് 'അലക്സാണ്ടര്‍' തുടങ്ങും; ദുല്‍ഖര്‍ ചിത്രത്തിന് രണ്ടാംഭാഗം Asianet News Malayalam
+  - Publisher: Asianet News Malayalam
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxPNExMLVI4T29OTVFkM2ZSQlBsV3VfTHZZLVphMG1yWDZNeEpqMHNPLWxXN0lSNjNQeEdKdUNvV1Rzb0NCSVhFTDhzY0ZNSno0LWF1RloxNE1QbE0zOTFKWlJzd3RhSWI0NjlUNEJfQUhnM3hNSElVcTBPV0NCTWlhQnBiLVgzMDlzc3VUOFdGWU1GMFFSaEZzZF8zdS03VlRmSXlZQ256a2hKRy1HXzJvVA?oc=5&hl=en-US&gl=US&ceid=US:en
-- Full Scorecard of Sri Lanka Cricket XI vs India Tour Match 2026 - Score Report | ESPN.in ESPN India
-  - Publisher: ESPN India
+  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeTBDNmEyaFg4UkdXclpZNG1CczJsbC05c2R3S1ljQ1I0TW9ydjlfbnJuSl9KS3FjYzNpUnhvQmt2OGdrbG1ZWTBHWnlzandieDIyQ1FZWk5xcFpZbm1KMTNMUHB6RmotYURObzdHaE02bS1FWU5pelJwRk8tMTBaWlFWUzAxaHNYNHVTN0pfWGx0Y1NaN2dNN2VwVGpXR3RaVlE1ZlhxNVNkQ3VNU00zYlJFQmRjd05Edm9xT0lteEE5Nm1LTTlTYzh5U1FfeGZNTmpEMnA5TdIB3AFBVV95cUxQOVctT3pTOXhTZUdSc1IyUFRCZ0RiSjdyYnl2WVQ5YmhMTmF5ZW93S1JRcHZpbVBmdFhQOEhFb0tINVdGNEQxLTI4Sjl4U0Y1Y0lPTDdENllBbW1yMG9zSFZ4TlZKRzFFNElaQXd6MUx4VkZLUVdkelRULWlXd0VkWmFmTjd5UlZBTm9kOC01TGh1bFBMbXgtZlViRFNMY2hYdzFZVndqckg1Y0VqeDA2WEQ3YWtwRVJrSS1VbU9ya0JTRUJsNlNsZF82MDBFd1k0RkVIVE5BZVE0V0E4?oc=5&hl=en-US&gl=US&ceid=US:en
+- Hey Sinamika Review : കോളിവുഡിലും പ്രിയമേറുന്ന ദുല്‍ഖര്‍; 'ഹേയ് സിനാമിക' റിവ്യൂ Asianet News Malayalam
+  - Publisher: Asianet News Malayalam
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlhWRVpMcHJBbThKbk5rUE11bnlFUHRwcjJGLTROaTc1ejgtcERac2twakYyUWFJYmpjR1ZGZEVscXhJNVo0Wld2YnZCcDc5Q0R1R01QSkMzTExxS1N2cGxJdDNzdUEwQlhGR1U5a1ZoZWpJdm12cXN0Sl9jZmtjazJ4MG80aElIZ0Z0X2pxRnBlWWV5eUtpdEZpd2xJRlB2dmExZlp4eXg?oc=5&hl=en-US&gl=US&ceid=US:en
-- Sri Lanka A Cricket Team matches, scorecards, news and statistics Cricbuzz
-  - Publisher: Cricbuzz
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNjNDQ1BRWFdGTGxvWXVWMkxlcUNTQnhReVM3Q0V2dGJIbFBDT01NRGhTdXMtempLMmFVYjRvQkhWWld5bm9BMkpPNjFtOWl1MXh6VHcxUUlubVZlel9peUxvazdCVWtUcUpJRVBQY2RhSVJxeUxrMjhDRFdEV2ptLWtEM2ZIODFKRVlyWHNnNUtjNUJTbzZzWlhNdFJlTXRDa0p4a1hXWXhJYk1HSFpySzBrR0V4NlVMYThxRkFCQXjSAcYBQVVfeXFMTmt3UUtSd3JXVktVLUtqSXdOWS1yRm9ybnRnS3BLRENnVGpWWWItblhWbFlXYThtcHRaY2pCa2RQaHh6bE5FcHJObXBuU1I2SkkwUzRkS1BxM1o1V3E4U1E0ZkNDMVNjU0M1UmthZ0kyWXd0OTd0MWQ1VDFUN2Y5NDI4N2QtdXNITjFLemhoblJxeTBwRUNycE9RbVlXR1hRZVpkQ3IzeFN3OHlPdE1oRVZ2NEhtMDV6QldZSjhGU08zWENKNzR3?oc=5&hl=en-US&gl=US&ceid=US:en
+- Upacharapoorvam Gunda Jayan Audience Response : സൈജുവിന്‍റെ ​'ഗുണ്ട ജയന്‍' എങ്ങനെ?
+  - Publisher: Asianet News Malayalam
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMibEFVX3lxTFBNalBheHJRcXZ5eENYS0NNX0VzUkloUHA1Q2RKeFhEcmZ6dkR6dDJlanJ2QXg3a3pLaEFRNzBILTlxeWdTRzFTRlRFcG11Wl92cjEwR0Z2aFVvZXlZVlkxMUd4RVVVUUJ2Y2dhTg?oc=5&hl=en-US&gl=US&ceid=US:en
-- Highlights: India vs Sri Lanka | 2nd Semi-Final | Asian Games 2026 Cricbuzz
-  - Publisher: Cricbuzz
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVNIdHBQOXBXSjVFb1IxdXRWVXFSMGZvZGJVdHBVTFBKVjcyaEJXREFRNGdFLXo2Z1RxQzB2WnI2aGtnYXZXMU1FUTZRanZaWC1ZN20zUGhybWRudzNpWEJFakNQX08zRHZyUWZ5UjcxSEFqdFZES0VTVlR4X2l2ZjdsZTVkcjN4RnNOUi1OcGttNW1KTUZZNg?oc=5&hl=en-US&gl=US&ceid=US:en
-- Sri Lanka Cricket Team matches, scorecards, news and statistics Cricbuzz
-  - Publisher: Cricbuzz
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiakFVX3lxTE1venZDZDJOQ2R2M2xmQ21EV0FGU1dCMURVR09xRnpVOXl5YlFMeEVFNjlNT1lLTjVkV0FNR09yMXFpUGNXdFpzVjBBaWk2NVlwNmR2UE1KSHpYTHl0M1dKa0dmWWNqdUV0a1E?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxQMm5UZU9Jbkh2Tk5SX3A1S1lCVjNIbWFWZFd0Q2w5XzBOZzdOVEJCVFBBaGY2dzdEWlpRVkJFOXVjLXBPR2ZTWV84VDkyLXg0YU83dy1qME51ZmJwMlhBeVJXZE11THFRSE9oQkJvNjQxTmVNaXpoNjROSTFoWDF5QTlWOFVpbmlJcjIyUnlzWVlTOFc4cWFzWjdDbldMSmJfYXRMWENUZHNZN3F1REJsdTZQNDlsRmlIQlNLbE1mMNIBxAFBVV95cUxNT0FEZEN1ekRNdlBScXRsYkFEUVlPU3AxSGRsZ3RYMGtvdlpCTGRoNk5hYW5fT3h3RFIxQkxtMTlfQXVjZVZlZ2hKYVBzWW5MZHZqRkR4dUk1RkF5UXFjYnE0ZHlucFVpQ3BRR3p1ZkI2dS0tWU41RF9OVW9uaVdpT1oyT0c0S2JBSG1GN3VkXzl0QklnUEdiM1NiMFB3VDVnaWwtTFJLUFQzRzV4eEEwV2U1TGFDaGZ3d2I5ekE3bGhNLWUz?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 79 words
+**Estimated narration:** 53 words
 
-HOOK: Here's what happened: SLA vs INDA, 1st Match, Tri Nation A Series in Sri Lanka 2026 - Commentary - Cricbuzz.
+HOOK: Here's what happened: Kurup Part 2: 'കുറുപ്പ്' നിര്‍ത്തിയിടത്തുനിന്ന് 'അലക്സാണ്ടര്‍' തുടങ്ങും; ദുല്‍ഖര്‍ ചിത്രത്തിന് രണ്ടാംഭാഗം - Asianet News Malayalam.
 
 REPORTED DETAILS:
-SLA vs INDA, 1st Match, Tri Nation A Series in Sri Lanka 2026 - Commentary Cricbuzz
-Full Scorecard of Sri Lanka Cricket XI vs India Tour Match 2026 - Score Report | ESPN.in ESPN India
-Sri Lanka A Cricket Team matches, scorecards, news and statistics Cricbuzz
-Highlights: India vs Sri Lanka | 2nd Semi-Final | Asian Games 2026 Cricbuzz
+Kurup Part 2: 'കുറുപ്പ്' നിര്‍ത്തിയിടത്തുനിന്ന് 'അലക്സാണ്ടര്‍' തുടങ്ങും; ദുല്‍ഖര്‍ ചിത്രത്തിന് രണ്ടാംഭാഗം Asianet News Malayalam
+Hey Sinamika Review : കോളിവുഡിലും പ്രിയമേറുന്ന ദുല്‍ഖര്‍; 'ഹേയ് സിനാമിക' റിവ്യൂ Asianet News Malayalam
+Upacharapoorvam Gunda Jayan Audience Response : സൈജുവിന്‍റെ ​'ഗുണ്ട ജയന്‍' എങ്ങനെ?
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in श्रीलंका क्रिकेट टीम? Here are the reported details. Follow InfoRush for more.
+What happened in ദുല്ഖര് സല്മാന്? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -161,7 +147,7 @@ What happened in श्रीलंका क्रिकेट टीम? Here 
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 39
+- Topics found: 40
 - Topics attempted: 2
 - Topics skipped: 0
 
