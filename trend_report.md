@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-05 04:29:39.631298 UTC
+Updated: 2026-12-06 04:29:17.187775 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. మమతా బెనర్జీ
-2. ನೀರು
-3. bhu vs brn
-4. fabrizio romano
-5. കള്ളക്കടത്ത്
-6. कर्मचारी भविष्य निधि संगठन
-7. पोलीस
-8. can vs kuw
-9. vasantham karthikeyan
-10. విజయ్ సేతుపతి
+1. സ്ഫോടനം
+2. baroda vs andhra
+3. விலை
+4. कपिल देव
+5. सूर्यांश शेडगे
+6. নাহিদ ইসলাম
+7. constitution bench
+8. rahul gandhi
+9. রোশন সিং
+10. bollywood box office collection
 
 ## United States
-1. aj holmes jr
-2. seth rogen
-3. byu volleyball
-4. dylan riley
-5. buford vs grayson
-6. justin thomas
-7. luke moga
-8. hillcrest high school football
-9. tobias harris
-10. max christie
+1. russell wilson
+2. gonzaga vs ucla prediction
+3. delisted games
+4. la kings
+5. isaiah stewart
+6. micah potter
+7. la mansion vip tabla
+8. memphis grizzlies vs portland trail blazers match player stats
+9. tornado watch arkansas
+10. anya taylor-joy
 
 ## United Kingdom
-1. euromillions results
-2. test
-3. gb news
-4. mavericks vs spurs
-5. atlanta hawks vs 76ers match player stats
-6. department for work and pensions
-7. flu cases
-8. mac
-9. ima celebrity
-10. buckinghamshire new university
+1. trail blazers vs grizzlies
+2. cyberpunk 2077
+3. leonardo dicaprio
+4. tabloid
+5. new england vs columbus
+6. gta6
+7. jennifer aniston
+8. tim sweeney
+9. harrison ford
+10. firefighter
 
 ## Canada
-1. kyrie irving
-2. marlon
-3. yaroslav amosov
-4. covid symptoms 2026
-5. conor mcgregor
-6. covid variant pj 2.1
-7. tarek el moussa
-8. below netflix
-9. cane corso
-10. malin akerman
+1. chase wouters
+2. andrew tate
+3. john mulaney
+4. christine quinn ex husband
+5. harrison ford
+6. keira knightley
+7. mckenna nhl
+8. nepal vs uganda
+9. cadeau
+10. cruz azul
