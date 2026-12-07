@@ -1,38 +1,77 @@
 # InfoRush Content Drafts
-Generated: 2026-12-06 04:29:17 UTC
+Generated: 2026-12-07 13:56:53 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: സ്ഫോടനം
-**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: tvs jupiter 125 abs launch india
+**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Explosion heard in Saudi Arabia's Jubail as fires reported at energy facilities: Sources - Anadolu Ajansı**
-- Publisher: Anadolu Ajansı
-- Published: Sun, 09 Aug 2026 07:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQUpEc3FxSGlwM1hsUzRScWI3SGcwXy1hT1pHelNEbGYxRGJQaHBCX0s3bC1TV3Z4R20xa0dGODdyU3dBOVVrZWZoZVBvbm9kOFRWbU03a01POWNWZncxWXRGVG52cjdFcXVuR1VVWkd0ZGFiTzFPbkN5ZmxmQVVpVFNqQlYzUWRZTHBteTFzVl9NTVptbmN2SnI0eU5kSmZUajZtdjNEM3dGbFFtVldUNUpLOV9ET05pUUtkUGlQZTBxMGs?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **TVS Motor Launches New Jupiter 125 With ABS-CBS Safety Features; Shares Fall 0.64% - HDFC Sky**
+- Publisher: HDFC Sky
+- Published: Mon, 07 Dec 2026 07:36:18 GMT
+- Article: https://news.google.com/rss/articles/CBMieEFVX3lxTE51bTNxUEVseGEwSGk0bllPYjdLRW1TWTd4M2RwWmdIWk80cE5MSmduNFBfSVhyMHlDLUdYcDY1RUphVnFqLWU4SzYxSUs2eHdza0FJaEduOUE5QXRjVWR6d2VnT3k0NVlvaGxHZkp3a0xNbWlxd1JncQ?oc=5&hl=en-US&gl=US&ceid=US:en
+
+2. **TVS Motor Launches Updated Jupiter 125 With ABS-CBS, Priced at ₹96,900 - Autocar Professional**
+- Publisher: Autocar Professional
+- Published: Mon, 07 Dec 2026 06:44:26 GMT
+- Article: https://news.google.com/rss/articles/CBMirAFBVV95cUxQTTBuMklaTlpVaTEwd053WTZEbmhGT3YwaS1GdFFzZXFrOUlVcDZLaEVZdU11eTBRb0Fzai1yeDBXZ1NMZ25KWHBoMGwxM2NsN2V3VjQteEF5V2s1OFpNbTloNC1oUF9temxUeHVuV2pYekRkaEZhUlVmRWc4UmFiRlJkVjI4emlWdG5ZZlV1Z1UwUFVmWWtkU0pNVGtHUDY0YVU5YkY2amJPS3pD0gG0AUFVX3lxTE1QVE55SnZJeUFhUW9KTmhEUmw4a3hCZkNFbUVxc3Y2blR0Tk1kZk1xcFZ2WkxRWEhJd0ZVZlR1TEdHa24yTW1iNTJFLVhpQVBrZVdhX1BGWGVJdWRFYWpGT3hNSUczZjRQR1Z1MzZHOEFzQXYtNnRYVXVFMFNSbTU4MDdlcTdNV1VqU1RZVnhEM1RwZlByOXpXTmRzQ1BpZFE3Y1RTb2tfaDdCbDNKWnMxRHJBTg?oc=5&hl=en-US&gl=US&ceid=US:en
+
+3. **TVS Motor Launches New Jupiter 125 With ABS-CBS, Priced At Rs 96,900 - BW Auto World**
+- Publisher: BW Auto World
+- Published: Mon, 07 Dec 2026 09:26:53 GMT
+- Article: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemJ4bG1Xa05teHJ5UF9LVnBETkRGMTRKRE9qOElMWHpEZ3JHUzBaVGpqVFN4Y2tjWDdzWjhyd3A1OWZHb1I2M2VfRFo2Q0RINHV0LXFhcDZSZ0k1V3pudnJ6ekpuY2RXS1lWaTRwYlkzeGxmbGhVSFlRZmNEZ3lJRFVBSDU1M0ktaDZtcS1RN1NWWDhmVV9NT1hlUV9MdEpYSnBqVjV4T0J6Zw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+4. **TVS Motor launches new Jupiter 125 with ABS and spectral colour - Indian Television Dot Com**
+- Publisher: Indian Television Dot Com
+- Published: Mon, 07 Dec 2026 07:29:39 GMT
+- Article: https://news.google.com/rss/articles/CBMingFBVV95cUxQcnZldEtxSktCVWhubFVJS2NlUkxFWFZxcmRMVzRaeEVTNDZQdVBENFd3RldfaFg3akRuZ3RuUFV0WXBtT0Z5OUZ2VFVYLUh5SWNudkZfa1VydDlQbUc2cHFmdjRRSUY1UktvOWxVMmI3VE9yNHVlZ0ZOR1B3VWJ3N3RVMllzRVg3RmFFbWVwQUFsQVdYdWF2NUhMUF82UQ?oc=5&hl=en-US&gl=US&ceid=US:en
+
+5. **TVS Motor launches Jupiter 125 with ABS-CBS at ₹96,900 - ET Auto**
+- Publisher: ET Auto
+- Published: Mon, 07 Dec 2026 07:49:44 GMT
+- Article: https://news.google.com/rss/articles/CBMivwFBVV95cUxPUElwVWlaX0NTUVNnV1JmNzNNWjFHSHp6bjRROElyOE4zRWZ3UmpIa1dIVkRGYUk1dzVRdzRWNVVVU0w0NmJUMEhTRl8zVlJGNmE3YVh2U0htdlVXdVY3VDdnSE53dlp5Qi1DS1BwSm1xTy1HNUlqbnVmWjdrYUcxQU9EYzlqUDdqUDR3RGlaWHJfTHgwNXBKNnVNVW1FMTNXa0kyakdCYXBTUEp4WkFMV3N5SHZHQVlXeWM1a1FHc9IBxAFBVV95cUxPbVluYVVKTzM4ODZ3dk5XREdPdzFXTXpxTEx6dllrN1ZtS1lyTnRGcDZaOF9rbDlGaTg0VmxiYW91R216WS1VUGZWeFgzVEwtdTdQUVNvZHRrUVo1T1lSeEZVb09Ga05kZWZ4N0RNaW5OcFQ0RmFEWVlqel9TNEQ4V3BpNURicnR4Y2liU3k4Zzl4M3Q1RzZIWDhheWttWTBEcnc0ZUNNRHllM0kzbDZudl81RDg1UmxQVWxHbmh2N0VqQUxV?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- Explosion heard in Saudi Arabia's Jubail as fires reported at energy facilities: Sources Anadolu Ajansı
-  - Publisher: Anadolu Ajansı
+- TVS Motor Launches New Jupiter 125 With ABS-CBS Safety Features; Shares Fall 0.64% HDFC Sky
+  - Publisher: HDFC Sky
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQUpEc3FxSGlwM1hsUzRScWI3SGcwXy1hT1pHelNEbGYxRGJQaHBCX0s3bC1TV3Z4R20xa0dGODdyU3dBOVVrZWZoZVBvbm9kOFRWbU03a01POWNWZncxWXRGVG52cjdFcXVuR1VVWkd0ZGFiTzFPbkN5ZmxmQVVpVFNqQlYzUWRZTHBteTFzVl9NTVptbmN2SnI0eU5kSmZUajZtdjNEM3dGbFFtVldUNUpLOV9ET05pUUtkUGlQZTBxMGs?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE51bTNxUEVseGEwSGk0bllPYjdLRW1TWTd4M2RwWmdIWk80cE5MSmduNFBfSVhyMHlDLUdYcDY1RUphVnFqLWU4SzYxSUs2eHdza0FJaEduOUE5QXRjVWR6d2VnT3k0NVlvaGxHZkp3a0xNbWlxd1JncQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- TVS Motor Launches Updated Jupiter 125 With ABS-CBS, Priced at ₹96,900 Autocar Professional
+  - Publisher: Autocar Professional
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQTTBuMklaTlpVaTEwd053WTZEbmhGT3YwaS1GdFFzZXFrOUlVcDZLaEVZdU11eTBRb0Fzai1yeDBXZ1NMZ25KWHBoMGwxM2NsN2V3VjQteEF5V2s1OFpNbTloNC1oUF9temxUeHVuV2pYekRkaEZhUlVmRWc4UmFiRlJkVjI4emlWdG5ZZlV1Z1UwUFVmWWtkU0pNVGtHUDY0YVU5YkY2amJPS3pD0gG0AUFVX3lxTE1QVE55SnZJeUFhUW9KTmhEUmw4a3hCZkNFbUVxc3Y2blR0Tk1kZk1xcFZ2WkxRWEhJd0ZVZlR1TEdHa24yTW1iNTJFLVhpQVBrZVdhX1BGWGVJdWRFYWpGT3hNSUczZjRQR1Z1MzZHOEFzQXYtNnRYVXVFMFNSbTU4MDdlcTdNV1VqU1RZVnhEM1RwZlByOXpXTmRzQ1BpZFE3Y1RTb2tfaDdCbDNKWnMxRHJBTg?oc=5&hl=en-US&gl=US&ceid=US:en
+- TVS Motor Launches New Jupiter 125 With ABS-CBS, Priced At Rs 96,900 BW Auto World
+  - Publisher: BW Auto World
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQemJ4bG1Xa05teHJ5UF9LVnBETkRGMTRKRE9qOElMWHpEZ3JHUzBaVGpqVFN4Y2tjWDdzWjhyd3A1OWZHb1I2M2VfRFo2Q0RINHV0LXFhcDZSZ0k1V3pudnJ6ekpuY2RXS1lWaTRwYlkzeGxmbGhVSFlRZmNEZ3lJRFVBSDU1M0ktaDZtcS1RN1NWWDhmVV9NT1hlUV9MdEpYSnBqVjV4T0J6Zw?oc=5&hl=en-US&gl=US&ceid=US:en
+- TVS Motor launches new Jupiter 125 with ABS and spectral colour Indian Television Dot Com
+  - Publisher: Indian Television Dot Com
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxQcnZldEtxSktCVWhubFVJS2NlUkxFWFZxcmRMVzRaeEVTNDZQdVBENFd3RldfaFg3akRuZ3RuUFV0WXBtT0Z5OUZ2VFVYLUh5SWNudkZfa1VydDlQbUc2cHFmdjRRSUY1UktvOWxVMmI3VE9yNHVlZ0ZOR1B3VWJ3N3RVMllzRVg3RmFFbWVwQUFsQVdYdWF2NUhMUF82UQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- TVS Motor launches Jupiter 125 with ABS-CBS at ₹96,900 ET Auto
+  - Publisher: ET Auto
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxPUElwVWlaX0NTUVNnV1JmNzNNWjFHSHp6bjRROElyOE4zRWZ3UmpIa1dIVkRGYUk1dzVRdzRWNVVVU0w0NmJUMEhTRl8zVlJGNmE3YVh2U0htdlVXdVY3VDdnSE53dlp5Qi1DS1BwSm1xTy1HNUlqbnVmWjdrYUcxQU9EYzlqUDdqUDR3RGlaWHJfTHgwNXBKNnVNVW1FMTNXa0kyakdCYXBTUEp4WkFMV3N5SHZHQVlXeWM1a1FHc9IBxAFBVV95cUxPbVluYVVKTzM4ODZ3dk5XREdPdzFXTXpxTEx6dllrN1ZtS1lyTnRGcDZaOF9rbDlGaTg0VmxiYW91R216WS1VUGZWeFgzVEwtdTdQUVNvZHRrUVo1T1lSeEZVb09Ga05kZWZ4N0RNaW5OcFQ0RmFEWVlqel9TNEQ4V3BpNURicnR4Y2liU3k4Zzl4M3Q1RzZIWDhheWttWTBEcnc0ZUNNRHllM0kzbDZudl81RDg1UmxQVWxHbmh2N0VqQUxV?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 34 words
+**Estimated narration:** 77 words
 
-HOOK: Here's what happened: Explosion heard in Saudi Arabia's Jubail as fires reported at energy facilities: Sources - Anadolu Ajansı.
+HOOK: Here's what happened: TVS Motor Launches New Jupiter 125 With ABS-CBS Safety Features; Shares Fall 0.64% - HDFC Sky.
 
 REPORTED DETAILS:
-Explosion heard in Saudi Arabia's Jubail as fires reported at energy facilities: Sources Anadolu Ajansı
+TVS Motor Launches New Jupiter 125 With ABS-CBS Safety Features; Shares Fall 0.64% HDFC Sky
+TVS Motor Launches Updated Jupiter 125 With ABS-CBS, Priced at ₹96,900 Autocar Professional
+TVS Motor Launches New Jupiter 125 With ABS-CBS, Priced At Rs 96,900 BW Auto World
+TVS Motor launches new Jupiter 125 with ABS and spectral colour Indian Television Dot Com
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in സ്ഫോടനം? Here are the reported details. Follow InfoRush for more.
+What happened in tvs jupiter 125 abs launch india? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -49,84 +88,55 @@ What happened in സ്ഫോടനം? Here are the reported details. Follow In
 
 ---
 
-## World News: baroda vs andhra
+## World News: कनॉट प्लेस
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **BRD vs AP, Final, Syed Mushtaq Ali Trophy Elite 2026 - Commentary - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Sun, 06 Dec 2026 03:08:54 GMT
-- Article: https://news.google.com/rss/articles/CBMipAFBVV95cUxObkdOdGxhd19wZXZfc3ItRS15cmszYWxEX2dabVFkNzdiVDNMbk1VaWFJNl9SSl9JQTJ0Qkl2a2xCazA3eVRySFU2ZXY5Snh4RXFyZHBwR285WkVZLVV5S21zejVMQVU3S2JpNndENnI0VzZvZnFSSDk5RTVKU2Y4eTl2TWdQRmRjSlBHMlF4UmdNWXdyZWJsMXZLVnZkeU93bHI1Vg?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Delhi Protests: Left Student Outfits Detained at Connaught Place Amid Heavy Security - India Today - India Today**
+- Publisher: India Today
+- Published: Sun, 11 Oct 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYXdCbjZJblYtOVlBbU9wMFR5NS11cDB3NzJfZXVmWG15NVpRWVFYMmlQTF9KMDc2d2p2NFVpVjhKc1B5RTBNVGhqSXdWTzhoMXM4UDJxVGJQUmZzYmJHSVU3dHJ2T1hkXzI3b05TbmxpYWFHVEowdERFR0tOWkQ3NVJQWXI3eVNPNkVvaXBNdHlISFAtNFF1MlpOVEl4aHBybEQ0RTRtdUN4c0wtQ051elE2SjBwZm9IZTNQWmxFQzBPWm53b2xfeFRFODVUNXNfV0ZlRUV6YTRBV1ZPZmfSAeMBQVVfeXFMUC1USl9NM1VfMEQ0RWFsY2c4TnkteTV6MzBpbnZscThfNzJYMmtDbElpVGZBeUFTNDBodWtBUVNVYWZEV25LOWxmWjZjZmJZemhxRVktc1pINzhDQ0EwOTBYOVNiUW9zZDRQaU54UkZfSGN2aU9rYkdWcDNBc0ppbVBVaG56SkJzQ3ZnVnZ6clk0ZlduLUlCcWgxbTRFUXRRQmlpbE9JNThBNURtRDNVN0dfclZ6ZFlobDlkWWppQ2VFeVNhaFIwUU1EQVdZZE8tVkFqbGhVZVZQSUgtWlJfUGEwVUk?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **BRD vs AP, Final, Syed Mushtaq Ali Trophy Elite 2026 - Match Info - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Sat, 05 Dec 2026 14:35:00 GMT
-- Article: https://news.google.com/rss/articles/CBMipAFBVV95cUxOZVVWckJHNXBlN1MyY3BxVWR5UDhXUmFVbndib1R0bVpCMzcxV25nV3lIeUdoekE3OGdOQ0VGR05ENVduTUE5b002eHJ0Yy1Kb0hiMmJUMmtqSWlWbXNqT0JPQWY3Nk02OFJsNk5Xa1JfbUVFMGEwRFZ2UWZoZVpxc0tnNzNsS28xSW5QdTZYOEFiYXZxeVpHSmdYQVNld2g3TFV1Vg?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Raj Ghat visit, lunch at Connaught Place: Day 3 of INDIA bloc’s protests against CEC - The Indian Express**
+- Publisher: The Indian Express
+- Published: Thu, 08 Oct 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVU5LMUNLUEZpRFBlTFhqemZHeXMzaTlkZ0d5ZGlRX1VLdUZVM1dTbmh3TVllOURjRXRuY0t5RXVUUDhmQVpmaWdCRURTdjB5Q3BSakc1ZDNXRjhnenhKc0ljelJNeXJkS29sWWhuWHpBaWRKUUVYOXhOTzZveWZXWS00VnBwYm16Q0I4NmZCT2VhWWRHSUdLSmJ3d0VSR0cwc21YX0FmMUJSbXhPS1RIRmVqQ3VFOVduTkNxSFFLRTd5dVIzVl9CRGNwZ2wxbFJY0gHXAUFVX3lxTE9CYjJsNnJoc2l5ZUhVUFYtdEViNTdYbmdDdUx0NEg2Q2NpUGtYMkJqMm56WFpuaFJOdW5HMkpPQ1g2dVJEbjRXSERoUExJeHRSUkhheDNmZ2tvWGFVRTg1ZHpsSHNTTkVuMmswOV9saWdMVjJoUUpiMnNDYlF6MThmQkVLdVdsdjhGcHNqbENyWWRUYVhEcXVXTEpnZEJ6ajJZWFlCcm1IdVNHY2tITmxob2gxbXVHR3h3R2pENEZDQ0xPbWczYnE5RDVOMDRscElCUTNseHU4?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Baroda vs Andhra, Final, 6 Dec 2026 – Squads | Syed Mushtaq Ali Trophy Elite 2026/27 | Match Centre - BCCI**
-- Publisher: BCCI
-- Published: Sat, 05 Dec 2026 18:14:24 GMT
-- Article: https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTM5eGlPdUtVdm8zYzhyenhfajF3U0xTdGwydzUwTl9DWnBHVjJLV3hIaUxwenpBdTg2ckxjRnBkbkppZkN2elJ6a1JYLTNQM3B3UjVzY2NFdGxsSU82SUhDczNvTkhtQ25iQVhKYVplVWRkM2NWTm9pRk5YUDNQVjc5VjJ1QzBSQlI0RGFmMURQdw?oc=5&hl=en-US&gl=US&ceid=US:en
-
-4. **Andhra vs Baroda: Who will lift the SMAT trophy? - Rediff.com**
-- Publisher: Rediff.com
-- Published: Sat, 05 Dec 2026 09:06:37 GMT
-- Article: https://news.google.com/rss/articles/CBMingFBVV95cUxNVkpPRklhdWNOcWlDbmNkRkt5dDBWNjlMbmpJVGZNSloxUkRNb1lZN2VxOThOZ1QzenhuTmcyRlA0NTZqTWYtcWI4Ny0xYjkwSEdidGhLNll4amtiQm1qS2ZIS21YOUxxODNvS0g2SDNxMldQVGlpVzY4WU1vZkVldHRYQllhd0JybDliMEdjWUNaQWN2YjlKSV9YdzBBd9IBoAFBVV95cUxNWGZtUDAwOEVRRllxVEFvdko1YkRNM1luRWFSSWdBMTFNX0hlbDc4a1AwSEZ0UmxPdnUyX1VFRWpjRmdKZ2tNaVJVclFyYzlHYXQ5RXdtcHIyOWJaN28xZDhDcmc0bkl2cnd1Tnc2SWVPUHZRXzdkUVVrRm1UR2JPbUR2Z3dPRTBsTjBCeEExZnliS3JkWklzLUJCMGdVMUYy?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **Syed Mushtaq Ali Trophy 2026 super league match report Andhra and Baroda reach SMAT 2026 final - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Fri, 04 Dec 2026 19:06:59 GMT
-- Article: https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS1I2SVRXNWlGVmpTekI0YkgtLWVrbE5mbElVbTcwMmhYeEg4OF9sSHAwTl9HYVZWQk9iXzN5bjBDWG13eTRRVXRpWjJ3YzZYYmNaY1dWazUxOWZJV0xIVFZVSFB5MkVzQ2wxMDdLOTBuZkxNVzYzNWpFLWgwelZqVno2cFpLMmpnZDl3WXFPdlpDWHZyZmF0RWZLVWJDVG9FdjFjNENWNktZb1pSZXJ0Wm10MS1QVVZUNVAzWGtGMGM1T2VrUlZTaGRMLWhFcVdONWJ3M09raXRMd2JfejFHR0Y3cW9xZw?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **Baroda vs Andhra, Final, 6 Dec 2026 – News | Syed Mushtaq Ali Trophy Elite 2026/27 | Match Centre - BCCI**
-- Publisher: BCCI
-- Published: Sat, 05 Dec 2026 03:21:14 GMT
-- Article: https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGJRTG90UTVCdTZnYndJSXNrYVlLQzhZQW9rYlNNU2d0YVY4Mm1fM05INDJ3elpkS3lRX0VadGlSQ3pjQW5sRl9IV1JEdEdsVGNwcVhxeDFqQlpFMzZUXzVlSGs1SHRHQ0s2MnM4NDkzSkx4TUdDR0ktVG9qVzNuVlRURHNmXzNrTGpyOGlvNA?oc=5
-
-7. **Syed Mushtaq Ali Trophy: Baroda hurdle awaits Andhra in maiden title bid - The Times of India**
-- Publisher: The Times of India
-- Published: Sun, 06 Dec 2026 04:15:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLWZjNWYwU19tNG5tTW5pVUU1d3lWZE9nclAzdGxKRWs5dGRtVEU1eHlTUk80b09LZXV3akViX3dLWUxJSEhFRXNpOEdlbDNJZEhvUWxTWHd6M0J0ZExpM0tzNUlsZzJVcXdfX3NQaVJ0UVJqTl9JZUtBdjNNdlhCQkUwcE11YUxRSVFLRDdIOGlLYU1PTUpyYXZCT2N3Q281Q01CU2NoN095NFZhZHFEbVY1V2ZDMkRaTWtVTG1peW1qTVdSQlRHdjJoOFR0QTFmM1l1Ynh3X0s4ZTRrY1d1bXl5OWg2LUIt?oc=5
+3. **CM Rekha Gupta inaugurates ‘Jagmag Diwali’ celebrations at Connaught Place; showcases cultural heritage - ANI News**
+- Publisher: ANI News
+- Published: Fri, 06 Nov 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiggJBVV95cUxPWWRPR3RjUmNFUXVYVHZLZmVxRlhCN3F2X1ZVRXFXbnN1SmpFbjFCeEFKRjVCRkN4Q3pkQWY2dklfUmd5Zk5TdXQ4UGl2TjBEQWJMNk5SSXo0ajV5d1RLMHUwaWtGbGQ5WlVhSE96eGpmNU5nbGxxVzFHNWFicGhmRElGemgtSHhsaU9YRm9lSlpXdkt0QzJxbmRTNlFlRy1PZnYtNTFuU3RiQ1NYVkpPd2FTeGlWc2c2SGtodmpZWElSXzI5UXAxOWpjRHpnRDlSRDIwRGhHTDlFeVdGMTVHNnV3RjdGVGJwdmsxNEJDSUF2QVFNWWxUWVo1V3V3Ymkwbmc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- BRD vs AP, Final, Syed Mushtaq Ali Trophy Elite 2026 - Commentary Cricbuzz Baroda vs Andhra, Syed Mushtaq Ali Trophy 2026 final: Watch BRO vs AP live streaming and telecast in India Olympics Baroda Vs Andhra, SMAT Final Live Streaming: When And Where To Watch?
-  - Publisher: Cricbuzz
+- Delhi Protests: Left Student Outfits Detained at Connaught Place Amid Heavy Security - India Today India Today
+  - Publisher: India Today
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxObkdOdGxhd19wZXZfc3ItRS15cmszYWxEX2dabVFkNzdiVDNMbk1VaWFJNl9SSl9JQTJ0Qkl2a2xCazA3eVRySFU2ZXY5Snh4RXFyZHBwR285WkVZLVV5S21zejVMQVU3S2JpNndENnI0VzZvZnFSSDk5RTVKU2Y4eTl2TWdQRmRjSlBHMlF4UmdNWXdyZWJsMXZLVnZkeU93bHI1Vg?oc=5&hl=en-US&gl=US&ceid=US:en
-- BRD vs AP, Final, Syed Mushtaq Ali Trophy Elite 2026 - Match Info Cricbuzz
-  - Publisher: Cricbuzz
+  - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYXdCbjZJblYtOVlBbU9wMFR5NS11cDB3NzJfZXVmWG15NVpRWVFYMmlQTF9KMDc2d2p2NFVpVjhKc1B5RTBNVGhqSXdWTzhoMXM4UDJxVGJQUmZzYmJHSVU3dHJ2T1hkXzI3b05TbmxpYWFHVEowdERFR0tOWkQ3NVJQWXI3eVNPNkVvaXBNdHlISFAtNFF1MlpOVEl4aHBybEQ0RTRtdUN4c0wtQ051elE2SjBwZm9IZTNQWmxFQzBPWm53b2xfeFRFODVUNXNfV0ZlRUV6YTRBV1ZPZmfSAeMBQVVfeXFMUC1USl9NM1VfMEQ0RWFsY2c4TnkteTV6MzBpbnZscThfNzJYMmtDbElpVGZBeUFTNDBodWtBUVNVYWZEV25LOWxmWjZjZmJZemhxRVktc1pINzhDQ0EwOTBYOVNiUW9zZDRQaU54UkZfSGN2aU9rYkdWcDNBc0ppbVBVaG56SkJzQ3ZnVnZ6clk0ZlduLUlCcWgxbTRFUXRRQmlpbE9JNThBNURtRDNVN0dfclZ6ZFlobDlkWWppQ2VFeVNhaFIwUU1EQVdZZE8tVkFqbGhVZVZQSUgtWlJfUGEwVUk?oc=5&hl=en-US&gl=US&ceid=US:en
+- Raj Ghat visit, lunch at Connaught Place: Day 3 of INDIA bloc’s protests against CEC The Indian Express
+  - Publisher: The Indian Express
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxOZVVWckJHNXBlN1MyY3BxVWR5UDhXUmFVbndib1R0bVpCMzcxV25nV3lIeUdoekE3OGdOQ0VGR05ENVduTUE5b002eHJ0Yy1Kb0hiMmJUMmtqSWlWbXNqT0JPQWY3Nk02OFJsNk5Xa1JfbUVFMGEwRFZ2UWZoZVpxc0tnNzNsS28xSW5QdTZYOEFiYXZxeVpHSmdYQVNld2g3TFV1Vg?oc=5&hl=en-US&gl=US&ceid=US:en
-- Baroda vs Andhra, Final, 6 Dec 2026 – Squads | Syed Mushtaq Ali Trophy Elite 2026/27 | Match Centre BCCI
-  - Publisher: BCCI
+  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVU5LMUNLUEZpRFBlTFhqemZHeXMzaTlkZ0d5ZGlRX1VLdUZVM1dTbmh3TVllOURjRXRuY0t5RXVUUDhmQVpmaWdCRURTdjB5Q3BSakc1ZDNXRjhnenhKc0ljelJNeXJkS29sWWhuWHpBaWRKUUVYOXhOTzZveWZXWS00VnBwYm16Q0I4NmZCT2VhWWRHSUdLSmJ3d0VSR0cwc21YX0FmMUJSbXhPS1RIRmVqQ3VFOVduTkNxSFFLRTd5dVIzVl9CRGNwZ2wxbFJY0gHXAUFVX3lxTE9CYjJsNnJoc2l5ZUhVUFYtdEViNTdYbmdDdUx0NEg2Q2NpUGtYMkJqMm56WFpuaFJOdW5HMkpPQ1g2dVJEbjRXSERoUExJeHRSUkhheDNmZ2tvWGFVRTg1ZHpsSHNTTkVuMmswOV9saWdMVjJoUUpiMnNDYlF6MThmQkVLdVdsdjhGcHNqbENyWWRUYVhEcXVXTEpnZEJ6ajJZWFlCcm1IdVNHY2tITmxob2gxbXVHR3h3R2pENEZDQ0xPbWczYnE5RDVOMDRscElCUTNseHU4?oc=5&hl=en-US&gl=US&ceid=US:en
+- CM Rekha Gupta inaugurates ‘Jagmag Diwali’ celebrations at Connaught Place; showcases cultural heritage ANI News
+  - Publisher: ANI News
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTM5eGlPdUtVdm8zYzhyenhfajF3U0xTdGwydzUwTl9DWnBHVjJLV3hIaUxwenpBdTg2ckxjRnBkbkppZkN2elJ6a1JYLTNQM3B3UjVzY2NFdGxsSU82SUhDczNvTkhtQ25iQVhKYVplVWRkM2NWTm9pRk5YUDNQVjc5VjJ1QzBSQlI0RGFmMURQdw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Andhra vs Baroda: Who will lift the SMAT trophy?
-  - Publisher: Rediff.com
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxNVkpPRklhdWNOcWlDbmNkRkt5dDBWNjlMbmpJVGZNSloxUkRNb1lZN2VxOThOZ1QzenhuTmcyRlA0NTZqTWYtcWI4Ny0xYjkwSEdidGhLNll4amtiQm1qS2ZIS21YOUxxODNvS0g2SDNxMldQVGlpVzY4WU1vZkVldHRYQllhd0JybDliMEdjWUNaQWN2YjlKSV9YdzBBd9IBoAFBVV95cUxNWGZtUDAwOEVRRllxVEFvdko1YkRNM1luRWFSSWdBMTFNX0hlbDc4a1AwSEZ0UmxPdnUyX1VFRWpjRmdKZ2tNaVJVclFyYzlHYXQ5RXdtcHIyOWJaN28xZDhDcmc0bkl2cnd1Tnc2SWVPUHZRXzdkUVVrRm1UR2JPbUR2Z3dPRTBsTjBCeEExZnliS3JkWklzLUJCMGdVMUYy?oc=5&hl=en-US&gl=US&ceid=US:en
-- Syed Mushtaq Ali Trophy 2026 super league match report Andhra and Baroda reach SMAT 2026 final Cricbuzz
-  - Publisher: Cricbuzz
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS1I2SVRXNWlGVmpTekI0YkgtLWVrbE5mbElVbTcwMmhYeEg4OF9sSHAwTl9HYVZWQk9iXzN5bjBDWG13eTRRVXRpWjJ3YzZYYmNaY1dWazUxOWZJV0xIVFZVSFB5MkVzQ2wxMDdLOTBuZkxNVzYzNWpFLWgwelZqVno2cFpLMmpnZDl3WXFPdlpDWHZyZmF0RWZLVWJDVG9FdjFjNENWNktZb1pSZXJ0Wm10MS1QVVZUNVAzWGtGMGM1T2VrUlZTaGRMLWhFcVdONWJ3M09raXRMd2JfejFHR0Y3cW9xZw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMiggJBVV95cUxPWWRPR3RjUmNFUXVYVHZLZmVxRlhCN3F2X1ZVRXFXbnN1SmpFbjFCeEFKRjVCRkN4Q3pkQWY2dklfUmd5Zk5TdXQ4UGl2TjBEQWJMNk5SSXo0ajV5d1RLMHUwaWtGbGQ5WlVhSE96eGpmNU5nbGxxVzFHNWFicGhmRElGemgtSHhsaU9YRm9lSlpXdkt0QzJxbmRTNlFlRy1PZnYtNTFuU3RiQ1NYVkpPd2FTeGlWc2c2SGtodmpZWElSXzI5UXAxOWpjRHpnRDlSRDIwRGhHTDlFeVdGMTVHNnV3RjdGVGJwdmsxNEJDSUF2QVFNWWxUWVo1V3V3Ymkwbmc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 105 words
+**Estimated narration:** 71 words
 
-HOOK: Here's what happened: BRD vs AP, Final, Syed Mushtaq Ali Trophy Elite 2026 - Commentary - Cricbuzz.
+HOOK: Here's what happened: Delhi Protests: Left Student Outfits Detained at Connaught Place Amid Heavy Security - India Today - India Today.
 
 REPORTED DETAILS:
-BRD vs AP, Final, Syed Mushtaq Ali Trophy Elite 2026 - Commentary Cricbuzz Baroda vs Andhra, Syed Mushtaq Ali Trophy 2026 final: Watch BRO vs AP live streaming and telecast in India Olympics Baroda Vs Andhra, SMAT Final Live Streaming: When And Where To Watch?
-BRD vs AP, Final, Syed Mushtaq Ali Trophy Elite 2026 - Match Info Cricbuzz
-Baroda vs Andhra, Final, 6 Dec 2026 – Squads | Syed Mushtaq Ali Trophy Elite 2026/27 | Match Centre BCCI
-Andhra vs Baroda: Who will lift the SMAT trophy?
+Delhi Protests: Left Student Outfits Detained at Connaught Place Amid Heavy Security - India Today India Today
+Raj Ghat visit, lunch at Connaught Place: Day 3 of INDIA bloc’s protests against CEC The Indian Express
+CM Rekha Gupta inaugurates ‘Jagmag Diwali’ celebrations at Connaught Place; showcases cultural heritage ANI News
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in baroda vs andhra? Here are the reported details. Follow InfoRush for more.
+What happened in कनॉट प्लेस? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates

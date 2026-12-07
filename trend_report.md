@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-06 04:29:17.187775 UTC
+Updated: 2026-12-07 13:56:52.928127 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. സ്ഫോടനം
-2. baroda vs andhra
-3. விலை
-4. कपिल देव
-5. सूर्यांश शेडगे
-6. নাহিদ ইসলাম
-7. constitution bench
-8. rahul gandhi
-9. রোশন সিং
-10. bollywood box office collection
+1. tvs jupiter 125 abs launch india
+2. कनॉट प्लेस
+3. vascon engineers hdfc bank order
+4. eisenkot
+5. కరీంనగర్
+6. italy u-17 vs brazil u-17
+7. ഇ.പി. ജയരാജന്
+8. accenture ceo
+9. rumesh tharanga
+10. imran khan
 
 ## United States
-1. russell wilson
-2. gonzaga vs ucla prediction
-3. delisted games
-4. la kings
-5. isaiah stewart
-6. micah potter
-7. la mansion vip tabla
-8. memphis grizzlies vs portland trail blazers match player stats
-9. tornado watch arkansas
-10. anya taylor-joy
+1. italy u-17 vs brazil u-17
+2. nebraska cornhuskers women's volleyball
+3. maggie lockwood
+4. columbus flight
+5. cameron diaz
+6. jane elliott against the world
+7. boston police department
+8. chris evans
+9. crwv
+10. exchange zero day
 
 ## United Kingdom
-1. trail blazers vs grizzlies
-2. cyberpunk 2077
-3. leonardo dicaprio
-4. tabloid
-5. new england vs columbus
-6. gta6
-7. jennifer aniston
-8. tim sweeney
-9. harrison ford
-10. firefighter
+1. man utd takeover
+2. the debut
+3. possible love
+4. derailment
+5. united states immigration and customs enforcement
+6. ruby rose
+7. golden globes
+8. poundland news
+9. lilly
+10. samia longchambon
 
 ## Canada
-1. chase wouters
-2. andrew tate
-3. john mulaney
-4. christine quinn ex husband
-5. harrison ford
-6. keira knightley
-7. mckenna nhl
-8. nepal vs uganda
-9. cadeau
-10. cruz azul
+1. pal airlines
+2. inheritance
+3. golden globe nominations 2027
+4. interest rate
+5. armed forces
+6. technological singularity outlook sam altman
+7. leafs news
+8. zero-day vulnerability
+9. el nino
+10. canadian pilot over cuba
