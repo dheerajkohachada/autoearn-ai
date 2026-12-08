@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-07 13:56:52.928127 UTC
+Updated: 2026-12-08 14:44:46.910002 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. tvs jupiter 125 abs launch india
-2. कनॉट प्लेस
-3. vascon engineers hdfc bank order
-4. eisenkot
-5. కరీంనగర్
-6. italy u-17 vs brazil u-17
-7. ഇ.പി. ജയരാജന്
-8. accenture ceo
-9. rumesh tharanga
-10. imran khan
+1. virtual court
+2. బంగ్లాదేశ్
+3. અમદાવાદ
+4. टाटा मोटर्स
+5. స్కాచ్ విస్కీ
+6. कर्क राशि
+7. rasikh salam dar baroda
+8. आईसीसी क्रिकेट विश्व कप
+9. স্বপন দাশগুপ্ত
+10. bank
 
 ## United States
-1. italy u-17 vs brazil u-17
-2. nebraska cornhuskers women's volleyball
-3. maggie lockwood
-4. columbus flight
-5. cameron diaz
-6. jane elliott against the world
-7. boston police department
-8. chris evans
-9. crwv
-10. exchange zero day
+1. tom blyth
+2. paul newman
+3. catherine, princess of wales
+4. jon ossoff
+5. renaissance
+6. lake powell reservoir rise storms
+7. chicago marathon
+8. the hacker news
+9. musician
+10. nicky hilton
 
 ## United Kingdom
-1. man utd takeover
-2. the debut
-3. possible love
-4. derailment
-5. united states immigration and customs enforcement
-6. ruby rose
-7. golden globes
-8. poundland news
-9. lilly
-10. samia longchambon
+1. deontay wilder
+2. lauren laverne
+3. john dale postcode lottery win
+4. trnsmt
+5. lewis hamilton fred vasseur ferrari
+6. chicago marathon 2027
+7. robot
+8. helen mirren
+9. lee johnson
+10. braintree town fc
 
 ## Canada
-1. pal airlines
-2. inheritance
-3. golden globe nominations 2027
-4. interest rate
-5. armed forces
-6. technological singularity outlook sam altman
-7. leafs news
-8. zero-day vulnerability
-9. el nino
-10. canadian pilot over cuba
+1. gta vi update
+2. melissa mccarthy
+3. ulrich siegmund
+4. alexandria ocasio-cortez
+5. 여객
+6. ligne verte
+7. crocodiles
+8. bank of canada
+9. fire country
+10. breakfast cereal
