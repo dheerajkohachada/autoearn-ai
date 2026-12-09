@@ -1,58 +1,48 @@
 # InfoRush Content Drafts
-Generated: 2026-12-08 14:44:47 UTC
+Generated: 2026-12-09 17:08:43 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: virtual court
+## Technology & AI: microsoft
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Man caught with vodka bottle during virtual court hearing in Detroit - CBS News**
-- Publisher: CBS News
-- Published: Mon, 07 Dec 2026 18:26:12 GMT
-- Article: https://news.google.com/rss/articles/CBMipgFBVV95cUxNNWZ0bUZObmpiYWRUSkp0a2JJYTZuZHBQX3Eyc3RJdUlVZ2pwTEZlYzlZVUQ4QjZyU0lwZ2hzTlVvOFhJT2I2TmZQUVVnVFlub050WlptQ1RTZFE4dXFqUml3bUFHNk1iQ1lWUDZMUGlLQTRGVlNSZFRuWXJMZmpibFpjdTFVLTlDcDVUb0JDd2c5TGtxSjRKWFQyZ2dtT0lYY1dwUkdn?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Microsoft expects fewer than 5% of 60,000 eligible workers to take buyout offer - CTech**
+- Publisher: CTech
+- Published: Tue, 08 Dec 2026 18:02:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xUkZQX1RZMXh6dkxXejBTcE55WDQ3bC1HMGhhWFNMNTlka1NhUnB6eWY1NHFvcVVLTkxEQ1RiajF4UE5QeUtoZnhBbGFDS004eUJVakxVT3hYQURTNWE2WTlTRFhyeWM?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Logged In But Locked Out: Advocate Flags Virtual Courtroom Blackout In Supreme Court To CJI - LawBeat**
-- Publisher: LawBeat
-- Published: Sat, 26 Sep 2026 07:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZEFZZEJaanE4WWxVTEZhS2h1RG0wc2JEN1FTUTlRTVRnRXc2b0pLX0NydWNONE9HMEhrbTIySnAwamhEMEN1Q19qYk1nNzJkS1d2V1M2Z1dMZXh6dDZrUW9jWWdGY0VRRk91bEpRbnRLNFd0R0VXSEZYUHZjOGFNT0NET2xFYWpjLUx5SUZMV1hoWjUzOU9sVEVjaWRKQnkxcV9BeEZlTVVWTUVaOVNiUWxRMF83RGRvcGR6alRwMEkzRTFqT3hsctIBzgFBVV95cUxNNzFDbW1PU1Eyel9mN01URHNDSm1IanRjNTNkRlJTQmxFZDBzbW1lX2V3R0tXZHRpZ2ZYM2N1aEtCa21naDBIejc3TXA2QWhCLXVFcWxQMVk3NFRFNkdyZG0tZTRUSjFRUVlrTVltZlZzUFJOOE5UeW9JZlhFMV9SNmpSQ1I2LVRKdTk0UjFQZ2RPT25PSnFEaDBKLXRYU1hDa1FtRGVOWFNZNjV6cW9seUNuRlFmMVZFaUZnN2ZFcEwwOU05d3VWTHV5NGx3UQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-3. **A virtual reality system for court interpreting education and its effects on motivation and fluency based on self determination theory - Nature**
-- Publisher: Nature
-- Published: Thu, 04 Jun 2026 07:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiX0FVX3lxTE10b2ljOEhKdjZWX0M3eGZIaVc2dU1WSktjQS15dUs4LTJ0Y2VrSDVBRHZxYlU5N053V3BHYzJwa0VTRjFkRTNnb09mcHRPb0I4eHVuTE9WNWtnc0lyVWEw?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Microsoft employee accepts voluntary exit offer, says manager urged him to quit - India Today**
+- Publisher: India Today
+- Published: Tue, 08 Dec 2026 09:34:47 GMT
+- Article: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMXZCaDEtTWtOZ21pd19vREpzTGlraVNic0hYOXZWVDVfVklXM1FNSnp0MnRkVmY5RklZWFZkWkVQd2FqSXJld3dqVVFLYWljUjFmS2FHY1dFRzdKU0NEeTFod1NvZjF6Q0tGaWwyZW5UbEtMSFVpdWlPQVU1Tzd3RUljeTJhSnVmS3ZDVngxX1VqZW1JT0V0Q0tmWnA1Q2xlTXl3UTZwd2xnWnUzZUpiNmktd3RtUjVULURaalhvV0UxSEw2M29BQlVTWExaMzMxR3EyeHUwRWQyZktyTnE4d250YWrSAeoBQVVfeXFMT2lOM1VyTTV2SFNBZ3hNQUhDM3NCN0ozOEJkU0h5bm5jTG5zeVFEbW05R2RnVHVUUW5oM0JBalMwUkZ1SFZYby1aNzJiRnRzdHZvb0tqTW9wNnBTUFVmOGVaVUMtZlJlWUpPdXBSalpzOTVWZDJJQjBIbld4dGI2TGgwYk5KVGhmS3h2bXAzSThGQVYxbV9hcm85ZFNOWno0eVBHS3ZYMDNSRGF5cG1lNTJydXhoZXZNQWstZlFESUYwWTBVYzZWek1UYlhuS2hyYXR2LW5MaXd2QXFxcHB4V2JEUXRSVkR1U3d3?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- Man caught with vodka bottle during virtual court hearing in Detroit CBS News
-  - Publisher: CBS News
+- Microsoft expects fewer than 5% of 60,000 eligible workers to take buyout offer CTech
+  - Publisher: CTech
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxNNWZ0bUZObmpiYWRUSkp0a2JJYTZuZHBQX3Eyc3RJdUlVZ2pwTEZlYzlZVUQ4QjZyU0lwZ2hzTlVvOFhJT2I2TmZQUVVnVFlub050WlptQ1RTZFE4dXFqUml3bUFHNk1iQ1lWUDZMUGlLQTRGVlNSZFRuWXJMZmpibFpjdTFVLTlDcDVUb0JDd2c5TGtxSjRKWFQyZ2dtT0lYY1dwUkdn?oc=5&hl=en-US&gl=US&ceid=US:en
-- Logged In But Locked Out: Advocate Flags Virtual Courtroom Blackout In Supreme Court To CJI LawBeat
-  - Publisher: LawBeat
+  - Link: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xUkZQX1RZMXh6dkxXejBTcE55WDQ3bC1HMGhhWFNMNTlka1NhUnB6eWY1NHFvcVVLTkxEQ1RiajF4UE5QeUtoZnhBbGFDS004eUJVakxVT3hYQURTNWE2WTlTRFhyeWM?oc=5&hl=en-US&gl=US&ceid=US:en
+- Microsoft employee accepts voluntary exit offer, says manager urged him to quit India Today
+  - Publisher: India Today
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZEFZZEJaanE4WWxVTEZhS2h1RG0wc2JEN1FTUTlRTVRnRXc2b0pLX0NydWNONE9HMEhrbTIySnAwamhEMEN1Q19qYk1nNzJkS1d2V1M2Z1dMZXh6dDZrUW9jWWdGY0VRRk91bEpRbnRLNFd0R0VXSEZYUHZjOGFNT0NET2xFYWpjLUx5SUZMV1hoWjUzOU9sVEVjaWRKQnkxcV9BeEZlTVVWTUVaOVNiUWxRMF83RGRvcGR6alRwMEkzRTFqT3hsctIBzgFBVV95cUxNNzFDbW1PU1Eyel9mN01URHNDSm1IanRjNTNkRlJTQmxFZDBzbW1lX2V3R0tXZHRpZ2ZYM2N1aEtCa21naDBIejc3TXA2QWhCLXVFcWxQMVk3NFRFNkdyZG0tZTRUSjFRUVlrTVltZlZzUFJOOE5UeW9JZlhFMV9SNmpSQ1I2LVRKdTk0UjFQZ2RPT25PSnFEaDBKLXRYU1hDa1FtRGVOWFNZNjV6cW9seUNuRlFmMVZFaUZnN2ZFcEwwOU05d3VWTHV5NGx3UQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- A virtual reality system for court interpreting education and its effects on motivation and fluency based on self determination theory Nature
-  - Publisher: Nature
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiX0FVX3lxTE10b2ljOEhKdjZWX0M3eGZIaVc2dU1WSktjQS15dUs4LTJ0Y2VrSDVBRHZxYlU5N053V3BHYzJwa0VTRjFkRTNnb09mcHRPb0I4eHVuTE9WNWtnc0lyVWEw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMXZCaDEtTWtOZ21pd19vREpzTGlraVNic0hYOXZWVDVfVklXM1FNSnp0MnRkVmY5RklZWFZkWkVQd2FqSXJld3dqVVFLYWljUjFmS2FHY1dFRzdKU0NEeTFod1NvZjF6Q0tGaWwyZW5UbEtMSFVpdWlPQVU1Tzd3RUljeTJhSnVmS3ZDVngxX1VqZW1JT0V0Q0tmWnA1Q2xlTXl3UTZwd2xnWnUzZUpiNmktd3RtUjVULURaalhvV0UxSEw2M29BQlVTWExaMzMxR3EyeHUwRWQyZktyTnE4d250YWrSAeoBQVVfeXFMT2lOM1VyTTV2SFNBZ3hNQUhDM3NCN0ozOEJkU0h5bm5jTG5zeVFEbW05R2RnVHVUUW5oM0JBalMwUkZ1SFZYby1aNzJiRnRzdHZvb0tqTW9wNnBTUFVmOGVaVUMtZlJlWUpPdXBSalpzOTVWZDJJQjBIbld4dGI2TGgwYk5KVGhmS3h2bXAzSThGQVYxbV9hcm85ZFNOWno0eVBHS3ZYMDNSRGF5cG1lNTJydXhoZXZNQWstZlFESUYwWTBVYzZWek1UYlhuS2hyYXR2LW5MaXd2QXFxcHB4V2JEUXRSVkR1U3d3?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 67 words
+**Estimated narration:** 46 words
 
-HOOK: Here's what happened: Man caught with vodka bottle during virtual court hearing in Detroit - CBS News.
+HOOK: Here's what happened: Microsoft expects fewer than 5% of 60,000 eligible workers to take buyout offer - CTech.
 
 REPORTED DETAILS:
-Man caught with vodka bottle during virtual court hearing in Detroit CBS News
-Logged In But Locked Out: Advocate Flags Virtual Courtroom Blackout In Supreme Court To CJI LawBeat
-A virtual reality system for court interpreting education and its effects on motivation and fluency based on self determination theory Nature
+Microsoft expects fewer than 5% of 60,000 eligible workers to take buyout offer CTech
+Microsoft employee accepts voluntary exit offer, says manager urged him to quit India Today
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in virtual court? Here are the reported details. Follow InfoRush for more.
+What happened in microsoft? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -69,74 +59,79 @@ What happened in virtual court? Here are the reported details. Follow InfoRush f
 
 ---
 
-## World News: బంగ్లాదేశ్
+## Viral Trends: what happened with jane danson's accidental rant on coronation street's instagram
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Interview | Ready to Guide Bangladesh if People Entrust Us With the Responsibility: Sheikh Hasina - TheWire.in**
-- Publisher: TheWire.in
-- Published: Mon, 07 Dec 2026 11:37:53 GMT
-- Article: https://news.google.com/rss/articles/CBMimgFBVV95cUxNMjJwRXBPRU54RGEzXzhydmNSbGFvTFlHQmZKY0x1U1ZnNDRZRllpSFU3d25XVktpVGlrTE1kYkJaRFl6UFJqMFZBTlEwbEV4dmw3Y3dBa1dKZEFBck91WVNDN3ZZWUVhbVlQUEFBNXkyNEd6WlMyUW1RNTB6MHEzd2VPMTZaWjhuZGk0QWlPYU11RElPanJhYUNn0gGsAUFVX3lxTE1mb3A5LW5mWFgwTldjQWFLZjBFU0JhcFZiZ0RtYmVPZndGcTBKYzVkZHotbmxqMW1xb0JWUjI5aWFQTTlTam9kUmQ2N3d5VXQ4bHpVSXpLZVdiYnhHN1h3SmRLNkU4NUM1YXZNMHAyXzRJU2dBY2pIY3RJNTRjaWF6YkJrVUI0LXlkV1pLUHh6aG1nUnBzSU9HZjBVbDR4WEdYTXlVVnUtbUtWR1M?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Just who is Corrie and Dancing on Ice star Jane Danson? - Digital Spy**
+- Publisher: Digital Spy
+- Published: Fri, 04 Jan 2019 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHV6OW5pX0w1LWxlaFNqRDlsMUlQWWpqWWR3UTVHbVZ5TXpGLVQ0Q3VYVEZwLTRCTDlZZENEeHRkZ3YwZDJVWWpBODZpeU13NUFRZ0NRd1Jnbjc3bFJVcm9TVkZCdVBnUHFDenJad1BpVU5ISi1jNUljWFNCazdzWW1Jb1VZb3NXenRxWWVSVjB6bUM5TV9fYi12OGhuNzVZYmltckNjWkFTZw?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Hasina party's team scans transit routes ahead of her planned return to Bangladesh - Telegraph India**
-- Publisher: Telegraph India
-- Published: Tue, 08 Dec 2026 02:11:25 GMT
-- Article: https://news.google.com/rss/articles/CBMi4gFBVV95cUxON0ZUS0NGdzZpVEpNMFJTM1FvX183RGdQOW1oSmhKYW9YSTVhZmhPLWtaVlk4VDVndmF5TjZURXdrR0l0eWJfZmYzbkwteHVfOXVFczlDQkZjWHZzTnlLVU5kNU1zU2dncTItVEtaMFo1MkRQWnZ5dzNKVHI5ZUpDd3gzUzBLUFdNQjFHNmtuX0JFWk5YY3Q2TFNLck02VnFGWFpGZTEzb2tCVnc0RXZ6YmVaSW15azBKR08yTWhoTWFDSmVUMmFIMGNsWE1xXzNMMzRlVVE1VnhMNGdla2ZDajR30gHnAUFVX3lxTFBlRmZMX1ozZUhzVmV5dVRtaUJ2MUZELWZ3QTR5MU1tdFBaLVdkN3ZNbnVoOEE2R24yWmd1ZGV3ajRRT1hoMEp3RVRWN2FlXzRhcnpHY2FqZEtPQi1GZmZHWWRUeEh3R1hRRl9aS2lPeHNyNDcwWDVTLWpSNnY2azFPdzNxenhGeUxfeEQ0OFhleFhUdXo1blB4Qjd4dG1IZGtWWmtJRmg3MXRoQXgzb3ZXclE4c1AxaFBCS3Q0aFlMT1RSNVhmZ2dDNURaNVdfcXZXMEhqalVIVHNEcEd3ZlVOVDJLZGdqNA?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Dancing on Ice and Coronation Street star Jane Danson suffers fall and faints on ice - HELLO!**
+- Publisher: HELLO!
+- Published: Sun, 03 Feb 2019 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbWJPZFl1VWUtSmZsN3BwMVdsZG03WFRNZF9ZQTI2VUVmTG92YVgzUkFUVTFJOEhlZmVVbkd2UHgtSkg2ZlZOMklOa2t0b2g2NWNlMlFaaXo2ZUdRTTNib1h1SEQwSFlabEZwaVlzY3pCdTZBX25VQW1JMVd4cXBGV283Nnhrekl1TFEtV0JTU3FiRHU0aDZZdjdrVUdWaVVqdVVyNkMwM09ZTklCRHVlRHctcmxVZm5peTJR?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Delhi not aware of Sheikh Hasina’s Bangladesh travel plans: Government to House panel - The Indian Express**
-- Publisher: The Indian Express
-- Published: Mon, 07 Dec 2026 23:50:05 GMT
-- Article: https://news.google.com/rss/articles/CBMizgFBVV95cUxQMlBHeGJySDduNG04QklOUmtUZjFPUkRnbmptREh0ZTBDbmx2dlA2a3ZjUzhqMkhzcXhiQjFWQ3ptVHhScjgxdlNVLVllUzhDUENiRkp6TmtuSWc3NkZHeHhINE1pWE9zYVZGeWtyRGJydk1wOE0wQVdHSUlFQV84TVczdGE4VUdoV09oelczZ3NNOE5VNzQzZnlyWWJBQnE2SE55Yy1RSUFPck9xazMzWFFuRFpEVmd4SE1uRC0yZ1haTDV3Njd6WGRkV2p2UdIB1AFBVV95cUxOWDI0WVhyU0NzWkV0dDVqT3lfOVRtM3FXUUMxeHpIYmc5UGZ0QjYzWUxHYS1NNEZhdWFXTG5jWnlDcTRZM0sxNDIta2RwTnlWN3pKTFhlZlVkVnlNM3JWeGVyN0dhRmpXbl84V0Zad3ZFeF9hZUhHQVhZcl84cGJZWG04VFNBajFCLVRzWmp4S2xaMGZVVlV4WHQ4U1l0X245T2hyOHMwM05fT0FacmNPbmJfcG1zQzFNOHc3WUxaWWdkbGowY2x6MlVVZWROQmkyaDJrWQ?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **Corrie's Jane Danson accidentally writes ranty DM on show's public Instagram - The Sun**
+- Publisher: The Sun
+- Published: Wed, 09 Dec 2026 09:31:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiowFBVV95cUxOVHNUUlRvQmhMN3dKSFB4cDhmMXNkWE9jSTJuWUR4Rk9halRiT2sxMWNma3FEbTJjX1dCMzVENGNySDhGUEdpbGxiVnk4UDBCQ2tFRUVCUTNXYUFDeDdsei1QTzRCLUFkTXNZQ2tlYnNrbEl6bDU1N1NXd3N4ZlhFT2JZZndLNFJ6U3hBWHUtVUw1WFJEUTUyRE1XV1I2dzc0MTNR?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **Covenant of water: On India, Bangladesh and the Ganga Water Treaty - The Hindu**
-- Publisher: The Hindu
-- Published: Sun, 06 Dec 2026 18:40:00 GMT
-- Article: https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXhRUGlaUzVLY29OcndzdjlTNVF0Wi00bHljeS1JOFEyaDRTaEtDcVdvQi1yelNWLVJpRnJlSU9nMi1tVGhvOUZySWVOWF9taXJ0ZHpsaVRMQk13UjdIUmNtd2xCeEhkVUczcGtTNGhUcVpBS2kzMVFWc0RTYXd5V1IwNVdHQmdNVjFQTHpXc2lXcU9nZThaRm5NaFkyMVh2bmhQeVlRWHk2YnI4Z0NVZGVpMUM1cUt1TmliU2YteVVqRWpVVkHSAcwBQVVfeXFMUExRMXZ3ZGs5VGU3c2RYUnRGWERzeEVGM1pabm1YT0JOLUdHdHNVN1ROUEE2dnRndloxb0tJZ2ZPYkM2eHQyakpPVFN5ck12QkhFQzV1LXBpM0p0MGxoMTB2WE51RS1RMXlSMXZpb2xvNjd6X3p5N1hTMzNfYVBONHV4czNJWUdxNzVDSmE1Y25IeXFnWk9MYm5nRlBDRzl0Ry1YdjBfaGJTeV84R2xfNXRPR2x6YzNfUmhlUTMwN0lOdS1TMjJTU1UyMkJw?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **Corrie's Jane Danson's accidentally posts private rant - Daily Mail**
+- Publisher: Daily Mail
+- Published: Wed, 09 Dec 2026 15:55:55 GMT
+- Article: https://news.google.com/rss/articles/CBMixAFBVV95cUxQNm1iRTQ2VG1OLXBsYW9vNXFRNTBjWTdnMXhCVE01Z2dRcGJFSEIwTDVXVmhrNzJBWkVUN2UxQ3dEZTZvUFZlV0NuVnNTbDVzOFJybUVFakNscjgwUGdVOS04RjI4dVBXQWJ5QWQtSG5zQ3VQbmU0aUI1MlpSRzNjVTZ0TjhLZ2RUUEN1NXpuUHQ4TUk5YjlKYUlXaXRhQVhCMDlUdENwM1FKTVFWVGw1Ulptb2I5S29JRWJSTGhjZkJGcklX?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **Bangladesh cites Sheikh Hasina as key factor in tensions over Ganges water treaty with India - Telegraph India**
-- Publisher: Telegraph India
-- Published: Tue, 08 Dec 2026 13:06:36 GMT
-- Article: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV1dKSmt6bmlQWVNCb0Y4WjhnR2tvRUdxbnVkYWFJeUFrS3R2Z2lqb09UVWVwX0l1YzY4dXEzNUxpa1h3QTJCZjhHS2tfbnFsY21QS0lRdzJVS2h4Y0ZiTWZHTkZkVmpuMlUwemFjV0gtcGYzWFI5R05zblpTcW04NDlNNDZ4ZThSZG1SclI2cXNjX20tdXRfVWVjMG9WTVVUUXR1UTNUeklNcUp4ZVhRUUQ5Y0xIZEpxVG5lTE5ZeXAtS0Vxa1VaVHBZWGxqSGtBZ0d4M1hWWjnSAd4BQVVfeXFMT0VmZXR1WDRzWWVJdFJySVU5ZV96My1mNVhJV1pTdDFyWXlmeVdMbEc1RmZVTThlaG4tNWhfT0VsV05lb0RWTlVlVVN3a2pucWtqZ05ZSXpDZDRFOUVnT0tEbTVDdm9mVzlBdEE3WXA1LUhjS2V5WHVFdFg5T0tmYUxMSEo3bGtYQlJxakt2eDVBX0piMkU5MFpiVU90c1dHc19kVGU5aFpHckN1NFZuTmVjTGIxU3F0UXZwWEpxQVNFYTkwcXdMNWg1a0hpM2RXU1pxVThfYUg0SDB2aXFn?oc=5&hl=en-US&gl=US&ceid=US:en
+5. **Coronation Street's Jane Danson says it's 'tough to navigate' as she makes appearance admission - Manchester Evening News**
+- Publisher: Manchester Evening News
+- Published: Mon, 08 Jun 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMipAFBVV95cUxNeU1GSTZUanh4dDhRcFdxSnA2WFFTcFFKaUxvVXNDRHpNX0VxSHl4aDRNajJkQThDcnZLT0tPbTFiRU9OeWJYUlY4V2VoNWlXSUJhVGppRXRkYjhQUU5ITGFfZTl1ZlA2TDN3UUxTSUwyY25nWUthR2l4bkZJbEdLalR1R3lQMTQxUlJxc18wNFFyXzVPd1dlRFAwOThETDdPeVFpTdIBqgFBVV95cUxOYzhfVFVQT2FwSGlPd29ZdWJSMXMxUjlldnl3bjFEeF8tUDV1dzFBeWhjNkpiMzRDb1NodXhjNGhHV0NfRVo0MUptdzdFdWZVamRGd3FYNi1ZbjJlbW8xbEk3eWxheW40YmZfM0xfNFdxc2gzbjBiQzRrRU8tZllxVDB0ei1Db2VvTnhRN25zWnJ2N1BLUGxKalRTN2ctOUo0UnQ0VktwSkZmdw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+6. **Coronation Street's Jane Danson parties with iconic 90s boyband – 23 years since split - OK! Magazine**
+- Publisher: OK! Magazine
+- Published: Tue, 03 Oct 2023 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWUpfUS0yaUJ5QW0zTko2VnFVN0c4MEZLX2FqRUkwTjkxeE5DTXNZTzhWRVhqMTlCZS0ta2ZWT1ZUNzZvQU9WRGI5V0tmZDNwZFBOT09sczZ1WDZoTjRJblVPUmExWmI4NTZOaUFLQndGZkxIaWhiQkVXcmM4Nm16MkFuQjFZYklZRkxF0gGQAUFVX3lxTE9EMlZHUDlvVWwwTXpONWtSdU9rc1dqUzRMaHVWd0FEeTU1bzN6R25ISXB2SFhFMlhVVDdfc0dLdkhudGVkUUNzanQzbjc0VG5MVTdBM0dINWR2NFFTcVNVdXQyWjBrakdBLXlUX2VENzM4UjZ3TlRkY2c5TjZ4bWQ1bnJRQTQzU1hPZGZveXpYag?oc=5
 
 ### Extracted information
-- Interview | Ready to Guide Bangladesh if People Entrust Us With the Responsibility: Sheikh Hasina TheWire.in
-  - Publisher: TheWire.in
+- Just who is Corrie and Dancing on Ice star Jane Danson?
+  - Publisher: Digital Spy
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNMjJwRXBPRU54RGEzXzhydmNSbGFvTFlHQmZKY0x1U1ZnNDRZRllpSFU3d25XVktpVGlrTE1kYkJaRFl6UFJqMFZBTlEwbEV4dmw3Y3dBa1dKZEFBck91WVNDN3ZZWUVhbVlQUEFBNXkyNEd6WlMyUW1RNTB6MHEzd2VPMTZaWjhuZGk0QWlPYU11RElPanJhYUNn0gGsAUFVX3lxTE1mb3A5LW5mWFgwTldjQWFLZjBFU0JhcFZiZ0RtYmVPZndGcTBKYzVkZHotbmxqMW1xb0JWUjI5aWFQTTlTam9kUmQ2N3d5VXQ4bHpVSXpLZVdiYnhHN1h3SmRLNkU4NUM1YXZNMHAyXzRJU2dBY2pIY3RJNTRjaWF6YkJrVUI0LXlkV1pLUHh6aG1nUnBzSU9HZjBVbDR4WEdYTXlVVnUtbUtWR1M?oc=5&hl=en-US&gl=US&ceid=US:en
-- Hasina party's team scans transit routes ahead of her planned return to Bangladesh Telegraph India
-  - Publisher: Telegraph India
+  - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHV6OW5pX0w1LWxlaFNqRDlsMUlQWWpqWWR3UTVHbVZ5TXpGLVQ0Q3VYVEZwLTRCTDlZZENEeHRkZ3YwZDJVWWpBODZpeU13NUFRZ0NRd1Jnbjc3bFJVcm9TVkZCdVBnUHFDenJad1BpVU5ISi1jNUljWFNCazdzWW1Jb1VZb3NXenRxWWVSVjB6bUM5TV9fYi12OGhuNzVZYmltckNjWkFTZw?oc=5&hl=en-US&gl=US&ceid=US:en
+- Dancing on Ice and Coronation Street star Jane Danson suffers fall and faints on ice HELLO!
+  - Publisher: HELLO!
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi4gFBVV95cUxON0ZUS0NGdzZpVEpNMFJTM1FvX183RGdQOW1oSmhKYW9YSTVhZmhPLWtaVlk4VDVndmF5TjZURXdrR0l0eWJfZmYzbkwteHVfOXVFczlDQkZjWHZzTnlLVU5kNU1zU2dncTItVEtaMFo1MkRQWnZ5dzNKVHI5ZUpDd3gzUzBLUFdNQjFHNmtuX0JFWk5YY3Q2TFNLck02VnFGWFpGZTEzb2tCVnc0RXZ6YmVaSW15azBKR08yTWhoTWFDSmVUMmFIMGNsWE1xXzNMMzRlVVE1VnhMNGdla2ZDajR30gHnAUFVX3lxTFBlRmZMX1ozZUhzVmV5dVRtaUJ2MUZELWZ3QTR5MU1tdFBaLVdkN3ZNbnVoOEE2R24yWmd1ZGV3ajRRT1hoMEp3RVRWN2FlXzRhcnpHY2FqZEtPQi1GZmZHWWRUeEh3R1hRRl9aS2lPeHNyNDcwWDVTLWpSNnY2azFPdzNxenhGeUxfeEQ0OFhleFhUdXo1blB4Qjd4dG1IZGtWWmtJRmg3MXRoQXgzb3ZXclE4c1AxaFBCS3Q0aFlMT1RSNVhmZ2dDNURaNVdfcXZXMEhqalVIVHNEcEd3ZlVOVDJLZGdqNA?oc=5&hl=en-US&gl=US&ceid=US:en
-- Delhi not aware of Sheikh Hasina’s Bangladesh travel plans: Government to House panel The Indian Express
-  - Publisher: The Indian Express
+  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbWJPZFl1VWUtSmZsN3BwMVdsZG03WFRNZF9ZQTI2VUVmTG92YVgzUkFUVTFJOEhlZmVVbkd2UHgtSkg2ZlZOMklOa2t0b2g2NWNlMlFaaXo2ZUdRTTNib1h1SEQwSFlabEZwaVlzY3pCdTZBX25VQW1JMVd4cXBGV283Nnhrekl1TFEtV0JTU3FiRHU0aDZZdjdrVUdWaVVqdVVyNkMwM09ZTklCRHVlRHctcmxVZm5peTJR?oc=5&hl=en-US&gl=US&ceid=US:en
+- Corrie's Jane Danson accidentally writes ranty DM on show's public Instagram The Sun
+  - Publisher: The Sun
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMizgFBVV95cUxQMlBHeGJySDduNG04QklOUmtUZjFPUkRnbmptREh0ZTBDbmx2dlA2a3ZjUzhqMkhzcXhiQjFWQ3ptVHhScjgxdlNVLVllUzhDUENiRkp6TmtuSWc3NkZHeHhINE1pWE9zYVZGeWtyRGJydk1wOE0wQVdHSUlFQV84TVczdGE4VUdoV09oelczZ3NNOE5VNzQzZnlyWWJBQnE2SE55Yy1RSUFPck9xazMzWFFuRFpEVmd4SE1uRC0yZ1haTDV3Njd6WGRkV2p2UdIB1AFBVV95cUxOWDI0WVhyU0NzWkV0dDVqT3lfOVRtM3FXUUMxeHpIYmc5UGZ0QjYzWUxHYS1NNEZhdWFXTG5jWnlDcTRZM0sxNDIta2RwTnlWN3pKTFhlZlVkVnlNM3JWeGVyN0dhRmpXbl84V0Zad3ZFeF9hZUhHQVhZcl84cGJZWG04VFNBajFCLVRzWmp4S2xaMGZVVlV4WHQ4U1l0X245T2hyOHMwM05fT0FacmNPbmJfcG1zQzFNOHc3WUxaWWdkbGowY2x6MlVVZWROQmkyaDJrWQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- Covenant of water: On India, Bangladesh and the Ganga Water Treaty The Hindu
-  - Publisher: The Hindu
+  - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxOVHNUUlRvQmhMN3dKSFB4cDhmMXNkWE9jSTJuWUR4Rk9halRiT2sxMWNma3FEbTJjX1dCMzVENGNySDhGUEdpbGxiVnk4UDBCQ2tFRUVCUTNXYUFDeDdsei1QTzRCLUFkTXNZQ2tlYnNrbEl6bDU1N1NXd3N4ZlhFT2JZZndLNFJ6U3hBWHUtVUw1WFJEUTUyRE1XV1I2dzc0MTNR?oc=5&hl=en-US&gl=US&ceid=US:en
+- Corrie's Jane Danson's accidentally posts private rant Daily Mail
+  - Publisher: Daily Mail
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXhRUGlaUzVLY29OcndzdjlTNVF0Wi00bHljeS1JOFEyaDRTaEtDcVdvQi1yelNWLVJpRnJlSU9nMi1tVGhvOUZySWVOWF9taXJ0ZHpsaVRMQk13UjdIUmNtd2xCeEhkVUczcGtTNGhUcVpBS2kzMVFWc0RTYXd5V1IwNVdHQmdNVjFQTHpXc2lXcU9nZThaRm5NaFkyMVh2bmhQeVlRWHk2YnI4Z0NVZGVpMUM1cUt1TmliU2YteVVqRWpVVkHSAcwBQVVfeXFMUExRMXZ3ZGs5VGU3c2RYUnRGWERzeEVGM1pabm1YT0JOLUdHdHNVN1ROUEE2dnRndloxb0tJZ2ZPYkM2eHQyakpPVFN5ck12QkhFQzV1LXBpM0p0MGxoMTB2WE51RS1RMXlSMXZpb2xvNjd6X3p5N1hTMzNfYVBONHV4czNJWUdxNzVDSmE1Y25IeXFnWk9MYm5nRlBDRzl0Ry1YdjBfaGJTeV84R2xfNXRPR2x6YzNfUmhlUTMwN0lOdS1TMjJTU1UyMkJw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Bangladesh cites Sheikh Hasina as key factor in tensions over Ganges water treaty with India Telegraph India
-  - Publisher: Telegraph India
+  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxQNm1iRTQ2VG1OLXBsYW9vNXFRNTBjWTdnMXhCVE01Z2dRcGJFSEIwTDVXVmhrNzJBWkVUN2UxQ3dEZTZvUFZlV0NuVnNTbDVzOFJybUVFakNscjgwUGdVOS04RjI4dVBXQWJ5QWQtSG5zQ3VQbmU0aUI1MlpSRzNjVTZ0TjhLZ2RUUEN1NXpuUHQ4TUk5YjlKYUlXaXRhQVhCMDlUdENwM1FKTVFWVGw1Ulptb2I5S29JRWJSTGhjZkJGcklX?oc=5&hl=en-US&gl=US&ceid=US:en
+- Coronation Street's Jane Danson says it's 'tough to navigate' as she makes appearance admission Manchester Evening News
+  - Publisher: Manchester Evening News
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV1dKSmt6bmlQWVNCb0Y4WjhnR2tvRUdxbnVkYWFJeUFrS3R2Z2lqb09UVWVwX0l1YzY4dXEzNUxpa1h3QTJCZjhHS2tfbnFsY21QS0lRdzJVS2h4Y0ZiTWZHTkZkVmpuMlUwemFjV0gtcGYzWFI5R05zblpTcW04NDlNNDZ4ZThSZG1SclI2cXNjX20tdXRfVWVjMG9WTVVUUXR1UTNUeklNcUp4ZVhRUUQ5Y0xIZEpxVG5lTE5ZeXAtS0Vxa1VaVHBZWGxqSGtBZ0d4M1hWWjnSAd4BQVVfeXFMT0VmZXR1WDRzWWVJdFJySVU5ZV96My1mNVhJV1pTdDFyWXlmeVdMbEc1RmZVTThlaG4tNWhfT0VsV05lb0RWTlVlVVN3a2pucWtqZ05ZSXpDZDRFOUVnT0tEbTVDdm9mVzlBdEE3WXA1LUhjS2V5WHVFdFg5T0tmYUxMSEo3bGtYQlJxakt2eDVBX0piMkU5MFpiVU90c1dHc19kVGU5aFpHckN1NFZuTmVjTGIxU3F0UXZwWEpxQVNFYTkwcXdMNWg1a0hpM2RXU1pxVThfYUg0SDB2aXFn?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxNeU1GSTZUanh4dDhRcFdxSnA2WFFTcFFKaUxvVXNDRHpNX0VxSHl4aDRNajJkQThDcnZLT0tPbTFiRU9OeWJYUlY4V2VoNWlXSUJhVGppRXRkYjhQUU5ITGFfZTl1ZlA2TDN3UUxTSUwyY25nWUthR2l4bkZJbEdLalR1R3lQMTQxUlJxc18wNFFyXzVPd1dlRFAwOThETDdPeVFpTdIBqgFBVV95cUxOYzhfVFVQT2FwSGlPd29ZdWJSMXMxUjlldnl3bjFEeF8tUDV1dzFBeWhjNkpiMzRDb1NodXhjNGhHV0NfRVo0MUptdzdFdWZVamRGd3FYNi1ZbjJlbW8xbEk3eWxheW40YmZfM0xfNFdxc2gzbjBiQzRrRU8tZllxVDB0ei1Db2VvTnhRN25zWnJ2N1BLUGxKalRTN2ctOUo0UnQ0VktwSkZmdw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 80 words
+**Estimated narration:** 66 words
 
-HOOK: Here's what happened: Interview | Ready to Guide Bangladesh if People Entrust Us With the Responsibility: Sheikh Hasina - TheWire.in.
+HOOK: Here's what happened: Just who is Corrie and Dancing on Ice star Jane Danson? - Digital Spy.
 
 REPORTED DETAILS:
-Interview | Ready to Guide Bangladesh if People Entrust Us With the Responsibility: Sheikh Hasina TheWire.in
-Hasina party's team scans transit routes ahead of her planned return to Bangladesh Telegraph India
-Delhi not aware of Sheikh Hasina’s Bangladesh travel plans: Government to House panel The Indian Express
-Covenant of water: On India, Bangladesh and the Ganga Water Treaty The Hindu
+Just who is Corrie and Dancing on Ice star Jane Danson?
+Dancing on Ice and Coronation Street star Jane Danson suffers fall and faints on ice HELLO!
+Corrie's Jane Danson accidentally writes ranty DM on show's public Instagram The Sun
+Corrie's Jane Danson's accidentally posts private rant Daily Mail
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in బంగ్లాదేశ్? Here are the reported details. Follow InfoRush for more.
+What happened in what happened with jane danson's accidental rant on coronation street's instagram? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -156,7 +151,7 @@ What happened in బంగ్లాదేశ్? Here are the reported details. 
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 39
+- Topics found: 34
 - Topics attempted: 2
 - Topics skipped: 0
 
