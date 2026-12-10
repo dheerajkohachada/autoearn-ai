@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-09 17:08:42.352375 UTC
+Updated: 2026-12-10 18:41:14.875964 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. betis vs como
-2. who won ticket to finale in bigg boss 20
-3. 1 किलो चांदी का भाव
-4. om ott release date
-5. hfcl board approves scheme demerger
-6. amitabh bachchan
-7. ctet admit card 2026 release date
-8. palmeiras vs toluca
-9. waqf
-10. al rayyan vs al-taawoun
+1. nicolás gonzález
+2. game 13 gukesh vs sindarov
+3. khemka ias
+4. idroid
+5. sinethemba qeshile
+6. koffee with karan season 9
+7. kareena kapoor
+8. aditya roy kapoor
+9. israeli elections netanyahu
+10. trabzonspor vs jablonec
 
 ## United States
-1. betis vs como
-2. david montgomery
-3. texans depth chart
-4. mitch mcconnell
-5. princess diana revenge dress
-6. wage
-7. d4vd
-8. usgs earthquake california
-9. dana white
-10. palmeiras - toluca
+1. mark zuckerberg
+2. conference league
+3. joe mazzulla
+4. ticket master
+5. juventus
+6. aaron rodgers car dealer dispute
+7. taylor swift new hairstyle
+8. kalani sitake
+9. new covid variants
+10. omonoia vs celtic
 
 ## United Kingdom
-1. betis vs como
-2. microsoft
-3. what happened with jane danson's accidental rant on coronation street's instagram
-4. snooker shoot out
-5. raf fairford
-6. palmeiras vs toluca
-7. playstation wrapped 2026
-8. flood
-9. death
-10. when is fury vs joshua
+1. europa league games
+2. juventus
+3. lennox lewis
+4. michael j fox
+5. deontay wilder
+6. rebecca ferguson
+7. chorten arena
+8. neil lennon
+9. žalgiris vs baskonia
+10. prince
 
 ## Canada
-1. betis vs como
-2. the diplomat
-3. price
-4. nemesiis
-5. hayden hodgson
-6. byd
-7. palmeiras - toluca
-8. palmeiras vs toluca
-9. olandria
-10. national debt of the united states
+1. conference league
+2. europa league
+3. love and war
+4. omonoia vs celtic
+5. juventus
+6. tanzid hasan
+7. peq quebec
+8. jonathan wheatley
+9. university hospital london
+10. trabzonspor vs jablonec
