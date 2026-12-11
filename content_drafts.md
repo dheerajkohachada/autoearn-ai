@@ -1,53 +1,43 @@
 # InfoRush Content Drafts
-Generated: 2026-12-10 18:41:15 UTC
+Generated: 2026-12-11 19:55:46 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: nicolás gonzález
-**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: friends
+**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Nico González - Opta Analyst**
-- Publisher: Opta Analyst
-- Published: Wed, 09 Dec 2026 07:12:47 GMT
-- Article: https://news.google.com/rss/articles/CBMiXkFVX3lxTE42RGJ6YVRtUjFlakt4Vkx2cnowckw3aGRmcFdDeEhsZWJHWEpJUTQzT2l6V2otRWFvZ1RLY1BPcHFHbEk4aU5tbUxwYUpxeTRGaWFjZV8tckI2YjJIZXc?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Struggling To Keep In Touch With Friends? - Rediff.com**
+- Publisher: Rediff.com
+- Published: Fri, 11 Dec 2026 08:44:29 GMT
+- Article: https://news.google.com/rss/articles/CBMilwFBVV95cUxPNHBCYWtfSURFODI5czhYU0Z6Rlc1Sml0WEV5eE9INXh5UVFuZTBuUGlPYW5qNmltS2FLTWl2RDlCeDNJaHpqc1pYbjU1WDF5LXVPWGxuWURrckd0NFYyLTJyZklQZ3R5Q3RBYTVEVENveFZ0OWhCN2JLR2FCTk9GNlVVZjV6aW03TlJtOV9Tai1qNWJMUGZN0gGaAUFVX3lxTE1jMHZnNzNEOHJ3ZzFaUVU3UE1UV0RtblJ3Z2V3UnZHdXNiSHZTdXBfRGc5dUQ4NjJXWG16VW5rV1JVX1FVNUpHQ2ZTdmJ6Mm1CMDJ1NXRhbVZHa1A2SXpncHhiZF9UZnJnUmZHTDJ3dUhEOGhwXzlMcjJfV1hrcDZNTmN0OEMtRmJtZm1rZlhHRS1wVmNHc05UQ1E?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Nico González Similar Players, who is like him? - www.footballtransfers.com**
-- Publisher: www.footballtransfers.com
-- Published: Tue, 01 Dec 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzQ4anR2WDAzeWVPZlRqbWV6M1kyR2FrUU9Qc1l2YkFxRlNlN0k2TzhNNWlCbkFnRHFwTk1iVnR1bG5icFJMN1pfbGE5SndVckFrUy1EWGVCVmtibTVoVlRtekNpR2tCQV83Ym5JUnJJUk9SbXk5NGZ1bzNsTmhkNDFFZHlkZnRHV2NoZVNaOA?oc=5&hl=en-US&gl=US&ceid=US:en
-
-3. **Nico González returns to training with Juventus after muscle issue - Tu Futbolero**
-- Publisher: Tu Futbolero
-- Published: Sun, 06 Dec 2026 09:17:25 GMT
-- Article: https://news.google.com/rss/articles/CBMipgFBVV95cUxPVHFoT3RVNzlGbGpsME9RcFRlaWFSbUgwMFItbTk3UEk1R29NQTdGVy1JcUVpT25LUWozbU9TM3RzT0dmdmRoTzJjUTRmTkJzRFVDaVNycTA5aEFhT2h3QXV6WmtpMHIyQUE3WTVFOFEyWWVXVW1NVkhaWThCRjVhNXgyN2dBWjhWazlSVkRKcVNlbmFVVFZMdUFibnhfbm1fR0YtTUFB?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Joshua fights Fury to keep memory of late friends alive after ‘traumatic’ crash - The Guardian**
+- Publisher: The Guardian
+- Published: Thu, 10 Dec 2026 18:11:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdDBWdGlhMmpxRXNuSmtkWFdRUnIyTFVDMWhOYnZKcnhma3RxbWMwRWEzcXk1Njlzd0F5NFdLUWhCZXZGVGNPeW9HWDdTclRhNlVuU2p6di03dGd2endfc3d0R2pZb1BJLW1xOXlaU3k2bXcxc0Z6ZzVVckN4ZWxDMm1Hc2VXMUdHTzlCeEUwUzdHUmoxWEVBLWZmUjBmRUZHWllESTJQMDJ1bTMtU0Y1MmUzak5LSDhJXzhRd0NWOV8?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- Nico González Similar Players, who is like him?
-  - Publisher: www.footballtransfers.com
+- Joshua fights Fury to keep memory of late friends alive after ‘traumatic’ crash The Guardian
+  - Publisher: The Guardian
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzQ4anR2WDAzeWVPZlRqbWV6M1kyR2FrUU9Qc1l2YkFxRlNlN0k2TzhNNWlCbkFnRHFwTk1iVnR1bG5icFJMN1pfbGE5SndVckFrUy1EWGVCVmtibTVoVlRtekNpR2tCQV83Ym5JUnJJUk9SbXk5NGZ1bzNsTmhkNDFFZHlkZnRHV2NoZVNaOA?oc=5&hl=en-US&gl=US&ceid=US:en
-- Nico González returns to training with Juventus after muscle issue Tu Futbolero
-  - Publisher: Tu Futbolero
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPVHFoT3RVNzlGbGpsME9RcFRlaWFSbUgwMFItbTk3UEk1R29NQTdGVy1JcUVpT25LUWozbU9TM3RzT0dmdmRoTzJjUTRmTkJzRFVDaVNycTA5aEFhT2h3QXV6WmtpMHIyQUE3WTVFOFEyWWVXVW1NVkhaWThCRjVhNXgyN2dBWjhWazlSVkRKcVNlbmFVVFZMdUFibnhfbm1fR0YtTUFB?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdDBWdGlhMmpxRXNuSmtkWFdRUnIyTFVDMWhOYnZKcnhma3RxbWMwRWEzcXk1Njlzd0F5NFdLUWhCZXZGVGNPeW9HWDdTclRhNlVuU2p6di03dGd2endfc3d0R2pZb1BJLW1xOXlaU3k2bXcxc0Z6ZzVVckN4ZWxDMm1Hc2VXMUdHTzlCeEUwUzdHUmoxWEVBLWZmUjBmRUZHWllESTJQMDJ1bTMtU0Y1MmUzak5LSDhJXzhRd0NWOV8?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 28 words
+**Estimated narration:** 27 words
 
-HOOK: Here's what happened: Nico González - Opta Analyst.
+HOOK: Here's what happened: Struggling To Keep In Touch With Friends? - Rediff.com.
 
 REPORTED DETAILS:
-Nico González Similar Players, who is like him?
-Nico González returns to training with Juventus after muscle issue Tu Futbolero
+Joshua fights Fury to keep memory of late friends alive after ‘traumatic’ crash The Guardian
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in nicolás gonzález? Here are the reported details. Follow InfoRush for more.
+What happened in friends? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -64,93 +54,65 @@ What happened in nicolás gonzález? Here are the reported details. Follow InfoR
 
 ---
 
-## World News: game 13 gukesh vs sindarov
+## World News: roadies
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Gukesh vs Sindarov LIVE: Latest updates from Game 13 of World Chess Championship - ESPN India**
-- Publisher: ESPN India
-- Published: Thu, 10 Dec 2026 12:18:59 GMT
-- Article: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLS10SXRZcFlfWDVTV0QxV2NlTXQxYTA4YzVjbGFGSkIySFlLZjFNT2M2SHRhSlpfWDE3ZWFjTHRSdHNJc2dVQjRaTDV2TjRsMlBmZUhsMC1jUFFDMnFEQVBzTWVmcm5KREFlMGZtdEs0ZnRycGZhUWlDRTV0Q25aa2M3Y1o4QkZydVpZNDIyVXRjREVWSVVicVFEWFhZcHVIX2g5blI3WjFsWWRCbWwyenRGYjVKdzNTMjlHVFZ2Q3NMUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Former Roadies fame Oorja Narang shares throwback pictures and recalls old journey with Bani J; calls her - The Times of India**
+- Publisher: The Times of India
+- Published: Fri, 11 Dec 2026 02:55:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiogJBVV95cUxOSF9RcURKa3lpV3RMOXJSNU1OVHZFNDNQVnJqWG9fejhIQm5zaVZ4aEtKUk55SkF4bi1OS1RNVzZpMUFFdmFFeWF1QnIwOFFFbTFyaXY3cjhnRXoyRGdjQ0NhTEVjWXgtWUUtdDg3TUdIQm4tdWt3Yk5wcDFxckZERFVUcXlKVzRKM2RUVHJlT2JCa2ZIZl8yY2RESklpMlNpaHBPSG5UWVZzd2JWSWE5VmFFcE5LS2UxSWlwSzBaQzZMTzFSc2VMX0pjOUs3N29QWnhyQVN2UnBYSHM4UDlHYmZmMjhxa3FjNjNDTTdrc3hqWUxNMFJFVXBYX1ZoNzlZc0JZVUZxSFNvMlNjdnFtRmZDQkRnbUx3QUlWODJEdjY1Z9IBpwJBVV95cUxOSDZkRmo3cmNja0dNVVhSMU1tWjhXcWxlQlJMWVdhYmp1TnVkcmpkNFlway1DcmJ1MTJkS2U3RzZGUzBPNy15RzNTVk5VenZCbE11Wk9EN3FPTE4zVUZSamR4elFqZEkxMFNOTkpkRDhIYk4xbkJNSFBZM1pKbi1QYUhrdGpCbGhuallsM0tOVldfQzRBOXZUdmpBRDBURlJXYWYxTzlrX0prX2ozVHJyVE54QUtiR215NVBGTXVNMWtGV0pmQnJuX2pIcGpzdHZGeTk5cW1pQk1TQlJyNWo3MWNTMUhNbk1lRTJGVnVyRE9TUDBVOWMxZ2JtcFV0R0FBY1Y0cFpaMG5RWlhLUVowTy11UVlFNDNiTWs3QkFhLWhfMnFadmFR?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Javokhir Sindarov vs Gukesh Dommaraju — Game 13 | FIDE World Chess Championship 2026 - World Chess**
-- Publisher: World Chess
-- Published: Thu, 10 Dec 2026 14:49:14 GMT
-- Article: https://news.google.com/rss/articles/CBMif0FVX3lxTE9tdV96UEhuNF83WUFCdjFMZmI2MzRVX001d1RnMGFucG1SZ0JSNGdzVmVyc0FlUnlDLTFFX2dpeEdKN2J6ZGo1X09ST0MxMkFOTlhOQzhhZkpnOVF2bGMzUUtKeVd4YVNiSmloalZYbGdZMUtuVGdBMndpRUM2SUk?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Rannvijay Singha faces racism row over 'Are you from Nepal?' remark on Roadies - India Today**
+- Publisher: India Today
+- Published: Thu, 10 Dec 2026 07:17:36 GMT
+- Article: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbEY3UWFOcW5CeERhbWxCYUZTbEZiV1ZKbzUzcmdjcDVUdFEwdFplMWkwUDBrYl9oTWdUbzduTE0tVjQxWnJwdHU3YXZsYzQ1TjhOMnVnNThVLS1acmRtTjNmclNKRGQwRzM2VHc1eEZmaXNDM3l6bFBTczMtU0hLY214cEY1WDJMQ3Q2TGlINm5DVDd2dWZqNndXUlI1NVkzOTA5YW1XOGttLXJjMmxjd2NTRUFYcGM5QzN0cDI0bEZMQjNxZ29TT3B6VmpobmtmVlUw0gHYAUFVX3lxTE5LRDk4NWRPM1Z4REhoXy1uTUhuMWVpOXd1MkFQd0FEM1FqUVdqbGxRRGN3Z2VLd3MwN2dXemNxa1AxeXZpdlA3anB6N1VEb2pXdTBvakxDUXh4ZlhiZW53c2xSSlRTLVJUZmFsdmZJaUptU0lQa29xNERNeVhDUERoZlFjaEpGOU5QT1ZYUW5Wc0oyWE1mRVhPQ1NzbWJqWHRUZlppeWZpZW5fbDFpemI1R184cXM4eWdRcXFTWU9Ca3N1RFpJSGhrNkN6bzIwSHJKZU0yRThPdA?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Gukesh vs Sindarov Game 13 Live: world champion from India fighting for survival - The Indian Express**
+3. **Rannvijay Singha faces backlash, asks Roadies contestant from Arunachal, ‘Are you from Nepal?’ - The Indian Express**
 - Publisher: The Indian Express
-- Published: Thu, 10 Dec 2026 12:58:47 GMT
-- Article: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmFESFQ3RVY3RzNQaDdOMFJsT1ZSVmNsbjg5SWc0aklvYlN4LWZwTVNFLWR0YmRSNkFpUmNzVjZJSUx0bU8zcjFCTlVJaU5yMjB0aWpURHRVcHVxU01CbXFjWEZ1cVVPbTZrYTg0RjZiSzBoS1BLbG1KdVpYZ2JXQXU2MmtUeTZpVm5kRFJ0NC1sdF9jUE92VnRwcHZMYUc2aXpOcDVnRFFoTmpZeENnSndkcG1xblkyLWdnd0pmUzhGR3lHS0xLT0hJREZnOUsxdjdoadIB1AFBVV95cUxOQmFESFQ3RVY3RzNQaDdOMFJsT1ZSVmNsbjg5SWc0aklvYlN4LWZwTVNFLWR0YmRSNkFpUmNzVjZJSUx0bU8zcjFCTlVJaU5yMjB0aWpURHRVcHVxU01CbXFjWEZ1cVVPbTZrYTg0RjZiSzBoS1BLbG1KdVpYZ2JXQXU2MmtUeTZpVm5kRFJ0NC1sdF9jUE92VnRwcHZMYUc2aXpOcDVnRFFoTmpZeENnSndkcG1xblkyLWdnd0pmUzhGR3lHS0xLT0hJREZnOUsxdjdoaQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- Published: Thu, 10 Dec 2026 05:43:39 GMT
+- Article: https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalZEcG5CUWR1VnZxMWVIWktWbWthRzkyVWRSLW40RUVLSFlnWS1MRXB0OWI5VHhhbkpYZWk5anhRY0pSNk5Kcl94cjVvdEFja096T1ZpZm10UjlReGtTUnlpRHNjRkg2d0VpaGdrdng2X3ktR3djaEowYXdQLVBldmJLX3ZVb3libEF3VmVkVC1XNHpXWFpsM3pMRVhxS09CN2d0ZkRUbUtfcm5iQ1NiaDdTYWJpZDB2LXJyaDQ1ZVpKelNSaGFQNVVBOFZVUjZmRWhEeUhxSzh1YnEzYzl2bkxiVnRXWmhmd3pTT2lDNNIB9gFBVV95cUxQVzZUVmFOZUI5WmlzR1hLWmd1U0QzV2djdk9oSmJ6NVFRUzgyQWFOaWo5enFlNnhTUWJMZ1pLYnZyLTVKUWQ5c0VfaEtBLWpkeTdJWXgxaWpNTnFfVzVrNGtjZGhLSXJZa1NpVXlGVG1OYkxkd3lvUFdxTll5bEVaTFpvek0xcHB3SjdiY0pBdGNvWVpBX0RfNXRpUWZhclg3dHJpS3dsejdHeDZnRkYwanFuMC0yRGhFem11SGhEMUNKVGFBa3I4X2VBNWM0STJIMFFLR2dzUlhVMXFkRkFaNFFQMjZIb0FzN1c1WlZPMnJHQ1ZEdlE?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **Lakshya wins, Sindhu ousted from SF contention in BWF World Tour Finals; Gukesh vs. Sindarov Game 13 in World Chess Championship: Indian Sports LIVE, December 10 - ESPN India**
-- Publisher: ESPN India
-- Published: Thu, 10 Dec 2026 03:49:44 GMT
-- Article: https://news.google.com/rss/articles/CBMiigJBVV95cUxOS1N3RHY1WEFhVHNIbF96cEtiQXY0LUJlOG0xRm1IbXJFWDUzV0s0UnA0VC1EYWFMcFRGY0VrR2F2QzVTbXlHeWtCTkxSQnhWOU1MNVVnSm8wYUxnUGlaSlgtV0tHc0h3SFBwLWNCVVVLSXVCUkJDVUNNNGt5R3E3UHNHQ3pJQzd6MlI5M1llWkpFSVlKdDVEVFF2RlhlSk5HdlhhaEFuTnNVVHhJVlhvQ1RHTXBra3RkWXNyeEk5S091WXEtcER3Y0Y2eVhFeWRTSkh3MHZPVG1GT181VHE1YmpsUU9mNzNKeUE5QjVxTGZFTkpLLUZvUFBETGNXcUR6emFhb19rcnFZZw?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **Sindarov Wins With Queen Sacrifice On 21st Birthday, Needs Draw To Win Match - Chess.com**
-- Publisher: Chess.com
-- Published: Tue, 08 Dec 2026 17:50:00 GMT
-- Article: https://news.google.com/rss/articles/CBMif0FVX3lxTE9XTTA5bXZQbGlGM3RFSzFZSXlhUDFPZW13S3lkREFCUkZQV1VIZE9xUWRjUUpBNkxZVG03a1ZUNC1VaW5VZnM5NVhidXRlTkNTOWJ5N1ZKdGxTdWlWWmxleGRlSEpXenpyNEg1T2ZHby05Nl9iXzFMTlF3RzdKbHM?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **World Chess Championship 2026: Sindarov resorts to Alapin Sicilian in Game 13 against Gukesh - Sportstar**
-- Publisher: Sportstar
-- Published: Thu, 10 Dec 2026 14:28:12 GMT
-- Article: https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRXFZLTZpaWc3M0JWMGo2VUdfaUhxWWtEME9wQVhSYmdINlJjY0xnWTNxZlhJNFZCUHVjQ3U3bk43TjNVZlNGb3I0RkF0LUNuZzY1Qnd6M195ZkVTMlNUeFlRa1d4RkZscDZhS0Nmck5ZbXpZSWwzZzRuUnJhMEEweW8wZS1ZSUxnQjYwQXhfRFhZOFdPc0x3R2h6Q0lZOGpLa2dDamJOUmh0U3JSaEkwZlZiVS1idmxBTGtZcFNaRGtwUmhTRzZQdzVpNFpQRUNXbnlBMTJDblFyaGpXR0RvdmgtRjBjYk3SAe4BQVVfeXFMTnNPRHE5MW5PQ0xBY2hvSENtZUVnSlFyMERuS2FqR1RVZmZtaWlvd2ZLSE10TDdobFNIYWtzalBFaVdYUFlHWHZzcDZEV0RKcFZsTEkwR0F2MzRHSFMwVlpaWFQtMjQwZDFpRFhzbnFPWmtKWWJRRlAxNENRZ3B2Nnpad2s2V1BtMnM2OWNDVDVhTFlxM18zWVYxM0luS1ZUaE44STM1WkREdmR4bnhZR0dOSnAxVGk3WFJMTzJsMmZQTWo0dXJaTmtKY3Vzek9zV1JsX2pQZDJKRkxUQzZXYm5EcnA5VFo4cy1ZWkI2Zw?oc=5
-
-7. **From Fischer-Spassky to Gukesh-Sindarov: How the Internet transformed chess viewership - Sportstar**
-- Publisher: Sportstar
-- Published: Thu, 10 Dec 2026 16:54:01 GMT
-- Article: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR0xQZXA3VkdKaVBweldNUTFVUlZ5MG5YMV9mSzk4OEw2RW00NGU2LVdNWFNCT2lnbmZZVXFOeUhYU2JSY3hyclpVTk4wUERHZkM3S2x5NlIzVm51RVg4dF9MT1hOLVp4RWY0N3VhM1Nkd0tuM1NGbENFMi1CYkRkN3piT3VEZ1lhRXdBMTBpWEh6LWtwZzEyaVFFRUZLTGt6cmU1OXVLaVhCOGk1eW1RdDFBNkI3RFc3SFoxRjNBeHRqbG9TNDAxNWtaUkFUclF3UUtveFF30gHcAUFVX3lxTFAzUmxyRjhvanF3V1czWlN5TGFoRVFfUTI2d1NJbjlGUW5xNHRNSWVTR3lITkNYN1ZzVFpQMDQ1bS1RLW5JaVVaaWQtTlk0U0hGeUt4UkhtZzRrS3JVelBZcFpwVGI1LXZpU2t2OUJJOUVUVDk1eHE4VXN0a3RTVkpDeC1aU19RWXAwUDhYQXZPci1wVll5RjhPNWlMUTZJWW9GZnFOU2ZhbVBwZWJNTklwNlZzSmhwTDMzNFgxMjRWSDJ6bVBxTDhqM1lfTkZOOV9ZdHZKaWVsdFRWb2k?oc=5
-
-8. **World Championship 2026 Game 12: Sindarov Beats Gukesh With Queen Sacrifice to Take 7–5 Lead - ChessBase India**
-- Publisher: ChessBase India
-- Published: Tue, 08 Dec 2026 18:10:12 GMT
-- Article: https://news.google.com/rss/articles/CBMickFVX3lxTE5MX3d6VWdtdlNHMDlDYUNFcUlKSWk2WkMxbTNqN2xsMF9sMnA0dVRNcXh2Nlk5M20yV0JwSU5fVDZxM2YxVFlvd3k4VGxyemRzOThMNDlxbjlFdXRqWXpVUG1zb3hCcHgwdDJ1OGNqMUswZw?oc=5
+4. **Roadies Rebirth: Rannvijay Singha's 'Are You From Nepal?' Question To Arunachal Contestant Sparks Row - NDTV Profit**
+- Publisher: NDTV Profit
+- Published: Wed, 09 Dec 2026 16:18:47 GMT
+- Article: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUFRZUkJZM0Y5RU5lckJmbTJnVU5ZUDA5VWl6bjlreGJlcWNENHNGS2ZiZUwwbnotekY0eGk2ZF90R2F5TldxS2lCbDZOQ1ZsRWZBUS1CaXh5NnFucnpmTEJFU2ItcU9ybVFLOHVxLUplbXI3STJiUV9iU09GZXFrZmtTNVZTQjF0MlBnakRZOHRxMW9ZcTZNLUtocU54WDloQVp0MFZENzF4Y2xlTDZhWkpZTDVWczd5Sk5CTHNGNXYyWVRfcDh4R3VoVUJFWHJFeTd4SjFXVDdYLWZkU2dF?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- Qe2 Qc3 The Indian Express D Gukesh Vs Javokhir Sindarov LIVE Updates: Sindarov's Queen-Knight Pair Targets Gukesh's King News18 Gukesh vs Sindarov Live Updates Game 13, World Chess Championship 2026: Sindarov recovers after minor error, Gukesh a Pawn ahead Sportstar
-  - Publisher: ESPN India
+- Former Roadies fame Oorja Narang shares throwback pictures and recalls old journey with Bani J; calls her The Times of India
+  - Publisher: The Times of India
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLS10SXRZcFlfWDVTV0QxV2NlTXQxYTA4YzVjbGFGSkIySFlLZjFNT2M2SHRhSlpfWDE3ZWFjTHRSdHNJc2dVQjRaTDV2TjRsMlBmZUhsMC1jUFFDMnFEQVBzTWVmcm5KREFlMGZtdEs0ZnRycGZhUWlDRTV0Q25aa2M3Y1o4QkZydVpZNDIyVXRjREVWSVVicVFEWFhZcHVIX2g5blI3WjFsWWRCbWwyenRGYjVKdzNTMjlHVFZ2Q3NMUQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- Javokhir Sindarov vs Gukesh Dommaraju — Game 13 | FIDE World Chess Championship 2026 World Chess
-  - Publisher: World Chess
+  - Link: https://news.google.com/rss/articles/CBMiogJBVV95cUxOSF9RcURKa3lpV3RMOXJSNU1OVHZFNDNQVnJqWG9fejhIQm5zaVZ4aEtKUk55SkF4bi1OS1RNVzZpMUFFdmFFeWF1QnIwOFFFbTFyaXY3cjhnRXoyRGdjQ0NhTEVjWXgtWUUtdDg3TUdIQm4tdWt3Yk5wcDFxckZERFVUcXlKVzRKM2RUVHJlT2JCa2ZIZl8yY2RESklpMlNpaHBPSG5UWVZzd2JWSWE5VmFFcE5LS2UxSWlwSzBaQzZMTzFSc2VMX0pjOUs3N29QWnhyQVN2UnBYSHM4UDlHYmZmMjhxa3FjNjNDTTdrc3hqWUxNMFJFVXBYX1ZoNzlZc0JZVUZxSFNvMlNjdnFtRmZDQkRnbUx3QUlWODJEdjY1Z9IBpwJBVV95cUxOSDZkRmo3cmNja0dNVVhSMU1tWjhXcWxlQlJMWVdhYmp1TnVkcmpkNFlway1DcmJ1MTJkS2U3RzZGUzBPNy15RzNTVk5VenZCbE11Wk9EN3FPTE4zVUZSamR4elFqZEkxMFNOTkpkRDhIYk4xbkJNSFBZM1pKbi1QYUhrdGpCbGhuallsM0tOVldfQzRBOXZUdmpBRDBURlJXYWYxTzlrX0prX2ozVHJyVE54QUtiR215NVBGTXVNMWtGV0pmQnJuX2pIcGpzdHZGeTk5cW1pQk1TQlJyNWo3MWNTMUhNbk1lRTJGVnVyRE9TUDBVOWMxZ2JtcFV0R0FBY1Y0cFpaMG5RWlhLUVowTy11UVlFNDNiTWs3QkFhLWhfMnFadmFR?oc=5&hl=en-US&gl=US&ceid=US:en
+- Rannvijay Singha faces racism row over 'Are you from Nepal?' remark on Roadies India Today
+  - Publisher: India Today
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE9tdV96UEhuNF83WUFCdjFMZmI2MzRVX001d1RnMGFucG1SZ0JSNGdzVmVyc0FlUnlDLTFFX2dpeEdKN2J6ZGo1X09ST0MxMkFOTlhOQzhhZkpnOVF2bGMzUUtKeVd4YVNiSmloalZYbGdZMUtuVGdBMndpRUM2SUk?oc=5&hl=en-US&gl=US&ceid=US:en
-- Gukesh vs Sindarov Game 13 Live: world champion from India fighting for survival The Indian Express
+  - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbEY3UWFOcW5CeERhbWxCYUZTbEZiV1ZKbzUzcmdjcDVUdFEwdFplMWkwUDBrYl9oTWdUbzduTE0tVjQxWnJwdHU3YXZsYzQ1TjhOMnVnNThVLS1acmRtTjNmclNKRGQwRzM2VHc1eEZmaXNDM3l6bFBTczMtU0hLY214cEY1WDJMQ3Q2TGlINm5DVDd2dWZqNndXUlI1NVkzOTA5YW1XOGttLXJjMmxjd2NTRUFYcGM5QzN0cDI0bEZMQjNxZ29TT3B6VmpobmtmVlUw0gHYAUFVX3lxTE5LRDk4NWRPM1Z4REhoXy1uTUhuMWVpOXd1MkFQd0FEM1FqUVdqbGxRRGN3Z2VLd3MwN2dXemNxa1AxeXZpdlA3anB6N1VEb2pXdTBvakxDUXh4ZlhiZW53c2xSSlRTLVJUZmFsdmZJaUptU0lQa29xNERNeVhDUERoZlFjaEpGOU5QT1ZYUW5Wc0oyWE1mRVhPQ1NzbWJqWHRUZlppeWZpZW5fbDFpemI1R184cXM4eWdRcXFTWU9Ca3N1RFpJSGhrNkN6bzIwSHJKZU0yRThPdA?oc=5&hl=en-US&gl=US&ceid=US:en
+- Rannvijay Singha faces backlash, asks Roadies contestant from Arunachal, ‘Are you from Nepal?’ The Indian Express
   - Publisher: The Indian Express
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmFESFQ3RVY3RzNQaDdOMFJsT1ZSVmNsbjg5SWc0aklvYlN4LWZwTVNFLWR0YmRSNkFpUmNzVjZJSUx0bU8zcjFCTlVJaU5yMjB0aWpURHRVcHVxU01CbXFjWEZ1cVVPbTZrYTg0RjZiSzBoS1BLbG1KdVpYZ2JXQXU2MmtUeTZpVm5kRFJ0NC1sdF9jUE92VnRwcHZMYUc2aXpOcDVnRFFoTmpZeENnSndkcG1xblkyLWdnd0pmUzhGR3lHS0xLT0hJREZnOUsxdjdoadIB1AFBVV95cUxOQmFESFQ3RVY3RzNQaDdOMFJsT1ZSVmNsbjg5SWc0aklvYlN4LWZwTVNFLWR0YmRSNkFpUmNzVjZJSUx0bU8zcjFCTlVJaU5yMjB0aWpURHRVcHVxU01CbXFjWEZ1cVVPbTZrYTg0RjZiSzBoS1BLbG1KdVpYZ2JXQXU2MmtUeTZpVm5kRFJ0NC1sdF9jUE92VnRwcHZMYUc2aXpOcDVnRFFoTmpZeENnSndkcG1xblkyLWdnd0pmUzhGR3lHS0xLT0hJREZnOUsxdjdoaQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- Sindarov Game 13 in World Chess Championship: Indian Sports LIVE, December 10 ESPN India
-  - Publisher: ESPN India
+  - Link: https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalZEcG5CUWR1VnZxMWVIWktWbWthRzkyVWRSLW40RUVLSFlnWS1MRXB0OWI5VHhhbkpYZWk5anhRY0pSNk5Kcl94cjVvdEFja096T1ZpZm10UjlReGtTUnlpRHNjRkg2d0VpaGdrdng2X3ktR3djaEowYXdQLVBldmJLX3ZVb3libEF3VmVkVC1XNHpXWFpsM3pMRVhxS09CN2d0ZkRUbUtfcm5iQ1NiaDdTYWJpZDB2LXJyaDQ1ZVpKelNSaGFQNVVBOFZVUjZmRWhEeUhxSzh1YnEzYzl2bkxiVnRXWmhmd3pTT2lDNNIB9gFBVV95cUxQVzZUVmFOZUI5WmlzR1hLWmd1U0QzV2djdk9oSmJ6NVFRUzgyQWFOaWo5enFlNnhTUWJMZ1pLYnZyLTVKUWQ5c0VfaEtBLWpkeTdJWXgxaWpNTnFfVzVrNGtjZGhLSXJZa1NpVXlGVG1OYkxkd3lvUFdxTll5bEVaTFpvek0xcHB3SjdiY0pBdGNvWVpBX0RfNXRpUWZhclg3dHJpS3dsejdHeDZnRkYwanFuMC0yRGhFem11SGhEMUNKVGFBa3I4X2VBNWM0STJIMFFLR2dzUlhVMXFkRkFaNFFQMjZIb0FzN1c1WlZPMnJHQ1ZEdlE?oc=5&hl=en-US&gl=US&ceid=US:en
+- Roadies Rebirth: Rannvijay Singha's 'Are You From Nepal?' Question To Arunachal Contestant Sparks Row NDTV Profit
+  - Publisher: NDTV Profit
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiigJBVV95cUxOS1N3RHY1WEFhVHNIbF96cEtiQXY0LUJlOG0xRm1IbXJFWDUzV0s0UnA0VC1EYWFMcFRGY0VrR2F2QzVTbXlHeWtCTkxSQnhWOU1MNVVnSm8wYUxnUGlaSlgtV0tHc0h3SFBwLWNCVVVLSXVCUkJDVUNNNGt5R3E3UHNHQ3pJQzd6MlI5M1llWkpFSVlKdDVEVFF2RlhlSk5HdlhhaEFuTnNVVHhJVlhvQ1RHTXBra3RkWXNyeEk5S091WXEtcER3Y0Y2eVhFeWRTSkh3MHZPVG1GT181VHE1YmpsUU9mNzNKeUE5QjVxTGZFTkpLLUZvUFBETGNXcUR6emFhb19rcnFZZw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Lakshya wins, Sindhu ousted from SF contention in BWF World Tour Finals; Gukesh vs.
-  - Publisher: ESPN India
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiigJBVV95cUxOS1N3RHY1WEFhVHNIbF96cEtiQXY0LUJlOG0xRm1IbXJFWDUzV0s0UnA0VC1EYWFMcFRGY0VrR2F2QzVTbXlHeWtCTkxSQnhWOU1MNVVnSm8wYUxnUGlaSlgtV0tHc0h3SFBwLWNCVVVLSXVCUkJDVUNNNGt5R3E3UHNHQ3pJQzd6MlI5M1llWkpFSVlKdDVEVFF2RlhlSk5HdlhhaEFuTnNVVHhJVlhvQ1RHTXBra3RkWXNyeEk5S091WXEtcER3Y0Y2eVhFeWRTSkh3MHZPVG1GT181VHE1YmpsUU9mNzNKeUE5QjVxTGZFTkpLLUZvUFBETGNXcUR6emFhb19rcnFZZw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Sindarov Wins With Queen Sacrifice On 21st Birthday, Needs Draw To Win Match Chess.com
-  - Publisher: Chess.com
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE9XTTA5bXZQbGlGM3RFSzFZSXlhUDFPZW13S3lkREFCUkZQV1VIZE9xUWRjUUpBNkxZVG03a1ZUNC1VaW5VZnM5NVhidXRlTkNTOWJ5N1ZKdGxTdWlWWmxleGRlSEpXenpyNEg1T2ZHby05Nl9iXzFMTlF3RzdKbHM?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUFRZUkJZM0Y5RU5lckJmbTJnVU5ZUDA5VWl6bjlreGJlcWNENHNGS2ZiZUwwbnotekY0eGk2ZF90R2F5TldxS2lCbDZOQ1ZsRWZBUS1CaXh5NnFucnpmTEJFU2ItcU9ybVFLOHVxLUplbXI3STJiUV9iU09GZXFrZmtTNVZTQjF0MlBnakRZOHRxMW9ZcTZNLUtocU54WDloQVp0MFZENzF4Y2xlTDZhWkpZTDVWczd5Sk5CTHNGNXYyWVRfcDh4R3VoVUJFWHJFeTd4SjFXVDdYLWZkU2dF?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 105 words
+**Estimated narration:** 93 words
 
-HOOK: Here's what happened: Gukesh vs Sindarov LIVE: Latest updates from Game 13 of World Chess Championship - ESPN India.
+HOOK: Here's what happened: Former Roadies fame Oorja Narang shares throwback pictures and recalls old journey with Bani J; calls her - The Times of India.
 
 REPORTED DETAILS:
-Qe2 Qc3 The Indian Express D Gukesh Vs Javokhir Sindarov LIVE Updates: Sindarov's Queen-Knight Pair Targets Gukesh's King News18 Gukesh vs Sindarov Live Updates Game 13, World Chess Championship 2026: Sindarov recovers after minor error, Gukesh a Pawn ahead Sportstar
-Javokhir Sindarov vs Gukesh Dommaraju — Game 13 | FIDE World Chess Championship 2026 World Chess
-Gukesh vs Sindarov Game 13 Live: world champion from India fighting for survival The Indian Express
-Sindarov Game 13 in World Chess Championship: Indian Sports LIVE, December 10 ESPN India
+Former Roadies fame Oorja Narang shares throwback pictures and recalls old journey with Bani J; calls her The Times of India
+Rannvijay Singha faces racism row over 'Are you from Nepal?' remark on Roadies India Today
+Rannvijay Singha faces backlash, asks Roadies contestant from Arunachal, ‘Are you from Nepal?’ The Indian Express
+Roadies Rebirth: Rannvijay Singha's 'Are You From Nepal?' Question To Arunachal Contestant Sparks Row NDTV Profit
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in game 13 gukesh vs sindarov? Here are the reported details. Follow InfoRush for more.
+What happened in roadies? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -170,7 +132,7 @@ What happened in game 13 gukesh vs sindarov? Here are the reported details. Foll
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 35
+- Topics found: 33
 - Topics attempted: 2
 - Topics skipped: 0
 

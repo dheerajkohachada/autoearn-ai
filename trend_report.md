@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-10 18:41:14.875964 UTC
+Updated: 2026-12-11 19:55:45.789135 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. nicolás gonzález
-2. game 13 gukesh vs sindarov
-3. khemka ias
-4. idroid
-5. sinethemba qeshile
-6. koffee with karan season 9
-7. kareena kapoor
-8. aditya roy kapoor
-9. israeli elections netanyahu
-10. trabzonspor vs jablonec
+1. friends
+2. roadies
+3. hamburg vs schalke
+4. earthquake near me
+5. earthquake today
+6. dune 2
+7. 12 12 12
+8. elche vs sevilla
+9. tomorrowland
+10. chris hemsworth
 
 ## United States
-1. mark zuckerberg
-2. conference league
-3. joe mazzulla
-4. ticket master
-5. juventus
-6. aaron rodgers car dealer dispute
-7. taylor swift new hairstyle
-8. kalani sitake
-9. new covid variants
-10. omonoia vs celtic
+1. udinese vs frosinone
+2. auxerre vs toulouse
+3. kentucky volleyball
+4. elche c. f. - sevilla
+5. bolton vs wrexham
+6. elche vs sevilla
+7. astra 6.3
+8. hamburg vs schalke
+9. fort lauderdale-hollywood international airport
+10. martin landaluce
 
 ## United Kingdom
-1. europa league games
-2. juventus
-3. lennox lewis
-4. michael j fox
-5. deontay wilder
-6. rebecca ferguson
-7. chorten arena
-8. neil lennon
-9. žalgiris vs baskonia
-10. prince
+1. a19
+2. ryanair data breach
+3. burke ramsey
+4. udinese vs frosinone
+5. hollow knight silksong dlc
+6. elche vs sevilla
+7. glasgow warriors vs pau
+8. hamburg vs schalke
+9. sandra bullock
+10. paris fc
 
 ## Canada
-1. conference league
-2. europa league
-3. love and war
-4. omonoia vs celtic
-5. juventus
-6. tanzid hasan
-7. peq quebec
-8. jonathan wheatley
-9. university hospital london
-10. trabzonspor vs jablonec
+1. elche vs sevilla
+2. james lankford
+3. bolton vs wrexham
+4. jeux
+5. everton vs arsenal
+6. school closures nova scotia
+7. dan meuser
+8. womens world cup draw
+9. intelligence officer
+10. martin st-louis
