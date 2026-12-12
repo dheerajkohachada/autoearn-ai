@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-11 19:55:45.789135 UTC
+Updated: 2026-12-12 18:41:56.082492 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. friends
-2. roadies
-3. hamburg vs schalke
-4. earthquake near me
-5. earthquake today
-6. dune 2
-7. 12 12 12
-8. elche vs sevilla
-9. tomorrowland
-10. chris hemsworth
+1. karim adeyemi
+2. city
+3. ivan toney
+4. zimbabwe cricket
+5. levi colwill
+6. ronaldo total goals
+7. danny welbeck
+8. villarreal cf vs rayo vallecano
+9. cole palmer
+10. emiliano martínez
 
 ## United States
-1. udinese vs frosinone
-2. auxerre vs toulouse
-3. kentucky volleyball
-4. elche c. f. - sevilla
-5. bolton vs wrexham
-6. elche vs sevilla
-7. astra 6.3
-8. hamburg vs schalke
-9. fort lauderdale-hollywood international airport
-10. martin landaluce
+1. barca game
+2. high wind watch
+3. al-nassr vs al shabab fc standings
+4. málaga cf vs fc barcelona lineups
+5. xabi alonso
+6. kevin feige
+7. levi colwill
+8. primera división de arabia saudita
+9. danny welbeck
+10. aaron rodgers car
 
 ## United Kingdom
-1. a19
-2. ryanair data breach
-3. burke ramsey
-4. udinese vs frosinone
-5. hollow knight silksong dlc
-6. elche vs sevilla
-7. glasgow warriors vs pau
-8. hamburg vs schalke
-9. sandra bullock
-10. paris fc
+1. rotten tomatoes
+2. glentoran vs portadown
+3. damian lewis
+4. малага – барселона
+5. high street
+6. kevin feige
+7. chelsea manager
+8. usdc
+9. pep chavarría
+10. josh acheampong
 
 ## Canada
-1. elche vs sevilla
-2. james lankford
-3. bolton vs wrexham
-4. jeux
-5. everton vs arsenal
-6. school closures nova scotia
-7. dan meuser
-8. womens world cup draw
-9. intelligence officer
-10. martin st-louis
+1. lane hutson
+2. columbus
+3. kevin feige
+4. cole caufield
+5. erling haaland
+6. ronaldo
+7. barca
+8. donovan ferreira
+9. cam talbot
+10. pete hoekstra
