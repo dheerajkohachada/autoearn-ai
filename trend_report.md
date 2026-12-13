@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-12 18:41:56.082492 UTC
+Updated: 2026-12-13 18:09:04.523159 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. karim adeyemi
-2. city
-3. ivan toney
-4. zimbabwe cricket
-5. levi colwill
-6. ronaldo total goals
-7. danny welbeck
-8. villarreal cf vs rayo vallecano
-9. cole palmer
-10. emiliano martínez
+1. lee majors
+2. bundesliga
+3. ರಜೆ
+4. nathaniel brown
+5. avengers doomsday movie
+6. 13 दिसंबर को क्या होने वाला है
+7. nicolas jackson
+8. real madrid vs osasuna
+9. anthropic ceo dario amodei
+10. real sociedad vs getafe
 
 ## United States
-1. barca game
-2. high wind watch
-3. al-nassr vs al shabab fc standings
-4. málaga cf vs fc barcelona lineups
-5. xabi alonso
-6. kevin feige
-7. levi colwill
-8. primera división de arabia saudita
-9. danny welbeck
-10. aaron rodgers car
+1. high wind warning
+2. deportivo de la coruna vs athletic bilbao
+3. walter payton
+4. falcons qb
+5. kentucky volleyball
+6. randy moss
+7. terremoto
+8. bo bassett
+9. colts - eagles
+10. mt st mary's vs maryland
 
 ## United Kingdom
-1. rotten tomatoes
-2. glentoran vs portadown
-3. damian lewis
-4. малага – барселона
-5. high street
-6. kevin feige
-7. chelsea manager
-8. usdc
-9. pep chavarría
-10. josh acheampong
+1. commanders vs texans
+2. lions vs titans
+3. why is cunha not playing today
+4. josh kerr
+5. cunha
+6. amy hunt
+7. jets vs broncos
+8. ravens vs buccaneers
+9. eagles vs colts
+10. meghan markle
 
 ## Canada
-1. lane hutson
-2. columbus
-3. kevin feige
-4. cole caufield
-5. erling haaland
-6. ronaldo
-7. barca
-8. donovan ferreira
-9. cam talbot
-10. pete hoekstra
+1. blue bloods
+2. saints vs panthers
+3. real sociedad – getafe
+4. texans vs commanders
+5. falcons vs browns
+6. ben gvir
+7. broncos vs jets
+8. titans vs lions
+9. colts vs eagles
+10. nfl weather
