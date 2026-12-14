@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-13 18:09:04.523159 UTC
+Updated: 2026-12-14 19:49:16.514436 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. lee majors
-2. bundesliga
-3. ರಜೆ
-4. nathaniel brown
-5. avengers doomsday movie
-6. 13 दिसंबर को क्या होने वाला है
-7. nicolas jackson
-8. real madrid vs osasuna
-9. anthropic ceo dario amodei
-10. real sociedad vs getafe
+1. varanasi rajamouli
+2. punch kun
+3. espanyol vs celta
+4. mumbai temperature
+5. hull vs spurs
+6. भुवनेश्वर कुमार
+7. juventus vs monza
+8. temp
+9. srinagar temperature
+10. jaipur temperature
 
 ## United States
-1. high wind warning
-2. deportivo de la coruna vs athletic bilbao
-3. walter payton
-4. falcons qb
-5. kentucky volleyball
-6. randy moss
-7. terremoto
-8. bo bassett
-9. colts - eagles
-10. mt st mary's vs maryland
+1. blake miller
+2. gta 6 ps5 discount
+3. rcd espanyol - celta de vigo
+4. espanyol vs celta
+5. bud dupree
+6. skydive
+7. hull vs spurs
+8. sparta prague
+9. juventus vs monza
+10. openai livestream
 
 ## United Kingdom
-1. commanders vs texans
-2. lions vs titans
-3. why is cunha not playing today
-4. josh kerr
-5. cunha
-6. amy hunt
-7. jets vs broncos
-8. ravens vs buccaneers
-9. eagles vs colts
-10. meghan markle
+1. juventus fc
+2. team of the year
+3. espanyol vs celta
+4. justin timberlake documentary 2026
+5. darts tonight
+6. harry potter tv series
+7. womens fa cup draw
+8. hull fc
+9. hull vs spurs
+10. nick frost
 
 ## Canada
-1. blue bloods
-2. saints vs panthers
-3. real sociedad – getafe
-4. texans vs commanders
-5. falcons vs browns
-6. ben gvir
-7. broncos vs jets
-8. titans vs lions
-9. colts vs eagles
-10. nfl weather
+1. canadian airports luggage tag taskforce
+2. juventus
+3. christian barmore
+4. stubhub
+5. hull vs spurs
+6. juventus vs monza
+7. ios 27.3
+8. cosmin dzsurdzsa
+9. pippa middleton
+10. montembeault
