@@ -1,96 +1,88 @@
 # InfoRush Content Drafts
-Generated: 2026-12-14 19:49:17 UTC
+Generated: 2026-12-15 23:34:32 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: varanasi rajamouli
+## Technology & AI: anthropic ceo frontier ai risks
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **'SS Rajamouli's Varanasi Is Five To Six Times Bigger Than RRR', Reveals Mahesh Babu - NDTV**
-- Publisher: NDTV
-- Published: Mon, 14 Dec 2026 16:50:56 GMT
-- Article: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSF9FQXBVQnFzTUZVM0JlZVFIR0dySFBoTTNOVmItVXBMZ3VRejhrUVdwZHVHTWRUWmRMX1d0cVNhSlZ5MFhoOXgxT2FlUEEwcnVPczdkRlJITVlxQ3FQX2ZxLUZFbkhtb1l3UWtqOU5zN21aWDF6NEJQYXVicmFhMHZyVnBlMnMyWjZ3UVVobklIVFVabW9iZVhHSmRSb2Q4WHZIZWtDdXRzM0dfUHVzUUJISUxqYm5Cc1luUy1lNFPSAcgBQVVfeXFMUENteWlKRU8zazM4a3BXVlkzS0pRa1hzbFlxRU5BY1VsTXg2S2hXWHA5SFhXWkYxaGhiVUJsWFE5WGhPczFaSUhUb1BOQXlHTVJ3TFRUTG1kOEs0VVNfTVNaOWJocE5qUkt5QnZYc2pCbjhmMmVvekFFMnNXdXZzQzM0dXFuR0o0R29fUHVGTjc3TVYwUC1LTkRSSm1vbV9oR1B2cEUyNkw2c2V5RkZCd1pHUERZN2c1TGNqcl9nRzA0THpmTmFYWjg?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **‘We don’t know how they work’ — Anthropic’s CEO warns of a frightening future in which AI could manipulate us into giving up control - TechRadar**
+- Publisher: TechRadar
+- Published: Tue, 15 Dec 2026 16:38:41 GMT
+- Article: https://news.google.com/rss/articles/CBMihwJBVV95cUxNZTMxLXZwTV9YSkZIWU45REhaVnBwWG5HdnV3REFvckRGcnNvbDc0UmZUVTdoamp0bFI3b2FFRko0Z3B3NXR0aTk1X2F5dmdZTVBWTjNxRWhoekhydGlXTmthUjZJczFlTVE0b2t6bUlmdFJsYWdaSVdKU1M4WkprNUw0UDhoV2lfQ29IWW10ZVNHSzllZmFET3M0M1pkcVZINFRldHFfYUs0YnJtaG9ua2tqUDdBZGJVT3B0U1EtTFlIOHpRcGkwS2hDTnJqRU03dnRtWC1wS2llZHNYX2hCczdhOGZJVW5ic3ZqN3VLT09CYkR6SlNsMTJiWmFzeTdNZTBBZF9ycw?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Varanasi: Mahesh Babu calls his character Rudhra ‘flamboyant,’ says film will have ‘Indiana Jones’ vibe - Pinkvilla**
-- Publisher: Pinkvilla
-- Published: Mon, 14 Dec 2026 16:33:38 GMT
-- Article: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRWZyYTIwV3ItampxZ0lSUHRCVkg4bHA4WGhwd0c5SVZHUTFmc0JOck1VM1lDdkVpcEE2VVlzOUpXdkVoQ0diak1UQ2dQcnZzTXNPYnpWdlUtUHhoR1phY1BudFVhM2dhWmJoM3RmTVpZYXcxWGw0akYwQ0E0UW1NTTlRUVlfMGhENHdPcHNlTHRYbTVGU042QmFYZ2hvT0ZpR0dDdmtXcmZqejZGdmQwZnFlNTc1UUNxNV93ZTVZTDhLMkRlTnZuc1d5M2JsMEtXWnNBckF6Mk5sNkRMVnJ6bWo1THdFUdIB6wFBVV95cUxOYU82MW5Ua1NOOHVVdFBqUmlxc1hrOU1BZ2E5Ul9scEtxWmFWdS1pdmRMUmpPNC1Jc2RtekdaSUdUT2xxZVpNVllqb1g3TVJaMEtyVjUyWGZtbmdVZmRNQllqQmN1SnA4VDd6b2dSU18zVHVqc1dXTmJNZHJ5aTZucFo4WkRhZGJRWkZTNzJQS19wbS1MZ21IcFpKaXdPZU43dFJBZjVyemNHR1JOaHN3NjJ1Rnc2WkxReVhDc28tcEhHWDUzZWlIdm1sZ1UwV09zYmh4cHpKVkthdWlDWG8wZm9US1p2WHQ5WFV3?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Anthropic CEO Dario Amodei says AI creators do not fully understand how models work, warns of safety risk - The Times of India**
+- Publisher: The Times of India
+- Published: Tue, 15 Dec 2026 11:50:00 GMT
+- Article: https://news.google.com/rss/articles/CBMijwJBVV95cUxPWUs4UGFVTnJUX3lfcmM0SDFDS3pIQ3Fyb1ZxdmpEQ3ktWTR1Nm1UbWFzbDNDcjN6Rzd3S09XMnNsT3N0LS1VMHlYN09JejVNTU1rTVNXNjZrSWdtSnhhVktqVnZTYWQxRU8yZGZIVE1URjVNNkQyUjVxMVJDRVcybTQ3NFgxeXNMQ1l2czBDY2lXanZ2SFhwNUc3ZHo0R0VyY3lCQ1JLckhSdEFBWi14ak5LY3M5X1N6X1JtUTk0V2M0VVJObG5UQXBmODZid05iMFotR1VHZGtLTEE3THVyU1BrOFNTYXQxN3piMldtc0t2WkFEM3A0Rkx4SWRUaGlNSVJmRXpTTHUzdnJkOTY00gGUAkFVX3lxTE9nYWhQaGdVbms4clNVUFRtXzl6dS1yakhwYWQ1WHRjN1N2Nm0xQXJHWnhvS09nX2JrTUhjNkV3TVRzUVBra21mcV9kLUViMncxNW5BZThQNVBQZVhvT3ctUGJLT3VqNENXUEVJd3daY1QwZzdSdUc1TWhFbGxCOHM3ZmlidnVVaUtMTThHVFBnNElFN3ZGelFnd2o0YWJHeGFJX250RzB2SDk3NUZMdEhXZ0hybVBwOEEyTm5ycEZCZTg5SV9kb3ZPY29kTEtOdTBzT2c5S3N4NzBQSGVUMkxRNUwtRThBWnRydUZWTDZZS2hoSDU1MF9tOXZFNHNVWS1Wa2czVGsxMnV2RU13cUw3U2RjNw?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Babu says 'Varanasi' is bigger in scope than 'RRR' - NewsBytes**
-- Publisher: NewsBytes
-- Published: Mon, 14 Dec 2026 17:04:17 GMT
-- Article: https://news.google.com/rss/articles/CBMioAFBVV95cUxNMDB2enl2eHBNT1k2TmctdjFDb1JDLW9YWWgzREpFeTJlazE3cGNuZzZKTlhGY19MbFhBRHZTVm1TSDdEU2dvQlFsMVoyNXN1LVM2LVVZSFpMNzExNkgzZFZldDdPbHk2R3lIc3hwYmdid3NuQXJ6eUVreEFYYW9EU2VKNmdfQkJPeDZWNFBKWUJXSTBjVUpJR3VDNEZqdkw1?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **What is Anthropic’s Model 7? Alignment Risks and AI Safety - AI Magazine**
+- Publisher: AI Magazine
+- Published: Mon, 14 Dec 2026 14:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXFYbWt6czlDNnFjSDRzN0ZBRmR3V0d0RWpJRWxKY2Y2NExPOGxPU3k2R2NlNFJoTDdMZkt2Z2RWaElJdTI0QWlFQ1dXWG8tNHJkT0pCUUNwc3FlOFpIYkEyVnlLN3Z6ckZNQ1UzZ0JUTDBnVkQyZFRMS2huaHRmTXVrWl8zbkhFUzBtUmdzVXhsLThsOVpWV3ZmUFc4c2VVbW1zd0RhWXBmempOd2NwOVRTSWlfUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **RRR director SS Rajamouli is back with Varanasi – a film that's "five times bigger" (Exclusive) - Empire**
-- Publisher: Empire
-- Published: Mon, 14 Dec 2026 13:59:00 GMT
-- Article: https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVpuRUdncFhWRkN4cUJqUC1OSWJ2WFpVTGg5ejhuUHJlOTRJZWhCZUkxVDR6WjVrRVFSZVREakpLaHl1SWRqYml0dEhGT1dNc1VoR2o1M3o1UTlfQm1KYXlEb1dHR2lfeGNuSHBYUEs4R0l6N3h6UEZfX3o2SDVWVnBTQ09GVGg5MFdKbE1lWjRzTi1vVHVTbVRudHlXMHZJa3ZGdGkyT1FSbkpRbmxKZEl3?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **Anthropic’s CEO Says AI Extinction Risk Is Below 10%. He Also Wants a Speed Limit. - Gadget Review**
+- Publisher: Gadget Review
+- Published: Tue, 15 Dec 2026 16:14:24 GMT
+- Article: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRC1DU1lSMXZsbk1xcjNaOS1IZy1tcWlMenRFa2JqcG5VcU5ualdGYlpKaE1VWmtncGh2dklWUUJScGhkX2VvaFdhMVhkbGlKS1FveWE3aGdvR21wVjVLWFlIWGtkcDBuZkhRd1k0Q3pEbnNrTEpDSzEzbzRlcG5VTnA2dGZMdzJ0SXRyU0g1X19XR0RVeXZFTmVmMFFzcHUyc21FeXJJQkdCa3c?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **SS Rajamouli’s Varanasi to be 5-6 times bigger than RRR! Mahesh Babu reveals ‘Indiana Jones’ connection - Odisha TV**
-- Publisher: Odisha TV
-- Published: Mon, 14 Dec 2026 18:16:27 GMT
-- Article: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVnlXMjBUaTZyOFNfYmpaM05RN21IOUI0WkZ5M3VlVVdzZDZ4QWxfTzJwZGFFdEt4Zk1uYlpnUE94UkZDNFdtMmhLeDZXaE5ZZVRuam5CLU1qWmV3eV92a0VpZ0J2LWYwMkMtNmNjRDFOUE5rYm9ORHR2dHYxc1REZl9IZ1hVSTRueFVfdGlCX0p3ZjQ5YVhBUW8zTDNuYkk3TTlJOEIyTXFUaEI2dFpIVFJ3dEVDcTNrdzBSVGxQVEY1LVJPR2FrNnBuUGpsbE1nVTR0TnhnSGd0Z9IB3wFBVV95cUxQZ0tVLXExMGF4RTRndXRPUkRlVVdMb3pfRGxKdE1jWkc2QTNFaXM0ZkxBWjk0aktsVjJxMFBwbnRnS1A2RWo0NTVoUExsanRWYW10SEpKa0E3aUFRU2E0ZnRwUE03VlFLcjAtaklna3BhTXJvdUFLck1hck5OUDdpaF9Ua3VOd2xhTWRsb0R1WnRQc2J2cHZzRzFIWFdhT2c0RjNURHl1R3g3NXB0UFBqSE1UbDdHSlpHWjVVUEpYOVlvQmhUVHlDTjlVY3hPRXMwTUpMZk1CNlFUSHRhVkxV?oc=5&hl=en-US&gl=US&ceid=US:en
+5. **Anthropic Warns Of Catastrophic AI Risks As Dario Amodei Questions Huang And Zuckerberg's AI Safety Stance - Forbes**
+- Publisher: Forbes
+- Published: Fri, 11 Dec 2026 06:52:14 GMT
+- Article: https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOVlPaTluaXlheW9qQk9WZlFSOU1qZ2VXc0c4TGhheXVrZzhkblR1YzBRNjJCQXBMdGZwSlRjLTVwUXFHVEtHOUhIRWhKZk8zd083R0cxRUtIcndtS3AyX2ZNWHFlNTlfQ2VWQnE1OW5xWWpaeG52ZEx4UEx5VmVSZmkwdHpYYmF3ZXNqa0FCWW14N204OHVBNm5SZmtZV19Oajg0dHY3YmhwMEhyWkNTYmJxYXNRenQxWVpvVDdUN2psZUNiTF8tT0h1eTFWZUluOVdv?oc=5&hl=en-US&gl=US&ceid=US:en
 
-6. **Mahesh Babu opens about his Role in Varanasi - Telugu360**
-- Publisher: Telugu360
-- Published: Mon, 14 Dec 2026 15:06:01 GMT
-- Article: https://news.google.com/rss/articles/CBMie0FVX3lxTE1NZDVvYUFFT0FOaUVQSUlKUXBzamtRbmhrcnlleDJXM2J1Z0poQU9FM0xVZkRwYzk5U3VpcHRtWTNXbnZ5UFUwLUs4YzR5akg3ck9JT1IySXFsNHhybHItNWdFT2xaNW5penVuN1ZNYkpmdFQ1TW1oSW5fNA?oc=5
+6. **Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic**
+- Publisher: Anthropic
+- Published: Fri, 11 Dec 2026 07:22:11 GMT
+- Article: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5
 
-7. **Varanasi Is Five to Six Times Bigger Than RRR: Mahesh Babu - GreatAndhra**
-- Publisher: GreatAndhra
-- Published: Mon, 14 Dec 2026 19:22:48 GMT
-- Article: https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEJhUmRFSGxRbXhTbl91MjR4NFBFNUR0d0k5a0V6UVFBR0RObzNzbDNsdVlIbDJDV2VJTTJxYkJETFhSbzJWZ0l5c3ktQkItbVQ2NFloNm1zTmtkYkVpZkZiV1BZRzlIdUFSaVlOX1FaeDMxVVpIU0JWalBac2JOQmh5NDc3dXk3SE5ZYlBEQ3F4VWdMa1pmM3lQZGdEUGZubDQxVlJWbw?oc=5
+7. **Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera**
+- Publisher: Al Jazeera
+- Published: Fri, 11 Dec 2026 06:33:35 GMT
+- Article: https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5
 
-8. **Varanasi: Mahesh Babu Reveals He Channels Indiana Jones In First Half Of SS Rajamouli Film - Times Now**
-- Publisher: Times Now
-- Published: Mon, 14 Dec 2026 16:30:21 GMT
-- Article: https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRkpWZU82SGtrVDh0MnZfaGF0QWw2TFZ4MnVBWlFBQVBQdzFqRDNpSlRFc1FKT2dvRzNjMWpTNTY1RncyWFQtZG1jaUN4QUZtd09mQjE0Ql9kLXh1M1VZdmxiMVBMWnFtcU4yRmltX3ZWOXFieFRJdWhudl9ZeWtyOFZOMVh0VHlvRTY0Q3k0SU5PX0k0NlNHMk5Jel8wdGZmYzc0U2s5b1QtcFZPaXQxamJFcG8yWktNX2M4SlBaaEx5aG5SdmlUX19NckZ6SUFKTTc1SjlkNVVzUUpkVVN0UXBmT0tYLWtGdDBRazZHMXR3bXPSAfgBQVVfeXFMTUZDR3hQRVZaS29fbld3OWFVODhiUVdzMFRhNUtRWkdHUThsdnFva05rZ0syc2RrSHhndWtuempmNVBDYXNIT04tT21pMGZWTDFKOHZINnBscVl4SS04cUhzazVtT3djX3QtSmc2UzgyX0RzamZTQ0hSYmZOaTE0WVVDN1dkdzNXbzViQk5YYXBycG8tempoSGpEbEhGQVdaRmQwMnJ3RG9aOGdGYldEVksxdDVQcDdTMHN4eGZNN19HOFRqUDdWVkc4NjFmS0tjODl3Q3lfOUlSSGtjN3V1ZEdockk0WW1PazFwMmlTNk8tZjBlU1lZWFc?oc=5
+8. **Cyber experts question Anthropic CEO Amodei's proposals for AI regulation - Business Standard**
+- Publisher: Business Standard
+- Published: Wed, 02 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi9AFBVV95cUxPN09IUlNlU1FSWnZya1p3X29ITWI2UldvNTVDWF83QVhXSXlWUnNYNE1aMGFXTmx5aWFJYTdPQXVEVlFaNDE5VGRZcE1COENFMy0yN2l5cDRYUVlFazlZb2pORWM5ZUpRaEdVNWZGN3ZranVwWGJpOVNRS0hoYno0MTJBWDNCRmhURnNZTEFJRk83TzhKQndhdlRBNFNxaTMtYzV5cFNZQjgzUDJKeEN0ejZVYW9DVjlFRGFPNEpiejhZYUdQTTVrYlcyY005R1B3Sy16TThmWDh4WVNFaFByclJJdkp2eWI2MUM3YlZXeWdmUUgx0gH6AUFVX3lxTE5rLVJMSVI1R3ktcG9KNDgwZUtyZWpGTHNnNHdGU3dPY3NlTmZ4b1VBQm5KNENfeUE3VlRlUmI4N0Z2TkxzTVhOcDNxcTdhYzEwZGI3SjZqcjhQVE5hMDFHS0JJUGhISVp2Wkl0QS1tZ21GVGdCRVFHenUtbkVCTlkxd3ltOTdMTkhOS2gzamNPWHljTkN5Q3hpRUptWjZzMm5VeExsam1qUE9uTHlTSE5aaG9oMW12QS0xai1LWGRzeW9lYXFibUh1TG5RR1E1OHNibnZBYmpDOVBLSUh0YURnd21NSXNJZW1oWjVWZ214TDJNTVVQRnV2c0E?oc=5
 
 ### Extracted information
-- 'SS Rajamouli's Varanasi Is Five To Six Times Bigger Than RRR', Reveals Mahesh Babu NDTV
-  - Publisher: NDTV
+- ‘We don’t know how they work’ — Anthropic’s CEO warns of a frightening future in which AI could manipulate us into giving up control TechRadar
+  - Publisher: TechRadar
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSF9FQXBVQnFzTUZVM0JlZVFIR0dySFBoTTNOVmItVXBMZ3VRejhrUVdwZHVHTWRUWmRMX1d0cVNhSlZ5MFhoOXgxT2FlUEEwcnVPczdkRlJITVlxQ3FQX2ZxLUZFbkhtb1l3UWtqOU5zN21aWDF6NEJQYXVicmFhMHZyVnBlMnMyWjZ3UVVobklIVFVabW9iZVhHSmRSb2Q4WHZIZWtDdXRzM0dfUHVzUUJISUxqYm5Cc1luUy1lNFPSAcgBQVVfeXFMUENteWlKRU8zazM4a3BXVlkzS0pRa1hzbFlxRU5BY1VsTXg2S2hXWHA5SFhXWkYxaGhiVUJsWFE5WGhPczFaSUhUb1BOQXlHTVJ3TFRUTG1kOEs0VVNfTVNaOWJocE5qUkt5QnZYc2pCbjhmMmVvekFFMnNXdXZzQzM0dXFuR0o0R29fUHVGTjc3TVYwUC1LTkRSSm1vbV9oR1B2cEUyNkw2c2V5RkZCd1pHUERZN2c1TGNqcl9nRzA0THpmTmFYWjg?oc=5&hl=en-US&gl=US&ceid=US:en
-- Varanasi: Mahesh Babu calls his character Rudhra ‘flamboyant,’ says film will have ‘Indiana Jones’ vibe Pinkvilla
-  - Publisher: Pinkvilla
+  - Link: https://news.google.com/rss/articles/CBMihwJBVV95cUxNZTMxLXZwTV9YSkZIWU45REhaVnBwWG5HdnV3REFvckRGcnNvbDc0UmZUVTdoamp0bFI3b2FFRko0Z3B3NXR0aTk1X2F5dmdZTVBWTjNxRWhoekhydGlXTmthUjZJczFlTVE0b2t6bUlmdFJsYWdaSVdKU1M4WkprNUw0UDhoV2lfQ29IWW10ZVNHSzllZmFET3M0M1pkcVZINFRldHFfYUs0YnJtaG9ua2tqUDdBZGJVT3B0U1EtTFlIOHpRcGkwS2hDTnJqRU03dnRtWC1wS2llZHNYX2hCczdhOGZJVW5ic3ZqN3VLT09CYkR6SlNsMTJiWmFzeTdNZTBBZF9ycw?oc=5&hl=en-US&gl=US&ceid=US:en
+- Anthropic CEO Dario Amodei says AI creators do not fully understand how models work, warns of safety risk The Times of India
+  - Publisher: The Times of India
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRWZyYTIwV3ItampxZ0lSUHRCVkg4bHA4WGhwd0c5SVZHUTFmc0JOck1VM1lDdkVpcEE2VVlzOUpXdkVoQ0diak1UQ2dQcnZzTXNPYnpWdlUtUHhoR1phY1BudFVhM2dhWmJoM3RmTVpZYXcxWGw0akYwQ0E0UW1NTTlRUVlfMGhENHdPcHNlTHRYbTVGU042QmFYZ2hvT0ZpR0dDdmtXcmZqejZGdmQwZnFlNTc1UUNxNV93ZTVZTDhLMkRlTnZuc1d5M2JsMEtXWnNBckF6Mk5sNkRMVnJ6bWo1THdFUdIB6wFBVV95cUxOYU82MW5Ua1NOOHVVdFBqUmlxc1hrOU1BZ2E5Ul9scEtxWmFWdS1pdmRMUmpPNC1Jc2RtekdaSUdUT2xxZVpNVllqb1g3TVJaMEtyVjUyWGZtbmdVZmRNQllqQmN1SnA4VDd6b2dSU18zVHVqc1dXTmJNZHJ5aTZucFo4WkRhZGJRWkZTNzJQS19wbS1MZ21IcFpKaXdPZU43dFJBZjVyemNHR1JOaHN3NjJ1Rnc2WkxReVhDc28tcEhHWDUzZWlIdm1sZ1UwV09zYmh4cHpKVkthdWlDWG8wZm9US1p2WHQ5WFV3?oc=5&hl=en-US&gl=US&ceid=US:en
-- Babu says 'Varanasi' is bigger in scope than 'RRR' NewsBytes
-  - Publisher: NewsBytes
+  - Link: https://news.google.com/rss/articles/CBMijwJBVV95cUxPWUs4UGFVTnJUX3lfcmM0SDFDS3pIQ3Fyb1ZxdmpEQ3ktWTR1Nm1UbWFzbDNDcjN6Rzd3S09XMnNsT3N0LS1VMHlYN09JejVNTU1rTVNXNjZrSWdtSnhhVktqVnZTYWQxRU8yZGZIVE1URjVNNkQyUjVxMVJDRVcybTQ3NFgxeXNMQ1l2czBDY2lXanZ2SFhwNUc3ZHo0R0VyY3lCQ1JLckhSdEFBWi14ak5LY3M5X1N6X1JtUTk0V2M0VVJObG5UQXBmODZid05iMFotR1VHZGtLTEE3THVyU1BrOFNTYXQxN3piMldtc0t2WkFEM3A0Rkx4SWRUaGlNSVJmRXpTTHUzdnJkOTY00gGUAkFVX3lxTE9nYWhQaGdVbms4clNVUFRtXzl6dS1yakhwYWQ1WHRjN1N2Nm0xQXJHWnhvS09nX2JrTUhjNkV3TVRzUVBra21mcV9kLUViMncxNW5BZThQNVBQZVhvT3ctUGJLT3VqNENXUEVJd3daY1QwZzdSdUc1TWhFbGxCOHM3ZmlidnVVaUtMTThHVFBnNElFN3ZGelFnd2o0YWJHeGFJX250RzB2SDk3NUZMdEhXZ0hybVBwOEEyTm5ycEZCZTg5SV9kb3ZPY29kTEtOdTBzT2c5S3N4NzBQSGVUMkxRNUwtRThBWnRydUZWTDZZS2hoSDU1MF9tOXZFNHNVWS1Wa2czVGsxMnV2RU13cUw3U2RjNw?oc=5&hl=en-US&gl=US&ceid=US:en
+- Anthropic’s CEO Says AI Extinction Risk Is Below 10%.
+  - Publisher: Gadget Review
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNMDB2enl2eHBNT1k2TmctdjFDb1JDLW9YWWgzREpFeTJlazE3cGNuZzZKTlhGY19MbFhBRHZTVm1TSDdEU2dvQlFsMVoyNXN1LVM2LVVZSFpMNzExNkgzZFZldDdPbHk2R3lIc3hwYmdid3NuQXJ6eUVreEFYYW9EU2VKNmdfQkJPeDZWNFBKWUJXSTBjVUpJR3VDNEZqdkw1?oc=5&hl=en-US&gl=US&ceid=US:en
-- RRR director SS Rajamouli is back with Varanasi – a film that's "five times bigger" (Exclusive) Empire
-  - Publisher: Empire
+  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRC1DU1lSMXZsbk1xcjNaOS1IZy1tcWlMenRFa2JqcG5VcU5ualdGYlpKaE1VWmtncGh2dklWUUJScGhkX2VvaFdhMVhkbGlKS1FveWE3aGdvR21wVjVLWFlIWGtkcDBuZkhRd1k0Q3pEbnNrTEpDSzEzbzRlcG5VTnA2dGZMdzJ0SXRyU0g1X19XR0RVeXZFTmVmMFFzcHUyc21FeXJJQkdCa3c?oc=5&hl=en-US&gl=US&ceid=US:en
+- Anthropic Warns Of Catastrophic AI Risks As Dario Amodei Questions Huang And Zuckerberg's AI Safety Stance Forbes
+  - Publisher: Forbes
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMisgFBVV95cUxQLVpuRUdncFhWRkN4cUJqUC1OSWJ2WFpVTGg5ejhuUHJlOTRJZWhCZUkxVDR6WjVrRVFSZVREakpLaHl1SWRqYml0dEhGT1dNc1VoR2o1M3o1UTlfQm1KYXlEb1dHR2lfeGNuSHBYUEs4R0l6N3h6UEZfX3o2SDVWVnBTQ09GVGg5MFdKbE1lWjRzTi1vVHVTbVRudHlXMHZJa3ZGdGkyT1FSbkpRbmxKZEl3?oc=5&hl=en-US&gl=US&ceid=US:en
-- Mahesh Babu reveals ‘Indiana Jones’ connection Odisha TV
-  - Publisher: Odisha TV
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVnlXMjBUaTZyOFNfYmpaM05RN21IOUI0WkZ5M3VlVVdzZDZ4QWxfTzJwZGFFdEt4Zk1uYlpnUE94UkZDNFdtMmhLeDZXaE5ZZVRuam5CLU1qWmV3eV92a0VpZ0J2LWYwMkMtNmNjRDFOUE5rYm9ORHR2dHYxc1REZl9IZ1hVSTRueFVfdGlCX0p3ZjQ5YVhBUW8zTDNuYkk3TTlJOEIyTXFUaEI2dFpIVFJ3dEVDcTNrdzBSVGxQVEY1LVJPR2FrNnBuUGpsbE1nVTR0TnhnSGd0Z9IB3wFBVV95cUxQZ0tVLXExMGF4RTRndXRPUkRlVVdMb3pfRGxKdE1jWkc2QTNFaXM0ZkxBWjk0aktsVjJxMFBwbnRnS1A2RWo0NTVoUExsanRWYW10SEpKa0E3aUFRU2E0ZnRwUE03VlFLcjAtaklna3BhTXJvdUFLck1hck5OUDdpaF9Ua3VOd2xhTWRsb0R1WnRQc2J2cHZzRzFIWFdhT2c0RjNURHl1R3g3NXB0UFBqSE1UbDdHSlpHWjVVUEpYOVlvQmhUVHlDTjlVY3hPRXMwTUpMZk1CNlFUSHRhVkxV?oc=5&hl=en-US&gl=US&ceid=US:en
-- SS Rajamouli’s Varanasi to be 5-6 times bigger than RRR!
-  - Publisher: Odisha TV
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVnlXMjBUaTZyOFNfYmpaM05RN21IOUI0WkZ5M3VlVVdzZDZ4QWxfTzJwZGFFdEt4Zk1uYlpnUE94UkZDNFdtMmhLeDZXaE5ZZVRuam5CLU1qWmV3eV92a0VpZ0J2LWYwMkMtNmNjRDFOUE5rYm9ORHR2dHYxc1REZl9IZ1hVSTRueFVfdGlCX0p3ZjQ5YVhBUW8zTDNuYkk3TTlJOEIyTXFUaEI2dFpIVFJ3dEVDcTNrdzBSVGxQVEY1LVJPR2FrNnBuUGpsbE1nVTR0TnhnSGd0Z9IB3wFBVV95cUxQZ0tVLXExMGF4RTRndXRPUkRlVVdMb3pfRGxKdE1jWkc2QTNFaXM0ZkxBWjk0aktsVjJxMFBwbnRnS1A2RWo0NTVoUExsanRWYW10SEpKa0E3aUFRU2E0ZnRwUE03VlFLcjAtaklna3BhTXJvdUFLck1hck5OUDdpaF9Ua3VOd2xhTWRsb0R1WnRQc2J2cHZzRzFIWFdhT2c0RjNURHl1R3g3NXB0UFBqSE1UbDdHSlpHWjVVUEpYOVlvQmhUVHlDTjlVY3hPRXMwTUpMZk1CNlFUSHRhVkxV?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOVlPaTluaXlheW9qQk9WZlFSOU1qZ2VXc0c4TGhheXVrZzhkblR1YzBRNjJCQXBMdGZwSlRjLTVwUXFHVEtHOUhIRWhKZk8zd083R0cxRUtIcndtS3AyX2ZNWHFlNTlfQ2VWQnE1OW5xWWpaeG52ZEx4UEx5VmVSZmkwdHpYYmF3ZXNqa0FCWW14N204OHVBNm5SZmtZV19Oajg0dHY3YmhwMEhyWkNTYmJxYXNRenQxWVpvVDdUN2psZUNiTF8tT0h1eTFWZUluOVdv?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 77 words
+**Estimated narration:** 102 words
 
-HOOK: Here's what happened: 'SS Rajamouli's Varanasi Is Five To Six Times Bigger Than RRR', Reveals Mahesh Babu - NDTV.
+HOOK: Here's what happened: ‘We don’t know how they work’ — Anthropic’s CEO warns of a frightening future in which AI could manipulate us into giving up control - TechRadar.
 
 REPORTED DETAILS:
-'SS Rajamouli's Varanasi Is Five To Six Times Bigger Than RRR', Reveals Mahesh Babu NDTV
-Varanasi: Mahesh Babu calls his character Rudhra ‘flamboyant,’ says film will have ‘Indiana Jones’ vibe Pinkvilla
-Babu says 'Varanasi' is bigger in scope than 'RRR' NewsBytes
-RRR director SS Rajamouli is back with Varanasi – a film that's "five times bigger" (Exclusive) Empire
+‘We don’t know how they work’ — Anthropic’s CEO warns of a frightening future in which AI could manipulate us into giving up control TechRadar
+Anthropic CEO Dario Amodei says AI creators do not fully understand how models work, warns of safety risk The Times of India
+Anthropic’s CEO Says AI Extinction Risk Is Below 10%.
+Anthropic Warns Of Catastrophic AI Risks As Dario Amodei Questions Huang And Zuckerberg's AI Safety Stance Forbes
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in varanasi rajamouli? Here are the reported details. Follow InfoRush for more.
+What happened in anthropic ceo frontier ai risks? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -107,89 +99,88 @@ What happened in varanasi rajamouli? Here are the reported details. Follow InfoR
 
 ---
 
-## World News: punch kun
+## World News: tamil
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan - The Guardian**
-- Publisher: The Guardian
-- Published: Fri, 11 Dec 2026 13:38:00 GMT
-- Article: https://news.google.com/rss/articles/CBMifkFVX3lxTE5ac1Zzbnh4QlVUdjVXQ19LR2t6NHB3aDRqMnk2T01DRW1jbEI0ellaQlNDRjBHTy1RMUlHalNNblFNM2pVUnBOUkhrMVVIaWJ1amlMUnBDQm5kMFcyZVNxQjZvb1ctSmtOQjV4UGUyZzBUTG9DbUVfaTlvbHhiUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Tamil Nadu clinch Sub-Junior Girls’ NFC 2026-27 Tier 2 title - All India Football Federation**
+- Publisher: All India Football Federation
+- Published: Tue, 15 Dec 2026 08:03:53 GMT
+- Article: https://news.google.com/rss/articles/CBMilwFBVV95cUxPSzlfNFdmQy1iaGlzaldoV05MYTBNUktGLTc5VndjWXNyS2NzN0hOVTVMUEF6RTh4WkRIZ0VRZWFXVGV1M25vb2h3bmFyZWJvQ1RrbTdMTTRJWkxrckxwMTFaSWE4ckJHenRfQ2JHUmZEOE0xWlRrLWI3ZkI0Ui1pcWNUbl93VVZ0ckY4OUx4dC10eUlsZ2lZ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **The world grieves for Punch the monkey as Chiba zoo probes cause of death - The Japan Times**
-- Publisher: The Japan Times
-- Published: Mon, 14 Dec 2026 07:47:39 GMT
-- Article: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOW9zOWVNSXVQQW53c3FpcURKS1hwWkxOR201NU92YXBUVzlIMGNZVVB1cXRvdElQUU4yWkh5Rmw0SWdfLTY5bm5jQkFxVTYzZ0dSbUhYemp2elV6OUUwZW1ZNjlVcGNkUVJmblJrd19VOVpwQjBXU1lVbnVybVlIZE1IQ01CRktk?oc=5&hl=en-US&gl=US&ceid=US:en
-
-3. **Mourners pay tribute to Punch the lonely monkey in Japan - Al Jazeera**
-- Publisher: Al Jazeera
-- Published: Sat, 12 Dec 2026 11:09:02 GMT
-- Article: https://news.google.com/rss/articles/CBMinwFBVV95cUxOSE5xWGU0dkF1dWhyQWZ6WWxRUjdrUGdkQVZxMmxvdFRlTUE4bDlhQ3JHNEJqY1oyMEhKdlB1YXpkVDNYSlQzMmlHMVFaY1hVa2NrWm1DeW83TnBvWmRmdF94dldaRWhQUTZVMkQ3SVdrOUF4R2dBeThjZ0V3cjliem1TaHFJRWJQQnlxdWg4OGRfT0cyZkhXbjJhZHprVHfSAaQBQVVfeXFMT0EyTTk4UTN2akxXbVFtZmduQ3lYVXhlSnRMc05sUWhIMGRuU0ROZ2RRT1VVMVhLaUNrVHpFSTdPbENXZzdPcm9PaC1XNV9zX1pzRWdselN6SkZIYlhyVnBZc2dEcFlMVEpUNENGTGdrbkRKRkZGdlpLVkxjNDdFcTBpN19RZ3I0aGRUTmVWRTVSMGFMRmhDSjJSNTBKQkxjZkttTDg?oc=5&hl=en-US&gl=US&ceid=US:en
-
-4. **Punch, the Lonely Monkey Who Won Global Fame, Has Died - The New York Times**
-- Publisher: The New York Times
-- Published: Fri, 11 Dec 2026 09:17:46 GMT
-- Article: https://news.google.com/rss/articles/CBMif0FVX3lxTFA0OVpOY2RJZGVpcGVtVXBTcE5rNmRuT0lPQWx2TVJibUpYdUdsZEo0NGZvaHdYNjR4TnNfT1pzUmRxSGtTbTk2ejhzQmNNR2pib29SYUlnZnI1bFJOUDBpNzdsS0t3eHd4MmoyT2Yta0RWOWd3dDdQX2J3UXd0TjA?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **Punch the lonely monkey, who captured hearts around the world, has died - CNN**
-- Publisher: CNN
-- Published: Fri, 11 Dec 2026 10:06:37 GMT
-- Article: https://news.google.com/rss/articles/CBMib0FVX3lxTE53SnBpSGIxanZEUFJrODlZTndGcVFUdVJrM0FsaU1NeTF1LXdLekh0ajQ2Ui1QRWhVWXh0SlA5TzdORG5CeHFKMzU0Z2JZTEQ3WWFmZFhpbi1tVUhNVFVkY2l2eEdlZ3pqRXlPd1dpbw?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **Flowers, Apples and Tears: More than 5,000 visitors mourn for "Punch", the baby monkey who found... - Moneycontrol.com**
-- Publisher: Moneycontrol.com
-- Published: Mon, 14 Dec 2026 10:34:35 GMT
-- Article: https://news.google.com/rss/articles/CBMimwJBVV95cUxPYnRETWZ4SWJ2M2h3RjlvSGwwY2c3eDA1eGN6S1pOY2k3VXFPcVVicVY1Q05vRGdZSHRfbGhYN3U3ZFE1Zy1iS19OZnBlSzhadmtaaHZlMURSYW1UbXFfMUF3NEI5NXVFUkhVZTBCeVY1WXYxNFV2V1hlanExSzRvQS02X1FuQ3A0QWxLZ0djdWlQZ1NxblF4aEFHQVhnLXVGOXdDSVU4ZkwwZXhYN09idzI0VVZKSmVTT3o4b3VlT1NWX1F0c1FJVW5vM2Z2MFdKWGhZemtmUTVVUmtUc25RN0pkRGRQaGh2WmlWQVg5ZmduaVF1MGxTVEgyaTRTelU2T0VaZUg2X3A0TUVHbkIzb2dCdWZIdkRrTWpZ0gGgAkFVX3lxTE9FZGFKamJ3djZFeTlRVV9QVUVpV2hYNHRrakxsejRxby00SGFJTlpWZ1N4a25OU3lmUGVtTWF4bnlvNEhmVlBsbXd5Nlh3RUQ1RlVETW91cnY0OGV4RklVWkltNkp5a19wWlRqbHhXMC1BSGtzV2tzNDRPR0hLdHI4ZnNuNHQwMDkwVFdpQnBXX2FOOC1mcFhkQmZrVVF5UFNSOGUtSldjV2U4aVl3OUMyOFRhMXByaU9wMnNFODRvcXl5SU5XeDlkejJJYWs3NDYxQ3hrWWpyc0RSUHg1OWFfdHpyakhDbWpWRm4yOHpZOUlNUjZYR2szZWs1RWprY1VFUHE0di1hTzFLTFg0NTFOSVo2V25zN05heVF1cHBWOQ?oc=5
-
-7. **Tearful fans pray at zoo after Punch the orphaned monkey dies suddenly - Japan Today**
-- Publisher: Japan Today
-- Published: Sat, 12 Dec 2026 20:34:00 GMT
-- Article: https://news.google.com/rss/articles/CBMivwFBVV95cUxPX190emhreU04RVVRQVhrbENWNWN3MUFjako4SWlfMTN4UFl5Ty1BdGs1cW03MXZrbVpCM3c5TGtzQUM5eHFWTFI2Z2J2X01BNHR6X1hyWElGT2h4SC03Y2FXU0lOVkRZeUgyeUo2UUdOcVlDOUFFeEZDMkxmQ3d6TmlQdFVDaFVaWHFMLXljdi01V1Zkb21FamMtcDExd1dfc2NYN0stTnk5cWo1MnBNeXA4Vm14WG93SEYzSkNQcw?oc=5
-
-8. **Punch Dies At 1: How The Lonely Monkey With Plushie Became A Viral Sensation - NDTV**
+2. **"Passing The Buck": Supreme Court Raps Tamil Nadu Officers In Deepam Row - NDTV**
 - Publisher: NDTV
-- Published: Fri, 11 Dec 2026 09:54:15 GMT
-- Article: https://news.google.com/rss/articles/CBMitwFBVV95cUxPV252WjgyNTlnNTZLQ2VLMGxUVXUzTzBrdVBzZ2J2bkhTaUhCdjM3Z2l1SFdDNndtaFRqcXgzekVIQS05T3NvLW5JU3RWUEtYQ011RndqNzRNNkJUS0RMRUJubVZIMldDaWxLZ0xjdW9VQVlWa0R4dTBaSGNQLXZUeTRZYVpyc0RjbENjNkFnVkFoNHI2LVRfamNlSGYyY2Rla2l0Qmg1OUh2VW5HVV9sLTA4TmxLMTjSAb8BQVVfeXFMTVRYZW55QWt5YnJLSVgwcDVMNEE2UjhodXYyUGZEZUVnelFBNEN5T3hYN2xTNGZjR3lpcThMOHk2SVV4UDdCWDEyT3NOY3gwVWxEd1lXX3hMalJORUtpSloyTDBDbDlKU05ZODZ3a1pVRzFubFJ4aFFBU2IxWUh3RlU0VDgwd1h4WTBJQXFrZTY4WmQzekV2Y1hsVGZiZUJ4azNfUk1EcVh3R0d5a1VfcjU5em4yYzFLd3FRcGNqczA?oc=5
+- Published: Tue, 15 Dec 2026 11:18:09 GMT
+- Article: https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0FORmdCbDlKRkczUnBsVFN0UWxhSjdmVGVuYlBDQlRjbjU3RnE4dXZKY3NEMzd5bzdyOE56WHZpX1RCUF8tTFRWQnlQaDcxdmZrR3NYeVBvT0JDelVsenlERTlKZzA2Uy1BalhIc255bThEWWY5VmdlSUw3ZFUyRnYzcFJUS2tBMDVLUF9SNXVqRFpUZVZKbU5ORk9zWUZiV0VHOGdhTkdmZkVuR0VMbmxZUWVvUdIBvgFBVV95cUxPbTVfR25UQkt6ektQVUgybjhHa005dXJHRzF1dnhsY3Exc2NobkFwdEp0a2xNcmN1UnBMQ2hjTC1qTEVRQzFHeEFBVU5NWE00S3FZajhDWTI0aDViUkxPTFliVWRrV1hhRHhGb1V4TGNsMGJPeFdQQ2ZSVlNxTDdXc0NFbDlLc3MtcktYSEh0eThqRWlqYTN3MTlBXzJ0aW10cFREVmxLWTNYX3pFcEMzcHFtYlhOTzUwQzZMQVhR?oc=5&hl=en-US&gl=US&ceid=US:en
+
+3. **TN vs Bihar: Tamil Nadu vs Bihar, Match 4, 14 Dec 2026 – Scorecard | Vijay Hazare Trophy Elite 2026/27 | Match Centre - BCCI**
+- Publisher: BCCI
+- Published: Mon, 14 Dec 2026 10:23:46 GMT
+- Article: https://news.google.com/rss/articles/CBMickFVX3lxTE11OW9taEw5VFpKZmhQSnU4TG8yMG1GYUVnMEU1V0RRaVFkcWEzMVFwTGxwQjRQbnlhU2pldkJEZEZhM0w2QzZmcUx3OFBZZEdnaVEyeFdzMF8yQ1ZVVERMQjJJbThxTXhxRmJPU2RKNGIxUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+
+4. **Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy - The Hindu**
+- Publisher: The Hindu
+- Published: Tue, 15 Dec 2026 16:15:58 GMT
+- Article: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNalJHWXhjTEg4OTcxMzhFdHhDLXMtNmxaZy1PM0dQUWF1UGEtRl9Nc2tMVFpmcUpJSnBZMWdjYzVvTHlyMS1FTmJpb0JlVnBkYkdqNDlNb3lkYnBYa1licV9PQ0U3V0habTdoVWdMRHhEU3BQaXlyZ2VKNGdyV2ljSzg1NWtNVGtmYmpYWTBQa1lSNGI5cGxNbmFzMnQ4UTZGeFQ5czA5dUtCYno0U3pWbFo5Y29uQWYzZjRHTkNmcTVMaWNPQ1FraFRNU29lODliUmtFSmp30gHcAUFVX3lxTE5KcXNJVEkzb05nbTBqZnp4RGROVHpzUTJkNUluRm84ZnVoakM5MXBxek1ETV9WUS1NWmFDNnVER1FWd1R1QzBZSDdnNDhpT21ZaElrbmNTbDJzcEl1R3BrRThJMDhJOUlyMWhSZ2pfeXM2enF3YVFQRkp0RFFKOHhERy0xMFRqcEVNX0Z0VjNTWDJQd1NDVURPbVBwa2VHMTV2V2REWWdQVUw3dEhQVVR6eGZVcTN2MmE0eTZ6MlBKZ0RiUXhsY0FKbnJCbmxsTC0wek1zSDdGclpJN2w?oc=5&hl=en-US&gl=US&ceid=US:en
+
+5. **Degree of doubt—Madras HC asks Tamil Nadu govt to explain minister’s ‘fake’ education certificate - ThePrint**
+- Publisher: ThePrint
+- Published: Tue, 15 Dec 2026 10:06:41 GMT
+- Article: https://news.google.com/rss/articles/CBMizAFBVV95cUxQd09UT1p0aE5ub1A2SUE4V1RFWEZWUk1ZeXdNbDVKNkd1TWFhUGhkLWgwQUxWMjN4Vkw1VmJ1YjYtc0szWlNvQU85dV9tcTVTM0luTEJacjVpWndmdW5Nc1ZzR19FaU53SzBtSEN1YjE3MzlSbHF0cUVpNUJ5STFmbHNXQ3JXbDg2OWgtVkc3YTk1MzIxd0tVdmNJejhjNHdSVUl1OHM1WjYweHk3eklqTVJTME9xVklOQmJYMnZXcWxQUEhXd1FoWWRKdDHSAdIBQVVfeXFMTXNBeHpQbTFYY3dSUVB6M0JHQzViYkxwSF9OeEZtUGI5RlB1UDVvVklxQ2toVk1mZ0tJTUpWOTJHbjkxXzdpSUc0Wnl4b2ZLSk9ZbUNkSVlWVXYxYkR1UVVlR1ZHNlF3b0tQRnpOZEhzTmxhb0ZrQUw3N3lzLXY4Q0RUaDlaYWdfamNSbXF1UjMxdmNYamxLRy1pZDgxa3BEcnV0OUJmdGg2NDQxUS1SeFpPaXpqdjk0WlBkWlJESDBscF81VDMtUmlNUGxENEFJajJR?oc=5&hl=en-US&gl=US&ceid=US:en
+
+6. **Tamil Nadu Chief Minister Vijay wraps up Norway visit, returns to Chennai - Deccan Herald**
+- Publisher: Deccan Herald
+- Published: Sun, 13 Dec 2026 08:08:41 GMT
+- Article: https://news.google.com/rss/articles/CBMixAFBVV95cUxPSnFFbVJYcWd4MnZqNDNMRHZ1ajJKTFk0YWZsRmNpYmd1NlhZZDZxQzRuSS1NY0pTQk9WbGRjX2tqV3IxZlBBOHpDLUVlbWJuUFJiUnU5Snl6RnBwdHAzdlJVY05Td1gtRzNkMl9FMTg1QXB2MnVFV2s1dnZadVJ2Tkc0LUhjd001NlhQNlowR3lGemEzSGRneGFkOGM3a0R3LUZLaVZrYjJTc1hacmhFRThlajhuSWE2S1ZfRU9Bd3oxZVEx?oc=5
+
+7. **Tamil Nadu: 13-foot-long King Cobra rescued from agricultural land in Tenkasi, released into forest - ANI News**
+- Publisher: ANI News
+- Published: Mon, 14 Dec 2026 14:40:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaHFKR19Tb3RMWk84SlhZWkotQlZnREQwQmlVcEJaS3N5T1pSMlpVdklBRE1TdjUtT09BM2ZmdURMeDNvNGVvYkFWaExBdEhvVkFvUFM0WTIwY2M1bXRBQ00waGY1NkZTTzAwcWk5STdRU09Ea29ibnZ1M2ltaEl3dldPcHMzb0tnM0JrcEhjY0h3WVJWcmhjX3g1ODlxdDFPSjNnaGlzLWRocnVJMXRKa2FEVzZhUXg2cHA4VWlBcFVzbEZHUUpWQXJjOGtPREtUODBNUHFab25TaTliMU9vTWhZb2dYWHVsSUpZNGlNVjI1M3Fz?oc=5
 
 ### Extracted information
-- Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan The Guardian
-  - Publisher: The Guardian
+- Tamil Nadu clinch Sub-Junior Girls’ NFC 2026-27 Tier 2 title All India Football Federation
+  - Publisher: All India Football Federation
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE5ac1Zzbnh4QlVUdjVXQ19LR2t6NHB3aDRqMnk2T01DRW1jbEI0ellaQlNDRjBHTy1RMUlHalNNblFNM2pVUnBOUkhrMVVIaWJ1amlMUnBDQm5kMFcyZVNxQjZvb1ctSmtOQjV4UGUyZzBUTG9DbUVfaTlvbHhiUQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- The world grieves for Punch the monkey as Chiba zoo probes cause of death The Japan Times
-  - Publisher: The Japan Times
+  - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxPSzlfNFdmQy1iaGlzaldoV05MYTBNUktGLTc5VndjWXNyS2NzN0hOVTVMUEF6RTh4WkRIZ0VRZWFXVGV1M25vb2h3bmFyZWJvQ1RrbTdMTTRJWkxrckxwMTFaSWE4ckJHenRfQ2JHUmZEOE0xWlRrLWI3ZkI0Ui1pcWNUbl93VVZ0ckY4OUx4dC10eUlsZ2lZ?oc=5&hl=en-US&gl=US&ceid=US:en
+- "Passing The Buck": Supreme Court Raps Tamil Nadu Officers In Deepam Row NDTV Why has the Supreme Court ordered 198 Tamil Nadu tanneries to shut?
+  - Publisher: NDTV
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOW9zOWVNSXVQQW53c3FpcURKS1hwWkxOR201NU92YXBUVzlIMGNZVVB1cXRvdElQUU4yWkh5Rmw0SWdfLTY5bm5jQkFxVTYzZ0dSbUhYemp2elV6OUUwZW1ZNjlVcGNkUVJmblJrd19VOVpwQjBXU1lVbnVybVlIZE1IQ01CRktk?oc=5&hl=en-US&gl=US&ceid=US:en
-- Mourners pay tribute to Punch the lonely monkey in Japan Al Jazeera
-  - Publisher: Al Jazeera
+  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0FORmdCbDlKRkczUnBsVFN0UWxhSjdmVGVuYlBDQlRjbjU3RnE4dXZKY3NEMzd5bzdyOE56WHZpX1RCUF8tTFRWQnlQaDcxdmZrR3NYeVBvT0JDelVsenlERTlKZzA2Uy1BalhIc255bThEWWY5VmdlSUw3ZFUyRnYzcFJUS2tBMDVLUF9SNXVqRFpUZVZKbU5ORk9zWUZiV0VHOGdhTkdmZkVuR0VMbmxZUWVvUdIBvgFBVV95cUxPbTVfR25UQkt6ektQVUgybjhHa005dXJHRzF1dnhsY3Exc2NobkFwdEp0a2xNcmN1UnBMQ2hjTC1qTEVRQzFHeEFBVU5NWE00S3FZajhDWTI0aDViUkxPTFliVWRrV1hhRHhGb1V4TGNsMGJPeFdQQ2ZSVlNxTDdXc0NFbDlLc3MtcktYSEh0eThqRWlqYTN3MTlBXzJ0aW10cFREVmxLWTNYX3pFcEMzcHFtYlhOTzUwQzZMQVhR?oc=5&hl=en-US&gl=US&ceid=US:en
+- | Explained The Hindu 'Stone silence can't be tolerated': SC raps Tamil Nadu govt in Karthigai Deepam row The New Indian Express
+  - Publisher: NDTV
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOSE5xWGU0dkF1dWhyQWZ6WWxRUjdrUGdkQVZxMmxvdFRlTUE4bDlhQ3JHNEJqY1oyMEhKdlB1YXpkVDNYSlQzMmlHMVFaY1hVa2NrWm1DeW83TnBvWmRmdF94dldaRWhQUTZVMkQ3SVdrOUF4R2dBeThjZ0V3cjliem1TaHFJRWJQQnlxdWg4OGRfT0cyZkhXbjJhZHprVHfSAaQBQVVfeXFMT0EyTTk4UTN2akxXbVFtZmduQ3lYVXhlSnRMc05sUWhIMGRuU0ROZ2RRT1VVMVhLaUNrVHpFSTdPbENXZzdPcm9PaC1XNV9zX1pzRWdselN6SkZIYlhyVnBZc2dEcFlMVEpUNENGTGdrbkRKRkZGdlpLVkxjNDdFcTBpN19RZ3I0aGRUTmVWRTVSMGFMRmhDSjJSNTBKQkxjZkttTDg?oc=5&hl=en-US&gl=US&ceid=US:en
-- Punch, the Lonely Monkey Who Won Global Fame, Has Died The New York Times
-  - Publisher: The New York Times
+  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0FORmdCbDlKRkczUnBsVFN0UWxhSjdmVGVuYlBDQlRjbjU3RnE4dXZKY3NEMzd5bzdyOE56WHZpX1RCUF8tTFRWQnlQaDcxdmZrR3NYeVBvT0JDelVsenlERTlKZzA2Uy1BalhIc255bThEWWY5VmdlSUw3ZFUyRnYzcFJUS2tBMDVLUF9SNXVqRFpUZVZKbU5ORk9zWUZiV0VHOGdhTkdmZkVuR0VMbmxZUWVvUdIBvgFBVV95cUxPbTVfR25UQkt6ektQVUgybjhHa005dXJHRzF1dnhsY3Exc2NobkFwdEp0a2xNcmN1UnBMQ2hjTC1qTEVRQzFHeEFBVU5NWE00S3FZajhDWTI0aDViUkxPTFliVWRrV1hhRHhGb1V4TGNsMGJPeFdQQ2ZSVlNxTDdXc0NFbDlLc3MtcktYSEh0eThqRWlqYTN3MTlBXzJ0aW10cFREVmxLWTNYX3pFcEMzcHFtYlhOTzUwQzZMQVhR?oc=5&hl=en-US&gl=US&ceid=US:en
+- TN vs Bihar: Tamil Nadu vs Bihar, Match 4, 14 Dec 2026 – Scorecard | Vijay Hazare Trophy Elite 2026/27 | Match Centre BCCI
+  - Publisher: BCCI
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMif0FVX3lxTFA0OVpOY2RJZGVpcGVtVXBTcE5rNmRuT0lPQWx2TVJibUpYdUdsZEo0NGZvaHdYNjR4TnNfT1pzUmRxSGtTbTk2ejhzQmNNR2pib29SYUlnZnI1bFJOUDBpNzdsS0t3eHd4MmoyT2Yta0RWOWd3dDdQX2J3UXd0TjA?oc=5&hl=en-US&gl=US&ceid=US:en
-- Punch the lonely monkey, who captured hearts around the world, has died CNN
-  - Publisher: CNN
+  - Link: https://news.google.com/rss/articles/CBMickFVX3lxTE11OW9taEw5VFpKZmhQSnU4TG8yMG1GYUVnMEU1V0RRaVFkcWEzMVFwTGxwQjRQbnlhU2pldkJEZEZhM0w2QzZmcUx3OFBZZEdnaVEyeFdzMF8yQ1ZVVERMQjJJbThxTXhxRmJPU2RKNGIxUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy The Hindu
+  - Publisher: The Hindu
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMib0FVX3lxTE53SnBpSGIxanZEUFJrODlZTndGcVFUdVJrM0FsaU1NeTF1LXdLekh0ajQ2Ui1QRWhVWXh0SlA5TzdORG5CeHFKMzU0Z2JZTEQ3WWFmZFhpbi1tVUhNVFVkY2l2eEdlZ3pqRXlPd1dpbw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNalJHWXhjTEg4OTcxMzhFdHhDLXMtNmxaZy1PM0dQUWF1UGEtRl9Nc2tMVFpmcUpJSnBZMWdjYzVvTHlyMS1FTmJpb0JlVnBkYkdqNDlNb3lkYnBYa1licV9PQ0U3V0habTdoVWdMRHhEU3BQaXlyZ2VKNGdyV2ljSzg1NWtNVGtmYmpYWTBQa1lSNGI5cGxNbmFzMnQ4UTZGeFQ5czA5dUtCYno0U3pWbFo5Y29uQWYzZjRHTkNmcTVMaWNPQ1FraFRNU29lODliUmtFSmp30gHcAUFVX3lxTE5KcXNJVEkzb05nbTBqZnp4RGROVHpzUTJkNUluRm84ZnVoakM5MXBxek1ETV9WUS1NWmFDNnVER1FWd1R1QzBZSDdnNDhpT21ZaElrbmNTbDJzcEl1R3BrRThJMDhJOUlyMWhSZ2pfeXM2enF3YVFQRkp0RFFKOHhERy0xMFRqcEVNX0Z0VjNTWDJQd1NDVURPbVBwa2VHMTV2V2REWWdQVUw3dEhQVVR6eGZVcTN2MmE0eTZ6MlBKZ0RiUXhsY0FKbnJCbmxsTC0wek1zSDdGclpJN2w?oc=5&hl=en-US&gl=US&ceid=US:en
+- Degree of doubt—Madras HC asks Tamil Nadu govt to explain minister’s ‘fake’ education certificate ThePrint
+  - Publisher: ThePrint
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxQd09UT1p0aE5ub1A2SUE4V1RFWEZWUk1ZeXdNbDVKNkd1TWFhUGhkLWgwQUxWMjN4Vkw1VmJ1YjYtc0szWlNvQU85dV9tcTVTM0luTEJacjVpWndmdW5Nc1ZzR19FaU53SzBtSEN1YjE3MzlSbHF0cUVpNUJ5STFmbHNXQ3JXbDg2OWgtVkc3YTk1MzIxd0tVdmNJejhjNHdSVUl1OHM1WjYweHk3eklqTVJTME9xVklOQmJYMnZXcWxQUEhXd1FoWWRKdDHSAdIBQVVfeXFMTXNBeHpQbTFYY3dSUVB6M0JHQzViYkxwSF9OeEZtUGI5RlB1UDVvVklxQ2toVk1mZ0tJTUpWOTJHbjkxXzdpSUc0Wnl4b2ZLSk9ZbUNkSVlWVXYxYkR1UVVlR1ZHNlF3b0tQRnpOZEhzTmxhb0ZrQUw3N3lzLXY4Q0RUaDlaYWdfamNSbXF1UjMxdmNYamxLRy1pZDgxa3BEcnV0OUJmdGg2NDQxUS1SeFpPaXpqdjk0WlBkWlJESDBscF81VDMtUmlNUGxENEFJajJR?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 79 words
+**Estimated narration:** 103 words
 
-HOOK: Here's what happened: Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan - The Guardian.
+HOOK: Here's what happened: Tamil Nadu clinch Sub-Junior Girls’ NFC 2026-27 Tier 2 title - All India Football Federation.
 
 REPORTED DETAILS:
-Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan The Guardian
-The world grieves for Punch the monkey as Chiba zoo probes cause of death The Japan Times
-Mourners pay tribute to Punch the lonely monkey in Japan Al Jazeera
-Punch, the Lonely Monkey Who Won Global Fame, Has Died The New York Times
+Tamil Nadu clinch Sub-Junior Girls’ NFC 2026-27 Tier 2 title All India Football Federation
+"Passing The Buck": Supreme Court Raps Tamil Nadu Officers In Deepam Row NDTV Why has the Supreme Court ordered 198 Tamil Nadu tanneries to shut?
+| Explained The Hindu 'Stone silence can't be tolerated': SC raps Tamil Nadu govt in Karthigai Deepam row The New Indian Express
+TN vs Bihar: Tamil Nadu vs Bihar, Match 4, 14 Dec 2026 – Scorecard | Vijay Hazare Trophy Elite 2026/27 | Match Centre BCCI
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in punch kun? Here are the reported details. Follow InfoRush for more.
+What happened in tamil? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -209,7 +200,7 @@ What happened in punch kun? Here are the reported details. Follow InfoRush for m
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 33
+- Topics found: 32
 - Topics attempted: 2
 - Topics skipped: 0
 

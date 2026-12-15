@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-14 19:49:16.514436 UTC
+Updated: 2026-12-15 23:34:31.362583 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. varanasi rajamouli
-2. punch kun
-3. espanyol vs celta
-4. mumbai temperature
-5. hull vs spurs
-6. भुवनेश्वर कुमार
-7. juventus vs monza
-8. temp
-9. srinagar temperature
-10. jaipur temperature
+1. tamil
+2. खिलाड़ी
+3. e
+4. k
+5. up
+6. copa del rey games
+7. efl
+8. orian goren
+9. fa cup
+10. t
 
 ## United States
-1. blake miller
-2. gta 6 ps5 discount
-3. rcd espanyol - celta de vigo
-4. espanyol vs celta
-5. bud dupree
-6. skydive
-7. hull vs spurs
-8. sparta prague
-9. juventus vs monza
-10. openai livestream
+1. isabel may
+2. sunshine protection act blocked
+3. panthers vs bruins
+4. lightning vs penguins
+5. rangers vs devils
+6. hurricanes vs blue jackets
+7. flames vs sabres
+8. house defense bill vote fails
+9. valerie bertinelli
+10. anthropic ceo frontier ai risks
 
 ## United Kingdom
-1. juventus fc
-2. team of the year
-3. espanyol vs celta
-4. justin timberlake documentary 2026
-5. darts tonight
-6. harry potter tv series
-7. womens fa cup draw
-8. hull fc
-9. hull vs spurs
-10. nick frost
+1. denis villeneuve
+2. meghan, duchess of sussex
+3. the sticks netflix
+4. alejandro balde
+5. greta gerwig
+6. john ramsey
+7. marco rubio
+8. multipail bucket
+9. sevilla
+10. labour mp adam jogee
 
 ## Canada
-1. canadian airports luggage tag taskforce
-2. juventus
-3. christian barmore
-4. stubhub
-5. hull vs spurs
-6. juventus vs monza
-7. ios 27.3
-8. cosmin dzsurdzsa
-9. pippa middleton
-10. montembeault
+1. lightning vs penguins
+2. panthers vs bruins
+3. prince harry meghan markle
+4. hurricanes vs blue jackets
+5. flames vs sabres
+6. britney spears
+7. olivia kim quinn
+8. ncis
+9. steve witkoff
+10. noah dobson
