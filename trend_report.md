@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-15 23:34:31.362583 UTC
+Updated: 2026-12-16 14:41:48.164099 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. tamil
-2. खिलाड़ी
-3. e
-4. k
-5. up
-6. copa del rey games
-7. efl
-8. orian goren
-9. fa cup
-10. t
+1. ജോളി ജോസഫ്
+2. ರೋಹಿತ್ ಶರ್ಮಾ
+3. thor
+4. দার্জিলিং
+5. bengal cricket team vs karnataka cricket team
+6. bribery
+7. tara sutaria
+8. सारा अली खान
+9. इन्फोसिस
+10. মুক্তিযোদ্ধা
 
 ## United States
-1. isabel may
-2. sunshine protection act blocked
-3. panthers vs bruins
-4. lightning vs penguins
-5. rangers vs devils
-6. hurricanes vs blue jackets
-7. flames vs sabres
-8. house defense bill vote fails
-9. valerie bertinelli
-10. anthropic ceo frontier ai risks
+1. micron stock
+2. gurnoor brar
+3. world chess
+4. canada
+5. wendell smallwood
+6. sara bareilles
+7. sphere orlando
+8. danica patrick
+9. dan crenshaw
+10. walmart canned peaches recall
 
 ## United Kingdom
-1. denis villeneuve
-2. meghan, duchess of sussex
-3. the sticks netflix
-4. alejandro balde
-5. greta gerwig
-6. john ramsey
-7. marco rubio
-8. multipail bucket
-9. sevilla
-10. labour mp adam jogee
+1. pavan rathnayake
+2. 2027 visa surcharge isle man
+3. pamela smart
+4. wielka brytania
+5. st helens transfer news duo
+6. centenarian state pension spending rise
+7. construction enquirer
+8. sky sports darts
+9. eve online security breach
+10. pathum nissanka
 
 ## Canada
-1. lightning vs penguins
-2. panthers vs bruins
-3. prince harry meghan markle
-4. hurricanes vs blue jackets
-5. flames vs sabres
-6. britney spears
-7. olivia kim quinn
-8. ncis
-9. steve witkoff
-10. noah dobson
+1. littératie en ia pour tous
+2. buggy
+3. richard gleeson
+4. gurnoor brar
+5. temporary foreign worker wait times
+6. xi jinping
+7. elvis stojko
+8. cbs
+9. cricket score
+10. wired
