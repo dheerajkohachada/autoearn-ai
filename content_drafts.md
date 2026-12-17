@@ -1,77 +1,81 @@
 # InfoRush Content Drafts
-Generated: 2026-12-16 14:41:48 UTC
+Generated: 2026-12-17 10:15:30 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## Sports: bengal cricket team vs karnataka cricket team
+## World News: கொளத்தூர்
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Cricket Photos - BEN vs KAR, Group A Pictures - Cricinfo**
-- Publisher: Cricinfo
-- Published: Fri, 24 Jul 2026 20:17:10 GMT
-- Article: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1huMjZNUFpaWEZBTnhGaGFqSFJsUUhtZi1NeHY0eWU4b3RsUnRXakVCN2ZMTG9hSEhsNXdLdm9OSUNFdm5lZFNRUk93YUlYSktCZFFuWjQ4bUFCUDBSMmhLUHBzQkplR0JfSGxrZFBXbU96R3JhSEpacDcxT1ZEcEt3cGxndTgzV2p4ZGpGSFN2Zkx4YmphSEgyNjNwMklUc2c5V01yenNwQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Who was VS Babu? MLA who defeated MK Stalin in Tamil Nadu’s Kolathur constituency dies of cardiac arrest; aged 75 - Livemint**
+- Publisher: Livemint
+- Published: Thu, 19 Nov 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTllXQnAyUDNBU3F6bXc0cmVoYjN3bUVjaFVZelQtRkJ5TzBOTkpIRjJDQXRKMWY4SWdzRkF3R19JcVZFcFdsSmJnemVnUzZLaEg0cVhOUHF4eXdnQURKcWxYUGxKRTZRWEs0MUJmUEVmTVVRdUFWNF9JelJQdDVvNUFnSTJqNVBxaUMtMUhQOTZuOTl5U0VPVFZRMmxqTkxmaUJSRkpHdTlXc1B6RTNRd3NUTE5tXzZwTFl0cGRSQVJFX1BTcHhTYUhoZkZydXRPQ3E5ek9QY9IB3AFBVV95cUxNeU9jY3ZlVzZXal9OeWFMaWx5N1cybzBPc08wSW5rai1ZblhwQXRTc2RKMkZoWGVmS0otaDJnZVpfUTEtVVdyM0VwWGU0N0RSZjF4RTFNZ0dDUzVzREpMWnUyUnNpN1ZaN1VPQ3YtWDhoYzlScUFnVkpQb3JWdkIyZ2pKMGJTbVFOSWowSVRLcVVmWTZJYjdTVmNjMDN2c1hCWUFJXzNQdEFJRHRJQTZHcExyRWpiYndNZGxkaGlXY2RwbnVYbVdxUnNIUzZpVS1SelpkWXF6T3V0QkZr?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **KAR 348/8 (49) vs BEN 355/7 (Prasidh Krishna 5(2) Shreyas Gopal 39(31)) | Karnataka vs Bengal, Group D, Vijay Hazare Trophy Elite 2026-27 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Tue, 22 Sep 2026 15:51:19 GMT
-- Article: https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFdVSURjTFlkWFhBTEpNak1zcVVQSV8yUlJvSzVmVFEtWUJ3V25RSDloWnVkVnFIblYwN1BfakZkREl0U0ktSjFTSWRNUVJQMTJzVWtoTzNLVUdCOFkzZERVZWd4V2E1ckt5eGUxV1pIdVJ5SE96c3BxRTQ2MDh5bG8tU1MyMnJCQU1QalZlS3pQMjlHSURHN19pSUw2NV9TZVE3NTI5OA?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Kolathur TVK MLA VS Babu Who Defeated MK Stalin In 2026 Polls Passes Away - ETV Bharat**
+- Publisher: ETV Bharat
+- Published: Thu, 19 Nov 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjZIQS1xVHFSWlpCZnhQdXh3YVY2QTBZa29NRHRpd09aMmxxRGhVaWZVeUVHbTJyTTNYbFNYY0QtOElHekQtMUJtMG9oTFE0Yk9vR3d0TzhTeDVyNXVRUWs2OHU5WUN6WUMzQ1hVRldtYUNsVzJiWW44dl9CQlJCV3loTmg3aktLY2FJYnMtOW1ubTRNa2ZqTnoyajlCc3lYbDZsVTR3ZkNtczVVdDBnMlZNTlRubHBsVnJZ0gHAAUFVX3lxTE1faWxXOHAtcUVJMmF2eDk2TERfakVwY2pJRkp5TjBQLWFjUVFjUmFfQWNCaTZUY3FTdWRZTGFLdE5hUmVTY1IxdGN1ZGNadllUWkY3T0pkMUZsdWQwZ3pxV2YtRUxXY0lmN0FjZW1YcU9scURNZzJpaGc1TzJuZzZTbTRHSkhXOTVRS3JuV3hOTlFpRlllM2hpY3BpWVdwbGtPYWNiekRkc196UFNyeEk1bmNBNGl3MkJZdnk5d2czVA?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Syed Mushtaq Ali Trophy: Abhimanyu Easwaran to captain as Bengal name 19-member squad - The Times of India**
-- Publisher: The Times of India
-- Published: Fri, 06 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbmxDZm9OU3Q4MjhLeXI3NHA2UEpYV3dhUjYxNW1BMXRKd0NXOHU1VHdhRE1yek5FbDRFZVBVYW01MFZFeTVadkRlT3o3NmJJX0g4eEhHeGFIMHlqM2FidldMTmVINzk1TnJ5SFFRZ3VjRVhQRUFyRkk0a2tZQ09LZnVaSWViZDN4bW9QN3NCei0xZ0Z6QlJkYUJBdXBKSVgzWW1aRklmREZORThuQzZpd2VHZllrZ0N5VTdOcjEybFMxV2pKYnlGQUp4M05nSkpGMGFDd3Q4VlhodWVNa3B5NHdCbTl6a0VlQzBiU2tWZVo3cC1tWVZqempB0gH_AUFVX3lxTE1HQ1otUmtweFpQbTZfc2JYc1dqNm9FNEVxUDFqb2hkNWxBWlJQdWxWY0FqeG1wWFFLQ19ZVHVaT2R0Mk5Ga2M5ZmlOMkY1VjhIVnVJTGtrLW90ajZfdUJ2ZDh2Rm1yVDFRWGxYbFB4TXo3WFJPMFAyN2FLRjgtT0RKODJiYnNKdmJ4SGtwWnRJS0wzd2VCV24taWxURlVrcjF4MnR6dUJOY3k4ZHFlbkNaenFDRER4b3hqQ3pHUGpqcWgxYm1ITmJnd1lFVDJ2R1k5QnZpdnVsUnZXeVp6UUcwSTRoZDJpMzBVeGdzbnFnTVlFVTNsY1ROcmJmbVFGSQ?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **Chief Minister M K Stalin on Saturday inaugurated a ₹50.35 crore world-class ornamental fish trade centre at Kolathur, developed by the CMDA. Spanning 15,945 sqm with 188 shops and five restaurants, the centre features modern facilities and aims to create - Instagram**
+- Publisher: Instagram
+- Published: Sat, 11 Oct 2025 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fMmJEMS1iNEdubi1XTndkTXk3RHdTQVlsQkdDeS1xanVtQWloVUlwVDRGOVBrNmx6OEFselo3ZTJFREdOWHdMZXpfRmFaRkE5Q3BsdjFB?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **SMAT: Karnataka beat Bengal by 19 runs despite Sudip Gharami, Shahbaz Ahmed fifties - The Times of India**
-- Publisher: The Times of India
-- Published: Sun, 15 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb2s4SjY0V2tVZHNwRm1Vb1RRdXNkb3ZxS0RPWTZjWmc5cXRJQlRBd1BSMzhWS1JpRGFkVUZFZEFubFhZenhiRTdVdVpMSWtFdlhRTzg5blJWY21MdTl1LWY0ZWpUZXJFRVJnMEVvSHltVHFsVktIaUVRZjdWMVlqM0cwellPRy1BdEtOc25ONmliSG1QdXFDU2szNHh0S1JhTGN6ZndmeUMyai1pNEU0NFJLYURsbU15aHpVcFpIeTc2V2M2YTcyc1lncGppa1QtVjFPRU9ERG9weTZUNV9PYzByd3dRMUnSAewBQVVfeXFMUDZ0SW5mVk5yYU01aGJhQkFFSHppNzAwZ2ExeVRFQ08wNkVUZDk1dWdFN2IwOEZ3Z3RLb0FOdlJfQzRzTHJnb2NfMW9BYlVlQTZDWmlMQlFlZFdJOFVaQ2gxTWJkbC1DVE0wUWs4N1NMdC1PcUJoSi1MenZ6VHBNdlJoVTFJMzlIYk1vd01DTThMN3NlUmt2YlpOVzU1d1F5bU8xWE5KQzJZOTZTOFotRmdDSTFXenlTS1RDZDVJaUVyWnhtdWVWblJkcTIySkdNak9sbmYyeG1Ta2RQWnhkTjFBT0lteTJCcUZSTmk?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **Governor Arlekar, CM Vijay, political leaders condole death of Kolathur MLA VS Babu - DT Next**
+- Publisher: DT Next
+- Published: Thu, 19 Nov 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ0FyMTI2QUtTcDFZY0hpVUNLOWVKODJKRWhTYzlsVFZDSEh6QXQyRzhncXpYWkNCVDFjTFY1aU9xMlVEaXRlWG5RcjNJUW9ZWk5ieXo3a28zSEtHOC1UVVdBM0pJdzZMR3ZzLVhLYWJXWHFRZk9ScTZFUzc5RXN4YS1LNHdPUFNfQTM1M0hxMkdQRWpCanA1ZEJNajR3cXk5aVBvdkhtVVdFc0lUVWdOckxXNW80WFppU1HSAccBQVVfeXFMTjhneFFVeWhCcGt0eTUyYmNVaGJZS0xobkh4c1c4U0J5dFlMOXdXcThPbVh4SHJjWDQ4QUcwZngxcEFZMlBRNEVNN09nb05ydncwNS1LQWlrSDJ0dmZTZVRoSmt3VzBnZjZKSUNqazlkQndLaFRwRFp4cXB0Zk4zODF5aWxjVWRUcjRJUFMzMTBJY0dPTVpJMHFsX3J2d0VkSVVsVVVUUFRaY2Q0YzAxTEN1bTlGNEZUSjc5dkJ6STVGMlZ6ak5pTQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **Bengal Women vs Karnataka Women at Surat, Senior Women's T20 Trophy Elite, 26 Oct 2026 - BCCI**
-- Publisher: BCCI
-- Published: Mon, 05 Oct 2026 00:54:15 GMT
-- Article: https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGxLOEpuYTVqT3l1WTlUT0hWQnFYSU9sX2hHSEVYcUgwaUliOHlsQldMeGN5dDdhTTVBeVl0aVNQUVVieG12am5EdFZqSzVQMUtKaDRRTE5oSGZrZFNLcC05Z3lndjlYT0V1SURLRV8zazE2SVNyS3hDYXd2d0NrYURORG1OMUpxelg3b05yMmQ4aUdQVVY3Qnc5dGstR2xYM3ZyZWZB?oc=5&hl=en-US&gl=US&ceid=US:en
+5. **LIVE : CM Vijay | TVK | VS BABU Passed Away | Kolathur MLA | கொளத்தூர் MLA VS பாபு காலமானார் - Dailyhunt**
+- Publisher: Dailyhunt
+- Published: Fri, 20 Nov 2026 00:59:15 GMT
+- Article: https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFE3RGRfaXlsWWs1bmhTSjU5TFh5VUlUTU1FZm50U1RHdmpSLUppY195c25DTm5FNUNWZUJ5YkRsamJfd3E0UlNYakk1N1JjT0Z1RXNSejlPVEllMWpla1NXdUt5VndIelhSLTJ2Y0N3Nzd2b0tyUlZkRkwxR0NoS2dmTkxMcXpmUktEM3NrQkRNcUU5QkhuQXFiRnpuYUd6TnJ1OWNvc212dDNRQnlWa1NJMA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- Cricket Photos - BEN vs KAR, Group A Pictures Cricinfo
-  - Publisher: Cricinfo
+- MLA who defeated MK Stalin in Tamil Nadu’s Kolathur constituency dies of cardiac arrest; aged 75 Livemint
+  - Publisher: Livemint
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1huMjZNUFpaWEZBTnhGaGFqSFJsUUhtZi1NeHY0eWU4b3RsUnRXakVCN2ZMTG9hSEhsNXdLdm9OSUNFdm5lZFNRUk93YUlYSktCZFFuWjQ4bUFCUDBSMmhLUHBzQkplR0JfSGxrZFBXbU96R3JhSEpacDcxT1ZEcEt3cGxndTgzV2p4ZGpGSFN2Zkx4YmphSEgyNjNwMklUc2c5V01yenNwQQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- KAR 348/8 (49) vs BEN 355/7 (Prasidh Krishna 5(2) Shreyas Gopal 39(31)) | Karnataka vs Bengal, Group D, Vijay Hazare Trophy Elite 2026-27 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada Cricbuzz
-  - Publisher: Cricbuzz
+  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTllXQnAyUDNBU3F6bXc0cmVoYjN3bUVjaFVZelQtRkJ5TzBOTkpIRjJDQXRKMWY4SWdzRkF3R19JcVZFcFdsSmJnemVnUzZLaEg0cVhOUHF4eXdnQURKcWxYUGxKRTZRWEs0MUJmUEVmTVVRdUFWNF9JelJQdDVvNUFnSTJqNVBxaUMtMUhQOTZuOTl5U0VPVFZRMmxqTkxmaUJSRkpHdTlXc1B6RTNRd3NUTE5tXzZwTFl0cGRSQVJFX1BTcHhTYUhoZkZydXRPQ3E5ek9QY9IB3AFBVV95cUxNeU9jY3ZlVzZXal9OeWFMaWx5N1cybzBPc08wSW5rai1ZblhwQXRTc2RKMkZoWGVmS0otaDJnZVpfUTEtVVdyM0VwWGU0N0RSZjF4RTFNZ0dDUzVzREpMWnUyUnNpN1ZaN1VPQ3YtWDhoYzlScUFnVkpQb3JWdkIyZ2pKMGJTbVFOSWowSVRLcVVmWTZJYjdTVmNjMDN2c1hCWUFJXzNQdEFJRHRJQTZHcExyRWpiYndNZGxkaGlXY2RwbnVYbVdxUnNIUzZpVS1SelpkWXF6T3V0QkZr?oc=5&hl=en-US&gl=US&ceid=US:en
+- Kolathur TVK MLA VS Babu Who Defeated MK Stalin In 2026 Polls Passes Away ETV Bharat
+  - Publisher: ETV Bharat
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFdVSURjTFlkWFhBTEpNak1zcVVQSV8yUlJvSzVmVFEtWUJ3V25RSDloWnVkVnFIblYwN1BfakZkREl0U0ktSjFTSWRNUVJQMTJzVWtoTzNLVUdCOFkzZERVZWd4V2E1ckt5eGUxV1pIdVJ5SE96c3BxRTQ2MDh5bG8tU1MyMnJCQU1QalZlS3pQMjlHSURHN19pSUw2NV9TZVE3NTI5OA?oc=5&hl=en-US&gl=US&ceid=US:en
-- Syed Mushtaq Ali Trophy: Abhimanyu Easwaran to captain as Bengal name 19-member squad The Times of India
-  - Publisher: The Times of India
+  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjZIQS1xVHFSWlpCZnhQdXh3YVY2QTBZa29NRHRpd09aMmxxRGhVaWZVeUVHbTJyTTNYbFNYY0QtOElHekQtMUJtMG9oTFE0Yk9vR3d0TzhTeDVyNXVRUWs2OHU5WUN6WUMzQ1hVRldtYUNsVzJiWW44dl9CQlJCV3loTmg3aktLY2FJYnMtOW1ubTRNa2ZqTnoyajlCc3lYbDZsVTR3ZkNtczVVdDBnMlZNTlRubHBsVnJZ0gHAAUFVX3lxTE1faWxXOHAtcUVJMmF2eDk2TERfakVwY2pJRkp5TjBQLWFjUVFjUmFfQWNCaTZUY3FTdWRZTGFLdE5hUmVTY1IxdGN1ZGNadllUWkY3T0pkMUZsdWQwZ3pxV2YtRUxXY0lmN0FjZW1YcU9scURNZzJpaGc1TzJuZzZTbTRHSkhXOTVRS3JuV3hOTlFpRlllM2hpY3BpWVdwbGtPYWNiekRkc196UFNyeEk1bmNBNGl3MkJZdnk5d2czVA?oc=5&hl=en-US&gl=US&ceid=US:en
+- Chief Minister M K Stalin on Saturday inaugurated a ₹50.35 crore world-class ornamental fish trade centre at Kolathur, developed by the CMDA.
+  - Publisher: Instagram
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbmxDZm9OU3Q4MjhLeXI3NHA2UEpYV3dhUjYxNW1BMXRKd0NXOHU1VHdhRE1yek5FbDRFZVBVYW01MFZFeTVadkRlT3o3NmJJX0g4eEhHeGFIMHlqM2FidldMTmVINzk1TnJ5SFFRZ3VjRVhQRUFyRkk0a2tZQ09LZnVaSWViZDN4bW9QN3NCei0xZ0Z6QlJkYUJBdXBKSVgzWW1aRklmREZORThuQzZpd2VHZllrZ0N5VTdOcjEybFMxV2pKYnlGQUp4M05nSkpGMGFDd3Q4VlhodWVNa3B5NHdCbTl6a0VlQzBiU2tWZVo3cC1tWVZqempB0gH_AUFVX3lxTE1HQ1otUmtweFpQbTZfc2JYc1dqNm9FNEVxUDFqb2hkNWxBWlJQdWxWY0FqeG1wWFFLQ19ZVHVaT2R0Mk5Ga2M5ZmlOMkY1VjhIVnVJTGtrLW90ajZfdUJ2ZDh2Rm1yVDFRWGxYbFB4TXo3WFJPMFAyN2FLRjgtT0RKODJiYnNKdmJ4SGtwWnRJS0wzd2VCV24taWxURlVrcjF4MnR6dUJOY3k4ZHFlbkNaenFDRER4b3hqQ3pHUGpqcWgxYm1ITmJnd1lFVDJ2R1k5QnZpdnVsUnZXeVp6UUcwSTRoZDJpMzBVeGdzbnFnTVlFVTNsY1ROcmJmbVFGSQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- SMAT: Karnataka beat Bengal by 19 runs despite Sudip Gharami, Shahbaz Ahmed fifties The Times of India
-  - Publisher: The Times of India
+  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fMmJEMS1iNEdubi1XTndkTXk3RHdTQVlsQkdDeS1xanVtQWloVUlwVDRGOVBrNmx6OEFselo3ZTJFREdOWHdMZXpfRmFaRkE5Q3BsdjFB?oc=5&hl=en-US&gl=US&ceid=US:en
+- Spanning 15,945 sqm with 188 shops and five restaurants, the centre features modern facilities and aims to create Instagram
+  - Publisher: Instagram
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb2s4SjY0V2tVZHNwRm1Vb1RRdXNkb3ZxS0RPWTZjWmc5cXRJQlRBd1BSMzhWS1JpRGFkVUZFZEFubFhZenhiRTdVdVpMSWtFdlhRTzg5blJWY21MdTl1LWY0ZWpUZXJFRVJnMEVvSHltVHFsVktIaUVRZjdWMVlqM0cwellPRy1BdEtOc25ONmliSG1QdXFDU2szNHh0S1JhTGN6ZndmeUMyai1pNEU0NFJLYURsbU15aHpVcFpIeTc2V2M2YTcyc1lncGppa1QtVjFPRU9ERG9weTZUNV9PYzByd3dRMUnSAewBQVVfeXFMUDZ0SW5mVk5yYU01aGJhQkFFSHppNzAwZ2ExeVRFQ08wNkVUZDk1dWdFN2IwOEZ3Z3RLb0FOdlJfQzRzTHJnb2NfMW9BYlVlQTZDWmlMQlFlZFdJOFVaQ2gxTWJkbC1DVE0wUWs4N1NMdC1PcUJoSi1MenZ6VHBNdlJoVTFJMzlIYk1vd01DTThMN3NlUmt2YlpOVzU1d1F5bU8xWE5KQzJZOTZTOFotRmdDSTFXenlTS1RDZDVJaUVyWnhtdWVWblJkcTIySkdNak9sbmYyeG1Ta2RQWnhkTjFBT0lteTJCcUZSTmk?oc=5&hl=en-US&gl=US&ceid=US:en
-- Bengal Women vs Karnataka Women at Surat, Senior Women's T20 Trophy Elite, 26 Oct 2026 BCCI
-  - Publisher: BCCI
+  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fMmJEMS1iNEdubi1XTndkTXk3RHdTQVlsQkdDeS1xanVtQWloVUlwVDRGOVBrNmx6OEFselo3ZTJFREdOWHdMZXpfRmFaRkE5Q3BsdjFB?oc=5&hl=en-US&gl=US&ceid=US:en
+- Governor Arlekar, CM Vijay, political leaders condole death of Kolathur MLA VS Babu DT Next
+  - Publisher: DT Next
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGxLOEpuYTVqT3l1WTlUT0hWQnFYSU9sX2hHSEVYcUgwaUliOHlsQldMeGN5dDdhTTVBeVl0aVNQUVVieG12am5EdFZqSzVQMUtKaDRRTE5oSGZrZFNLcC05Z3lndjlYT0V1SURLRV8zazE2SVNyS3hDYXd2d0NrYURORG1OMUpxelg3b05yMmQ4aUdQVVY3Qnc5dGstR2xYM3ZyZWZB?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ0FyMTI2QUtTcDFZY0hpVUNLOWVKODJKRWhTYzlsVFZDSEh6QXQyRzhncXpYWkNCVDFjTFY1aU9xMlVEaXRlWG5RcjNJUW9ZWk5ieXo3a28zSEtHOC1UVVdBM0pJdzZMR3ZzLVhLYWJXWHFRZk9ScTZFUzc5RXN4YS1LNHdPUFNfQTM1M0hxMkdQRWpCanA1ZEJNajR3cXk5aVBvdkhtVVdFc0lUVWdOckxXNW80WFppU1HSAccBQVVfeXFMTjhneFFVeWhCcGt0eTUyYmNVaGJZS0xobkh4c1c4U0J5dFlMOXdXcThPbVh4SHJjWDQ4QUcwZngxcEFZMlBRNEVNN09nb05ydncwNS1LQWlrSDJ0dmZTZVRoSmt3VzBnZjZKSUNqazlkQndLaFRwRFp4cXB0Zk4zODF5aWxjVWRUcjRJUFMzMTBJY0dPTVpJMHFsX3J2d0VkSVVsVVVUUFRaY2Q0YzAxTEN1bTlGNEZUSjc5dkJ6STVGMlZ6ak5pTQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- LIVE : CM Vijay | TVK | VS BABU Passed Away | Kolathur MLA | கொளத்தூர் MLA VS பாபு காலமானார் Dailyhunt
+  - Publisher: Dailyhunt
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFE3RGRfaXlsWWs1bmhTSjU5TFh5VUlUTU1FZm50U1RHdmpSLUppY195c25DTm5FNUNWZUJ5YkRsamJfd3E0UlNYakk1N1JjT0Z1RXNSejlPVEllMWpla1NXdUt5VndIelhSLTJ2Y0N3Nzd2b0tyUlZkRkwxR0NoS2dmTkxMcXpmUktEM3NrQkRNcUU5QkhuQXFiRnpuYUd6TnJ1OWNvc212dDNRQnlWa1NJMA?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 98 words
+**Estimated narration:** 99 words
 
-HOOK: Here's what happened: Cricket Photos - BEN vs KAR, Group A Pictures - Cricinfo.
+HOOK: Here's what happened: Who was VS Babu? MLA who defeated MK Stalin in Tamil Nadu’s Kolathur constituency dies of cardiac arrest; aged 75 - Livemint.
 
 REPORTED DETAILS:
-Cricket Photos - BEN vs KAR, Group A Pictures Cricinfo
-KAR 348/8 (49) vs BEN 355/7 (Prasidh Krishna 5(2) Shreyas Gopal 39(31)) | Karnataka vs Bengal, Group D, Vijay Hazare Trophy Elite 2026-27 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada Cricbuzz
-Syed Mushtaq Ali Trophy: Abhimanyu Easwaran to captain as Bengal name 19-member squad The Times of India
-SMAT: Karnataka beat Bengal by 19 runs despite Sudip Gharami, Shahbaz Ahmed fifties The Times of India
+MLA who defeated MK Stalin in Tamil Nadu’s Kolathur constituency dies of cardiac arrest; aged 75 Livemint
+Kolathur TVK MLA VS Babu Who Defeated MK Stalin In 2026 Polls Passes Away ETV Bharat
+Chief Minister M K Stalin on Saturday inaugurated a ₹50.35 crore world-class ornamental fish trade centre at Kolathur, developed by the CMDA.
+Spanning 15,945 sqm with 188 shops and five restaurants, the centre features modern facilities and aims to create Instagram
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in bengal cricket team vs karnataka cricket team? Here are the reported details. Follow InfoRush for more.
+What happened in கொளத்தூர்? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -88,79 +92,89 @@ What happened in bengal cricket team vs karnataka cricket team? Here are the rep
 
 ---
 
-## Sports: sky sports darts
-**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: kn654
+**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **World Darts Championship: Beau Greaves dominates James Wade to become second woman ever to reach second round at Alexandra Palace - Sky Sports**
-- Publisher: Sky Sports
-- Published: Sun, 13 Dec 2026 13:57:18 GMT
-- Article: https://news.google.com/rss/articles/CBMiigJBVV95cUxQVHR0VU0wWnhxb2ZoQ0lyOTQ3SFdhd1JYQUcyczZTcFZ4NldaLS16R3dzdHlld1BIZjlMRC1rOEFGQzNfTXZGRjBjRlp4MkN1VzdEbVc2UVM0THdocnV5cW1HOHMtRTFwRUtBMkFKYXhCZHZwQkRrdEZyRTVGWkxrRGNyUElERW5NLWtxN0ZwYmtNbVdTTU9Kd3JUajFQTmNBZUtFejBmVVhsUXZGM3dnTjhJSW44bHJYOFcxdGtxMW15UGNpYktFRGhYSUlfSWFsMHppV3gxV1Rnd2lEbHVIMllDa0hiTFREVmFXOVJUd29PQ2pqYnZGZ04zSUJ5ZHlPOFFwbzU3NlhwZw?oc=5
+1. **Kerala Lottery Result Today: Karunya Plus KN-654 ₹1 Crore D… - theopenpress.in**
+- Publisher: theopenpress.in
+- Published: Thu, 17 Dec 2026 03:26:00 GMT
+- Article: https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXNsc3dZbW92TkwwLXFJb3ZybHVCbWJ2RjRhb0VFVU9hWWFOSDk2cFdUN24yZXY0S3JqWTI5RVVsaGM2ZTUyTzdLeHBnTVZyQmVyUWMtdE14alhmbTJvTDRMalh2YS1iOWp3Vm14dURmOEo2YnVveXlPbmd0NTdaZUM1Si1YeGZJMlhwNF9uZ3FSUmJ0THR2ZVE0RVU?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Luke Humphries denied 'dream final' with Luke Littler at World Darts Championships but focused on making history - Sky Sports**
-- Publisher: Sky Sports
-- Published: Wed, 16 Dec 2026 12:37:34 GMT
-- Article: https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWXNRcUJycEtXeDJMSmdJZTlLaDUyM1ZINlpRM2QzOXlIemhlcEJyclpndTJrYzIwZjBBaG40bEc5RVdwcjBlS3FuR0x0cEMtbG14dzkzSF9NcE5sV1JrMkM3MW05a0xfSDJTcjhGYnN6YkNyY1VWVm14cmNFYUFFbTJPelNkbVd4UjdOcENnWjBZdjZZZ0phcGhUeWdlbm5lb0xfVUE0ZUxacmR4THZidE95MXpDQkRpZTN4SDZjMlVvZGY1R05lZTQ1ckFhSG1nVEVuZHIxV0lvUHFIQzVCR3A1c1lPeWwyQll3Tg?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Kerala Lottery Results Today (17-12-2026) LIVE At 3PM, Karunya Plus KN 654: Who Wins Rs 1 Crore? Winners List - Goodreturns**
+- Publisher: Goodreturns
+- Published: Thu, 17 Dec 2026 09:18:47 GMT
+- Article: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM0JRSDM0eWRvblFKNGJBcDI4eWpaMzZCekZFNTJ4anFPMmxyNDBGNWFwcEZ0bG5ya3A5SmRlc1A3VTktcUtFT1JMbUJ0ZExkZTlpMGUzakVXUU1JY21JZnRmdVFiczVqeXdXd2RJOGJlU1RJcWVBSHJoS2xucnJFdXFFNmJUdjE4RnE2a2RUZjhYV25WSUtNWUVDOU42V3BPWGxwNWQ1ck1FVi0wWm5sX01DaXNhMnkyYjlaVWY3azV0NGFBRnBhSnlzZ1NDM013czc4RVF3Uk9BR1RQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Kaya Baysal says Luke Littler is 'entitled to his opinion' after world No 1 questioned teens' decision to represent Turkey - Sky Sports**
-- Publisher: Sky Sports
-- Published: Thu, 10 Dec 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMDZSS3hxUnhkblM0SlB3ZWNaVURaZVNwNG1vMzRmTGNsSnIzV2l4VnBDTnBpMmZRWnZ6bUs0dDFHVm1KT2hkM01FaGJUdFNfMWkzdkl3MlJfR2hpSUdJelVqZWVQVzlIMno4YnE3dWlZZ2tGSGVSNzhwdGhEcmhfMG14Slk2clMzSzZwTThuSjRCUVNobGNaOXFzR0UwNzRhQ215S0RqcGNaWVlDcWxDanZPbV9LLWRYeFI5YWxIWHktSXVGMGpSaFB3Q3lOQUE1Q2xyc1BRdHhPNTdUMHhrMDgwdWpTcE9yUUlqR2VBYW9lR2F3cl9NLXF6LUtidw?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **Kerala Lottery Result Today 17/12/2026: Karunya Plus KN-654 Winning Numbers Out, Check Rs 1 Crore Winner - Asianet Newsable**
+- Publisher: Asianet Newsable
+- Published: Thu, 17 Dec 2026 09:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaGo2d253SmxaWUlIdFprdWVPRVRfcjZOWDZVUUJlc2hkOUp3VUxYT01GcEFBRG5JeEw2R21PUkZKdWVVOU9BM21jQi1RT21vTjFBLW1WOEZQOVA0QkVKaG4yMEdzMkJ6UDdOZHljQnc2VWZORTg5dHpyUkVsdVByY0tBREt3YWhSWVpjN0JzT0NoZ1d5Si1NZUJVdm1uUDAyYlBZQmRCT2ZMS05jaHhlWjBEeGlQeW93V25UcTNia1RyV2RGYnd6a2RqVDlmNW5FeFFWejR6Y3ZLUDg4aWJvcnhjd09OX05ZZXVCTUFNZ3R5Q0dhQ05oamczTdIBgAJBVV95cUxQM0tPVUN3WVpHenM0SWI2T2dOV2hBcFBsby05NzdzWmxzOGJmQm9kT21XWlMxWDMwM0FHaGQtSXAtMHRUM1VSemx3cDlZV0NSdHZtRnRBd09ERWw5bTRSVHphczNWWV9Ub3FmRmFYYXA4X2RnN1hrUFNKRUZpWmlteTBtQTNSU3BPU3JDMFc0cl9SdnZoRHpGQjh5OTEzUHp6WGxQbTRaeU5WNWJjb1VKT3BqNkdOd0FBWG1PUG1meUJLRV9rQjJTM0ppNFV6VWhlbzdXZG41VlVZc1l1c3JZLWFZcXZvX1hjN3lOY1BTZFdRSWVsZVZhWkVDbVVYdTVv?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **Premier League Darts increased to 10 players with new format revealed - Sky Sports**
-- Publisher: Sky Sports
-- Published: Wed, 09 Dec 2026 12:15:20 GMT
-- Article: https://news.google.com/rss/articles/CBMitgFBVV95cUxPTmRkdFdaWC1tZ2VNNW1oM0lCWDNtUVVlX2lOV0RPLWVUemYxZ09zUTd6SnJRTVdqanllcHVma2FZWWZHZ09aWklpR3ktMnNORlJMNTdXbVRJd3Q5NFcyc3pqMzZZY1plVVQ5UnEycG5LcktzaGxWRlVQZzF2SW9UdDdvTU93MEhKeC1SOXZyZzBWV1ZTRU1aanh5dE1UaGZGVnlleDBPVHljWi1ock5aZGVhd05BQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **Kerala Lottery Result Today: Karunya Plus KN-654 Draw at 3 PM, ₹1 Crore Jackpot; Winning Numbers Awaited - theopenpress.in**
+- Publisher: theopenpress.in
+- Published: Thu, 17 Dec 2026 09:33:00 GMT
+- Article: https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0tLOUFmdC1YV3p3N05uNkN3Q3RlVWxFdjI1YnlwcllBUC1XeXhmQjZkbk5ONGIyNHJQOWwwVDVhS2VhTDM3VFJtUENabjd1V0s4ZHJER3Z2TmQ4UkR5MFFEV1JqYXBfR3kzbUlkOUI4SjB0blh6MlZyVmhtMVFKbEhFYWF1dVNSQkhPd0RKS2ZOQzA4dFd0dDdfNF9LcTg?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **Drayton backs decision to ditch golf after debut win - Sky Sports**
-- Publisher: Sky Sports
-- Published: Sun, 13 Dec 2026 01:08:49 GMT
-- Article: https://news.google.com/rss/articles/CBMi_gFBVV95cUxQT194eXhfc0ozU29kSUdCdnV4T2xEdEVUc1FYaWxhN0V5MkZIdUpreldINEVhLWRnVTdXRk5TcjU2LVU0c3hvNmtsRzlaQlVxdjBGem5uWDZWdTVLTzFqUV9xX1R0VGlqa2o3Z0o4RkpUTmlhUmZ6SHd2aDJaZmlRRHJMQlpRdlIyWG1RSTBpOVNCWGZoTGIzWUhuaFRBSzYxdVF1ZzJ2ekYxcURYWHl1Rk9QV1NiWEY4NFlIWmdNbUdoeEh3SGdJME1HUGdZTWxSQ0ZrZkhfR2JfU0NHTHJlc2pOMlV0NzRHc0J4NlJ5UVIyY2x2QUVCM1FHNkxrdw?oc=5&hl=en-US&gl=US&ceid=US:en
+5. **Kerala Lottery Karunya Plus KN-654 Result Today, December 17: Rs 1 Crore Jackpot; Check Draw Time and Details - Asianet Newsable**
+- Publisher: Asianet Newsable
+- Published: Thu, 17 Dec 2026 03:18:22 GMT
+- Article: https://news.google.com/rss/articles/CBMigAJBVV95cUxNbEphTWtrZWtldG1hcHVxMU5kT013QUFOUl9kaW1ORlZZd0tkMkZJc1Vka3V2bjE5TFBoNjY3cjQ4NmxqbGc1cjJvS1F4ZWZqeWhpaC1Ea0dmcHJDeE1jTEpyWEEwVG9ydUJmLUxvcW1uQVdxTlBCNXlaeldwbmU1WDVtUjE1UE1Lb1AySWRxdkJIRFFxUmE5TlY3MnhoVnVDRDBiZk9jY1BqanFLUFE2a3ZRck95WUVoUVVCOFA3bEh2dWcyMWNkd2I1Sml4b2ZWVUIyWEh3ZE5DR2FnQ1NBUXdJUDRKMUtORlVsaXVXUlQ0TWdsTjNSQ1JEVzFDWXJt0gGGAkFVX3lxTE5fNjVDOHZja24yeFVULWJoeDJqWlIzVVF6RUxELTdZbUxId3BGY2JXN3AyRXJaZmkzdi1MVUlSNHdsRDg0WjRIMVFLWVFnNFdaR2M4U3l4alUzVzJycnBabGRXWVQtV2RHVktPaUlKQWZXY3hacDY3SEFjSGx1M1RXSjVVRzltYkJ0bUEwTjBaQ1RGc2ZJVGdad2JtYVpaVHppVk9KVE9oMmE5aWk2QURUNmY1YjNvc1lUU3d4MVJjRmRneWl0Y242SmhGTExiMFhIeDB4U04tT0pKckRjX0dfWERzOGFKMTZPcVdGdkdIRVRRdFh6dXpZczhSZmE1dVNuRHBEcWc?oc=5&hl=en-US&gl=US&ceid=US:en
 
-6. **World Darts Championship: Phil Taylor beats Raymond van Barneveld to Rivals Reunited title as curtain raised on 2027 tournament - Sky Sports**
-- Publisher: Sky Sports
-- Published: Thu, 10 Dec 2026 22:32:32 GMT
-- Article: https://news.google.com/rss/articles/CBMiggJBVV95cUxOWEwxbWtLaThyNVVldlE2LVR1WVpNaW5VQ1Bhc2RBUzFiQ3h5OHdyS0xoYnBBbF9ycTZQRTFJcUV0WS10TUVqWW5IclJCOXhmSE5sYm5uckFwRHlXWDZjRXVLc1VCa2hfdzlFQXRJUlZxMXhVT2VmNDNWUU5iSWRZQ1BkNDVodkV3TnBrLTVkZGlyNk55M3dTR2V3ZW1sVlRhd2lyTXRkQTRBVVYzWnNFdVpIVkdfb1VWaks2RGgwSEtnQklhNzRpY1hIV2RoYW16bVdTbXVuYVEySlhmRk02SHNKV3VGamo2UDFpaDJ5RUt5NC03bVdrd2o3a0FJVzlDRHc?oc=5
+6. **Kerala Lottery Result Today: Karunya Plus KN-654 ₹1 Crore J… - theopenpress.in**
+- Publisher: theopenpress.in
+- Published: Thu, 17 Dec 2026 09:59:00 GMT
+- Article: https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEI4MHVoUGRjNGlWRmFpQTFBRG5tNV9ZODNCeGxsckh2c2ZvOHYtLUlQQ0QySXd2U0xtdmpTdmQ3d2FES3NGY2VCZ05jbXVvY2dUcDJZYlgyYlA3VHdOaEJjWHB4bFRzRXdPT05BU3R0dWxGMlVycnU2d3dOODFCeWJzbkFrWkVCb1Azbk5Oa21ZcTZiaGc?oc=5
+
+7. **Kerala Lottery Today: ₹1 Crore Karunya Plus Jackpot Up for Grabs! KN-654 Draw at 3 PM, Check Prize Details - theopenpress.in**
+- Publisher: theopenpress.in
+- Published: Thu, 17 Dec 2026 07:28:00 GMT
+- Article: https://news.google.com/rss/articles/CBMilAFBVV95cUxNMXJTNXI2c05LU1dOaV9lRHo0VEVfWWUzLTBMUFlqazU2TVRGNnRvN3oxR3FKTnBFaHJ5N2g1TjZXSlFUWUlmbmM0ODhfTUpmSGE1dGtwcnp5SDdtM2RJTU9kQVJwSktvZ3BZeU5feW5acFJ2R3pjSEIxVXp2RXVRU0xMLXRoTUQ4RGtFRU5DeGFaUm8z?oc=5
+
+8. **Karunya Plus Kerala Lottery Results - Goodreturns**
+- Publisher: Goodreturns
+- Published: Tue, 01 Jul 2025 09:45:31 GMT
+- Article: https://news.google.com/rss/articles/CBMidkFVX3lxTE0zekIyVUtWQzBMc0hPazNhWV9hNUVTRW5PTDVGN0Z3SktISGMwZmhuWk9aMjgwSklqSVI5QkZDdzh1QXl1ZTBZZjZGV1pOZ2VUUl85d1Z2aFpJZDFPQ1B1aklRNmpPYTRNZ1VpSFhnaHNYMTlSYWc?oc=5
 
 ### Extracted information
-- World Darts Championship: Beau Greaves dominates James Wade to become second woman ever to reach second round at Alexandra Palace Sky Sports
-  - Publisher: Sky Sports
+- Kerala Lottery Result Today: Karunya Plus KN-654 ₹1 Crore D… theopenpress.in
+  - Publisher: theopenpress.in
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiigJBVV95cUxQVHR0VU0wWnhxb2ZoQ0lyOTQ3SFdhd1JYQUcyczZTcFZ4NldaLS16R3dzdHlld1BIZjlMRC1rOEFGQzNfTXZGRjBjRlp4MkN1VzdEbVc2UVM0THdocnV5cW1HOHMtRTFwRUtBMkFKYXhCZHZwQkRrdEZyRTVGWkxrRGNyUElERW5NLWtxN0ZwYmtNbVdTTU9Kd3JUajFQTmNBZUtFejBmVVhsUXZGM3dnTjhJSW44bHJYOFcxdGtxMW15UGNpYktFRGhYSUlfSWFsMHppV3gxV1Rnd2lEbHVIMllDa0hiTFREVmFXOVJUd29PQ2pqYnZGZ04zSUJ5ZHlPOFFwbzU3NlhwZw?oc=5
-- Luke Humphries denied 'dream final' with Luke Littler at World Darts Championships but focused on making history Sky Sports
-  - Publisher: Sky Sports
+  - Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXNsc3dZbW92TkwwLXFJb3ZybHVCbWJ2RjRhb0VFVU9hWWFOSDk2cFdUN24yZXY0S3JqWTI5RVVsaGM2ZTUyTzdLeHBnTVZyQmVyUWMtdE14alhmbTJvTDRMalh2YS1iOWp3Vm14dURmOEo2YnVveXlPbmd0NTdaZUM1Si1YeGZJMlhwNF9uZ3FSUmJ0THR2ZVE0RVU?oc=5&hl=en-US&gl=US&ceid=US:en
+- Kerala Lottery Results Today (17-12-2026) LIVE At 3PM, Karunya Plus KN 654: Who Wins Rs 1 Crore?
+  - Publisher: Goodreturns
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWXNRcUJycEtXeDJMSmdJZTlLaDUyM1ZINlpRM2QzOXlIemhlcEJyclpndTJrYzIwZjBBaG40bEc5RVdwcjBlS3FuR0x0cEMtbG14dzkzSF9NcE5sV1JrMkM3MW05a0xfSDJTcjhGYnN6YkNyY1VWVm14cmNFYUFFbTJPelNkbVd4UjdOcENnWjBZdjZZZ0phcGhUeWdlbm5lb0xfVUE0ZUxacmR4THZidE95MXpDQkRpZTN4SDZjMlVvZGY1R05lZTQ1ckFhSG1nVEVuZHIxV0lvUHFIQzVCR3A1c1lPeWwyQll3Tg?oc=5&hl=en-US&gl=US&ceid=US:en
-- Kaya Baysal says Luke Littler is 'entitled to his opinion' after world No 1 questioned teens' decision to represent Turkey Sky Sports
-  - Publisher: Sky Sports
+  - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM0JRSDM0eWRvblFKNGJBcDI4eWpaMzZCekZFNTJ4anFPMmxyNDBGNWFwcEZ0bG5ya3A5SmRlc1A3VTktcUtFT1JMbUJ0ZExkZTlpMGUzakVXUU1JY21JZnRmdVFiczVqeXdXd2RJOGJlU1RJcWVBSHJoS2xucnJFdXFFNmJUdjE4RnE2a2RUZjhYV25WSUtNWUVDOU42V3BPWGxwNWQ1ck1FVi0wWm5sX01DaXNhMnkyYjlaVWY3azV0NGFBRnBhSnlzZ1NDM013czc4RVF3Uk9BR1RQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- Kerala Lottery Result Today 17/12/2026: Karunya Plus KN-654 Winning Numbers Out, Check Rs 1 Crore Winner Asianet Newsable
+  - Publisher: Asianet Newsable
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMDZSS3hxUnhkblM0SlB3ZWNaVURaZVNwNG1vMzRmTGNsSnIzV2l4VnBDTnBpMmZRWnZ6bUs0dDFHVm1KT2hkM01FaGJUdFNfMWkzdkl3MlJfR2hpSUdJelVqZWVQVzlIMno4YnE3dWlZZ2tGSGVSNzhwdGhEcmhfMG14Slk2clMzSzZwTThuSjRCUVNobGNaOXFzR0UwNzRhQ215S0RqcGNaWVlDcWxDanZPbV9LLWRYeFI5YWxIWHktSXVGMGpSaFB3Q3lOQUE1Q2xyc1BRdHhPNTdUMHhrMDgwdWpTcE9yUUlqR2VBYW9lR2F3cl9NLXF6LUtidw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Premier League Darts increased to 10 players with new format revealed Sky Sports
-  - Publisher: Sky Sports
+  - Link: https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaGo2d253SmxaWUlIdFprdWVPRVRfcjZOWDZVUUJlc2hkOUp3VUxYT01GcEFBRG5JeEw2R21PUkZKdWVVOU9BM21jQi1RT21vTjFBLW1WOEZQOVA0QkVKaG4yMEdzMkJ6UDdOZHljQnc2VWZORTg5dHpyUkVsdVByY0tBREt3YWhSWVpjN0JzT0NoZ1d5Si1NZUJVdm1uUDAyYlBZQmRCT2ZMS05jaHhlWjBEeGlQeW93V25UcTNia1RyV2RGYnd6a2RqVDlmNW5FeFFWejR6Y3ZLUDg4aWJvcnhjd09OX05ZZXVCTUFNZ3R5Q0dhQ05oamczTdIBgAJBVV95cUxQM0tPVUN3WVpHenM0SWI2T2dOV2hBcFBsby05NzdzWmxzOGJmQm9kT21XWlMxWDMwM0FHaGQtSXAtMHRUM1VSemx3cDlZV0NSdHZtRnRBd09ERWw5bTRSVHphczNWWV9Ub3FmRmFYYXA4X2RnN1hrUFNKRUZpWmlteTBtQTNSU3BPU3JDMFc0cl9SdnZoRHpGQjh5OTEzUHp6WGxQbTRaeU5WNWJjb1VKT3BqNkdOd0FBWG1PUG1meUJLRV9rQjJTM0ppNFV6VWhlbzdXZG41VlVZc1l1c3JZLWFZcXZvX1hjN3lOY1BTZFdRSWVsZVZhWkVDbVVYdTVv?oc=5&hl=en-US&gl=US&ceid=US:en
+- Kerala Lottery Result Today: Karunya Plus KN-654 Draw at 3 PM, ₹1 Crore Jackpot; Winning Numbers Awaited theopenpress.in
+  - Publisher: theopenpress.in
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxPTmRkdFdaWC1tZ2VNNW1oM0lCWDNtUVVlX2lOV0RPLWVUemYxZ09zUTd6SnJRTVdqanllcHVma2FZWWZHZ09aWklpR3ktMnNORlJMNTdXbVRJd3Q5NFcyc3pqMzZZY1plVVQ5UnEycG5LcktzaGxWRlVQZzF2SW9UdDdvTU93MEhKeC1SOXZyZzBWV1ZTRU1aanh5dE1UaGZGVnlleDBPVHljWi1ock5aZGVhd05BQQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- Drayton backs decision to ditch golf after debut win Sky Sports
-  - Publisher: Sky Sports
+  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0tLOUFmdC1YV3p3N05uNkN3Q3RlVWxFdjI1YnlwcllBUC1XeXhmQjZkbk5ONGIyNHJQOWwwVDVhS2VhTDM3VFJtUENabjd1V0s4ZHJER3Z2TmQ4UkR5MFFEV1JqYXBfR3kzbUlkOUI4SjB0blh6MlZyVmhtMVFKbEhFYWF1dVNSQkhPd0RKS2ZOQzA4dFd0dDdfNF9LcTg?oc=5&hl=en-US&gl=US&ceid=US:en
+- Kerala Lottery Karunya Plus KN-654 Result Today, December 17: Rs 1 Crore Jackpot; Check Draw Time and Details Asianet Newsable
+  - Publisher: Asianet Newsable
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi_gFBVV95cUxQT194eXhfc0ozU29kSUdCdnV4T2xEdEVUc1FYaWxhN0V5MkZIdUpreldINEVhLWRnVTdXRk5TcjU2LVU0c3hvNmtsRzlaQlVxdjBGem5uWDZWdTVLTzFqUV9xX1R0VGlqa2o3Z0o4RkpUTmlhUmZ6SHd2aDJaZmlRRHJMQlpRdlIyWG1RSTBpOVNCWGZoTGIzWUhuaFRBSzYxdVF1ZzJ2ekYxcURYWHl1Rk9QV1NiWEY4NFlIWmdNbUdoeEh3SGdJME1HUGdZTWxSQ0ZrZkhfR2JfU0NHTHJlc2pOMlV0NzRHc0J4NlJ5UVIyY2x2QUVCM1FHNkxrdw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxNbEphTWtrZWtldG1hcHVxMU5kT013QUFOUl9kaW1ORlZZd0tkMkZJc1Vka3V2bjE5TFBoNjY3cjQ4NmxqbGc1cjJvS1F4ZWZqeWhpaC1Ea0dmcHJDeE1jTEpyWEEwVG9ydUJmLUxvcW1uQVdxTlBCNXlaeldwbmU1WDVtUjE1UE1Lb1AySWRxdkJIRFFxUmE5TlY3MnhoVnVDRDBiZk9jY1BqanFLUFE2a3ZRck95WUVoUVVCOFA3bEh2dWcyMWNkd2I1Sml4b2ZWVUIyWEh3ZE5DR2FnQ1NBUXdJUDRKMUtORlVsaXVXUlQ0TWdsTjNSQ1JEVzFDWXJt0gGGAkFVX3lxTE5fNjVDOHZja24yeFVULWJoeDJqWlIzVVF6RUxELTdZbUxId3BGY2JXN3AyRXJaZmkzdi1MVUlSNHdsRDg0WjRIMVFLWVFnNFdaR2M4U3l4alUzVzJycnBabGRXWVQtV2RHVktPaUlKQWZXY3hacDY3SEFjSGx1M1RXSjVVRzltYkJ0bUEwTjBaQ1RGc2ZJVGdad2JtYVpaVHppVk9KVE9oMmE5aWk2QURUNmY1YjNvc1lUU3d4MVJjRmRneWl0Y242SmhGTExiMFhIeDB4U04tT0pKckRjX0dfWERzOGFKMTZPcVdGdkdIRVRRdFh6dXpZczhSZmE1dVNuRHBEcWc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 102 words
+**Estimated narration:** 79 words
 
-HOOK: Here's what happened: World Darts Championship: Beau Greaves dominates James Wade to become second woman ever to reach second round at Alexandra Palace - Sky Sports.
+HOOK: Here's what happened: Kerala Lottery Result Today: Karunya Plus KN-654 ₹1 Crore D… - theopenpress.in.
 
 REPORTED DETAILS:
-World Darts Championship: Beau Greaves dominates James Wade to become second woman ever to reach second round at Alexandra Palace Sky Sports
-Luke Humphries denied 'dream final' with Luke Littler at World Darts Championships but focused on making history Sky Sports
-Kaya Baysal says Luke Littler is 'entitled to his opinion' after world No 1 questioned teens' decision to represent Turkey Sky Sports
-Premier League Darts increased to 10 players with new format revealed Sky Sports
+Kerala Lottery Result Today: Karunya Plus KN-654 ₹1 Crore D… theopenpress.in
+Kerala Lottery Results Today (17-12-2026) LIVE At 3PM, Karunya Plus KN 654: Who Wins Rs 1 Crore?
+Kerala Lottery Result Today 17/12/2026: Karunya Plus KN-654 Winning Numbers Out, Check Rs 1 Crore Winner Asianet Newsable
+Kerala Lottery Result Today: Karunya Plus KN-654 Draw at 3 PM, ₹1 Crore Jackpot; Winning Numbers Awaited theopenpress.in
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in sky sports darts? Here are the reported details. Follow InfoRush for more.
+What happened in kn654? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -180,7 +194,7 @@ What happened in sky sports darts? Here are the reported details. Follow InfoRus
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 39
+- Topics found: 38
 - Topics attempted: 2
 - Topics skipped: 0
 
