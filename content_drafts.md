@@ -1,81 +1,87 @@
 # InfoRush Content Drafts
-Generated: 2026-12-17 10:15:30 UTC
+Generated: 2026-12-18 09:55:07 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: கொளத்தூர்
+## World News: clat result 2027
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Who was VS Babu? MLA who defeated MK Stalin in Tamil Nadu’s Kolathur constituency dies of cardiac arrest; aged 75 - Livemint**
-- Publisher: Livemint
-- Published: Thu, 19 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTllXQnAyUDNBU3F6bXc0cmVoYjN3bUVjaFVZelQtRkJ5TzBOTkpIRjJDQXRKMWY4SWdzRkF3R19JcVZFcFdsSmJnemVnUzZLaEg0cVhOUHF4eXdnQURKcWxYUGxKRTZRWEs0MUJmUEVmTVVRdUFWNF9JelJQdDVvNUFnSTJqNVBxaUMtMUhQOTZuOTl5U0VPVFZRMmxqTkxmaUJSRkpHdTlXc1B6RTNRd3NUTE5tXzZwTFl0cGRSQVJFX1BTcHhTYUhoZkZydXRPQ3E5ek9QY9IB3AFBVV95cUxNeU9jY3ZlVzZXal9OeWFMaWx5N1cybzBPc08wSW5rai1ZblhwQXRTc2RKMkZoWGVmS0otaDJnZVpfUTEtVVdyM0VwWGU0N0RSZjF4RTFNZ0dDUzVzREpMWnUyUnNpN1ZaN1VPQ3YtWDhoYzlScUFnVkpQb3JWdkIyZ2pKMGJTbVFOSWowSVRLcVVmWTZJYjdTVmNjMDN2c1hCWUFJXzNQdEFJRHRJQTZHcExyRWpiYndNZGxkaGlXY2RwbnVYbVdxUnNIUzZpVS1SelpkWXF6T3V0QkZr?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **CLAT 2027 Result Link Activated at Consortiumofnlus.ac.in; Check Steps to Download UG, PG Scorecard - Shiksha.com**
+- Publisher: Shiksha.com
+- Published: Fri, 18 Dec 2026 09:34:23 GMT
+- Article: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbm1mOHU5RWxiZzhpWkh6Zk9WSGJrSTJvWXgyWXZTMm1YRWJuS3FRdlFma2IteG82QTl5Q1Fra3R4R0lYaUd0bFdzRHVKZnpxV1h1RGdiZGVpUGlGakd4NGpwaVFsNW9laGhocEJ6TXplZDNKWXAzTXVYT21fYVZpR2drVXNtWlNoUDZTNmU4ZmpVSVpTZS1QQXVBeE9aSmMydVhLWnV2NC1RR2o3WktmVUswZm9wYnVROU1jWE1BX1pQSHZkTGpsclZFZXZ5QjhkZDhqYmUtSWxuOU5G?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Kolathur TVK MLA VS Babu Who Defeated MK Stalin In 2026 Polls Passes Away - ETV Bharat**
-- Publisher: ETV Bharat
-- Published: Thu, 19 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjZIQS1xVHFSWlpCZnhQdXh3YVY2QTBZa29NRHRpd09aMmxxRGhVaWZVeUVHbTJyTTNYbFNYY0QtOElHekQtMUJtMG9oTFE0Yk9vR3d0TzhTeDVyNXVRUWs2OHU5WUN6WUMzQ1hVRldtYUNsVzJiWW44dl9CQlJCV3loTmg3aktLY2FJYnMtOW1ubTRNa2ZqTnoyajlCc3lYbDZsVTR3ZkNtczVVdDBnMlZNTlRubHBsVnJZ0gHAAUFVX3lxTE1faWxXOHAtcUVJMmF2eDk2TERfakVwY2pJRkp5TjBQLWFjUVFjUmFfQWNCaTZUY3FTdWRZTGFLdE5hUmVTY1IxdGN1ZGNadllUWkY3T0pkMUZsdWQwZ3pxV2YtRUxXY0lmN0FjZW1YcU9scURNZzJpaGc1TzJuZzZTbTRHSkhXOTVRS3JuV3hOTlFpRlllM2hpY3BpWVdwbGtPYWNiekRkc196UFNyeEk1bmNBNGl3MkJZdnk5d2czVA?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **CLAT 2027 Result Link (LIVE): Consortium of NLUS Result UG & PG Scorecard, Final Answer Key, Cut-off, Toppers - Careers360**
+- Publisher: Careers360
+- Published: Fri, 18 Dec 2026 07:29:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWVJaVHJKTklpNHZXSUQzU01zbTZHMDYyTDJYdTZLclhoRWJvMmRfaVBxeHk4RUFkYlJjS1lXa0oxeW5Bc1J0eDdhNWVrMGxkR3RtSFMwcTc2NElHZkl5TWpHUkRrVmp4NERVa0NkWU1oT09NUjdTQzk5WWdrWXlfYndkYmFvdEhlWXl4anNkN3djaTlhd3FQWWw1U29WREVsWnlxb1Z4VWdZN1VQekpHZW5RaXh4cVRyTE11TXhqWFJUVzJSOXBVMllXeWhRZmNBOW5XOXhJTE5vLXhUOGdMVlJQUjI?oc=5
 
-3. **Chief Minister M K Stalin on Saturday inaugurated a ₹50.35 crore world-class ornamental fish trade centre at Kolathur, developed by the CMDA. Spanning 15,945 sqm with 188 shops and five restaurants, the centre features modern facilities and aims to create - Instagram**
-- Publisher: Instagram
-- Published: Sat, 11 Oct 2025 07:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fMmJEMS1iNEdubi1XTndkTXk3RHdTQVlsQkdDeS1xanVtQWloVUlwVDRGOVBrNmx6OEFselo3ZTJFREdOWHdMZXpfRmFaRkE5Q3BsdjFB?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **Before CLAT 2027 Results, NLU Delhi Declares AILET 2027 Results - Careers360**
+- Publisher: Careers360
+- Published: Thu, 17 Dec 2026 09:08:00 GMT
+- Article: https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmszbW1HX2wxTFV0RnE2RE5pVHA5Mld1TzlITHlhRmN6OTlVRk5SY1Y3Um9rRGpqbzJKajBSTXB3UG9RSDRDdVlzYWNYcmtISXlTZVdOM2pVc3h5c0FUdnpzRkxaUTAzOEdLZ2VnemNoakhEQ2FRUmN5cHM1Y2FhbUlTZW9qZXdCTVdvUk5ORkhRVnlJWG1VWFpaeldHcTA?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **Governor Arlekar, CM Vijay, political leaders condole death of Kolathur MLA VS Babu - DT Next**
-- Publisher: DT Next
-- Published: Thu, 19 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ0FyMTI2QUtTcDFZY0hpVUNLOWVKODJKRWhTYzlsVFZDSEh6QXQyRzhncXpYWkNCVDFjTFY1aU9xMlVEaXRlWG5RcjNJUW9ZWk5ieXo3a28zSEtHOC1UVVdBM0pJdzZMR3ZzLVhLYWJXWHFRZk9ScTZFUzc5RXN4YS1LNHdPUFNfQTM1M0hxMkdQRWpCanA1ZEJNajR3cXk5aVBvdkhtVVdFc0lUVWdOckxXNW80WFppU1HSAccBQVVfeXFMTjhneFFVeWhCcGt0eTUyYmNVaGJZS0xobkh4c1c4U0J5dFlMOXdXcThPbVh4SHJjWDQ4QUcwZngxcEFZMlBRNEVNN09nb05ydncwNS1LQWlrSDJ0dmZTZVRoSmt3VzBnZjZKSUNqazlkQndLaFRwRFp4cXB0Zk4zODF5aWxjVWRUcjRJUFMzMTBJY0dPTVpJMHFsX3J2d0VkSVVsVVVUUFRaY2Q0YzAxTEN1bTlGNEZUSjc5dkJ6STVGMlZ6ak5pTQ?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **Is CLAT 2027 Result OUT? Latest Update by Consortium of NLUs - Careers360**
+- Publisher: Careers360
+- Published: Wed, 16 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMia0FVX3lxTFAwcXFmYmdOZmpJMlhNclFOM1hfanVaSzlDbWpTZGhBczRuY0FITm9NTUxDdHo1M0V5cy15Z0JoMXNJaDlCdzh1b0ctUXp3TG9KVklUZmtMUVpsZ3VxeFJRLW11TmJ6UmFuYVFB?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **LIVE : CM Vijay | TVK | VS BABU Passed Away | Kolathur MLA | கொளத்தூர் MLA VS பாபு காலமானார் - Dailyhunt**
-- Publisher: Dailyhunt
-- Published: Fri, 20 Nov 2026 00:59:15 GMT
-- Article: https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFE3RGRfaXlsWWs1bmhTSjU5TFh5VUlUTU1FZm50U1RHdmpSLUppY195c25DTm5FNUNWZUJ5YkRsamJfd3E0UlNYakk1N1JjT0Z1RXNSejlPVEllMWpla1NXdUt5VndIelhSLTJ2Y0N3Nzd2b0tyUlZkRkwxR0NoS2dmTkxMcXpmUktEM3NrQkRNcUU5QkhuQXFiRnpuYUd6TnJ1OWNvc212dDNRQnlWa1NJMA?oc=5&hl=en-US&gl=US&ceid=US:en
+5. **CLAT 2027 result date and time: Final answer key and scorecards to be released soon; check download steps here - India Today**
+- Publisher: India Today
+- Published: Wed, 16 Dec 2026 05:17:13 GMT
+- Article: https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQklwTUl2M2xsVm9LTFVfUDhhUktUTE4xTGpGRndBNUZsNWpWdHFxS1B6ZjFKY0RmTDRSWDIzTkwxR3E2WGgxZFZnWFFBZ0tnYlVoa21kaHhsVGhKTnhHTXNPQ1huUEQ3X0xKR1JSOUZxQ0k1TFo0Vy1RY2NCcUNvVmxXazYtN1lUNlZtNWxGLV82UFUwSWVGb2xsN2RmM21GVWRFZFozdDhBQUVwSlZTWHprY3JoczZlU3pXZlR5YVFIWDZ6dWJVeUp3WXByWFI0NWw1dmdPX1REMG95SEZsejBnd0JBeEs2WlBqSVpJTFpxdmM?oc=5&hl=en-US&gl=US&ceid=US:en
+
+6. **CLAT Result 2027 Live Updates: Result likely this week at consortiumofnlus.ac.in - The Indian Express**
+- Publisher: The Indian Express
+- Published: Fri, 18 Dec 2026 09:49:23 GMT
+- Article: https://news.google.com/rss/articles/CBMiywFBVV95cUxNWjNuTVNWZjQ3U0p0YXE3bHhCV3VwdW1NNFRGUUdjS1A5bkttdE9pbU4xVmpxZ0p2VlhCbFNVdHhvM25SODUtQmFXR09ZWE1TRGI4VVNTbk5mSE5vYlhJbDE2WG1JVnBrQnh5N1FQVlBWdWw0TGpfdTVoQ0toUTVHTExBSVg0VTJBdEVKTW1pemxTR2xETHJYakwyenZQVGZiWFJBdnNKbjFFbHpINnZyUUxWN1JLTkE4Yk5mY05qT21zTDF2MVJPcU9hY9IB0gFBVV95cUxNTF9GOVFaaEVWYXh2cm5XWlpFTnRjT1JKSG1OV3ZfaXE2a1kwTUFqWVdHRUZTUDMyUGMwLWRYaW0xeWJNWEwtVTlYS0g1dVoxcFByWVlMTVEtdGc5QTB3RkJfWm5VLXN2dm9aWnpzbHo2V0xYWXlIZmpKSERyTS1KUFV3TkROT0xSY1BzOHFaYXRoMTRjMk44OVczNURFUDA2S2M4dVZ5QXA0eWNONldOTnl3eDJaU1ZRQnBTVnNENVZpRlNvNEcwS2dZa2VHY0k1Unc?oc=5
+
+7. **CLAT Result 2027: What After Scorecard Release, Expected Cutoff, Counselling Process At NLUs - Jagran Josh**
+- Publisher: Jagran Josh
+- Published: Thu, 17 Dec 2026 11:40:44 GMT
+- Article: https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHBVSFViNHR6SzBsRlh2RkU0RUlwRFJIZjlWbnJvVWpOVlVnaWJtSElrc09PSkYwLUVjcjNJQmxvSHVETkdHTW1UdXNDM2JET2ExOVd2bk1MdzRibWZvNHJiTmlFZzZyM0o1bGN3eHAxNHk2WWlRREVBamVnMGdOSTBB0gGIAUFVX3lxTE1seTFZei1TRmd1VEhRcVlvbFRnRXZJWEZKenNPLTRxUjI4cXItLUNmdlg3WGs5dmZPbmhQdnhGem9GQ2RZNjZEZUhVXzBMRzBlbUVlNGl6UzN6MGluanF3Z3Q3b1dZRFRyMDAzZG5WVXRXcDFjbWZzbEduQnJ2YUJZbHVMbGJEb1o?oc=5
+
+8. **CLAT 2027 Result LIVE: Final Answer Key PDF (OUT), Consortium To Release UG, PG Scores Soon - NDTV**
+- Publisher: NDTV
+- Published: Fri, 18 Dec 2026 09:33:47 GMT
+- Article: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcU5mT090RV9HRWV1UlNEMHBCLVdSalBlY3JCb0JJSzgteDNiQ3dhZEpIWTZBZHEwRnJLRTVDNGQyS2RlUlktZEw0ZGU5Q1dacXFLMUxXNkoyeFpubUxLYW1EVDZoaDFFNmVjeVVPeXZOeUpubmxzLVZ4cmxfMFcxSWlxZlhLMnN3QU5URUc5UXRzVU10NDU5QjhVQk9PLW5CdEpNNzRsY3ozcTM5bXh1d3oyMFJ3cDVaZzFLSjBKYjlTeW12cTRoUFEyOWVxUUVJUkh3VXA0SFlVNFnSAeMBQVVfeXFMT1hPSGNxaWNjSnNSZnFsd0F6Z0loMEhnSy1lWEVzcWk3anJXQ2ZVTjFnQzMyZkdsSFJiNDBzMGRqTm8zbEc1YkpLMi1keFFUNXIyUmw1WHFsNnp6MGtxREJuR0RJaDVlX2t4djd6ckZhOXN3TUw0ZnAzdVIwRG1rUnBmWnNGN0IzWXdXU2Q5bU5jQ3VmS2s1UEZqTFNFN0xmQ2RQV0FwcmRabGhpUHJLa2p0YjBORWNhbmVqSU5zWWQxRnZwVlhVbW5vd0F1eko4cWRMakR2LXg1LUdYSTk5NEdMUVk?oc=5
 
 ### Extracted information
-- MLA who defeated MK Stalin in Tamil Nadu’s Kolathur constituency dies of cardiac arrest; aged 75 Livemint
-  - Publisher: Livemint
+- CLAT 2027 Result Link Activated at Consortiumofnlus.ac.in; Check Steps to Download UG, PG Scorecard Shiksha.com
+  - Publisher: Shiksha.com
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTllXQnAyUDNBU3F6bXc0cmVoYjN3bUVjaFVZelQtRkJ5TzBOTkpIRjJDQXRKMWY4SWdzRkF3R19JcVZFcFdsSmJnemVnUzZLaEg0cVhOUHF4eXdnQURKcWxYUGxKRTZRWEs0MUJmUEVmTVVRdUFWNF9JelJQdDVvNUFnSTJqNVBxaUMtMUhQOTZuOTl5U0VPVFZRMmxqTkxmaUJSRkpHdTlXc1B6RTNRd3NUTE5tXzZwTFl0cGRSQVJFX1BTcHhTYUhoZkZydXRPQ3E5ek9QY9IB3AFBVV95cUxNeU9jY3ZlVzZXal9OeWFMaWx5N1cybzBPc08wSW5rai1ZblhwQXRTc2RKMkZoWGVmS0otaDJnZVpfUTEtVVdyM0VwWGU0N0RSZjF4RTFNZ0dDUzVzREpMWnUyUnNpN1ZaN1VPQ3YtWDhoYzlScUFnVkpQb3JWdkIyZ2pKMGJTbVFOSWowSVRLcVVmWTZJYjdTVmNjMDN2c1hCWUFJXzNQdEFJRHRJQTZHcExyRWpiYndNZGxkaGlXY2RwbnVYbVdxUnNIUzZpVS1SelpkWXF6T3V0QkZr?oc=5&hl=en-US&gl=US&ceid=US:en
-- Kolathur TVK MLA VS Babu Who Defeated MK Stalin In 2026 Polls Passes Away ETV Bharat
-  - Publisher: ETV Bharat
+  - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbm1mOHU5RWxiZzhpWkh6Zk9WSGJrSTJvWXgyWXZTMm1YRWJuS3FRdlFma2IteG82QTl5Q1Fra3R4R0lYaUd0bFdzRHVKZnpxV1h1RGdiZGVpUGlGakd4NGpwaVFsNW9laGhocEJ6TXplZDNKWXAzTXVYT21fYVZpR2drVXNtWlNoUDZTNmU4ZmpVSVpTZS1QQXVBeE9aSmMydVhLWnV2NC1RR2o3WktmVUswZm9wYnVROU1jWE1BX1pQSHZkTGpsclZFZXZ5QjhkZDhqYmUtSWxuOU5G?oc=5&hl=en-US&gl=US&ceid=US:en
+- CLAT 2027 Result Link (LIVE): Consortium of NLUS Result UG & PG Scorecard, Final Answer Key, Cut-off, Toppers Careers360 CLAT Result 2027 (OUT) LIVE: NLUs Result and Final Answer Key Released at consortiumofnlus.ac.in; Result & Scorecard Out Shortly Jagran Josh CLAT 2027 75 to 80 Marks: NLU Chances & Admission Scope Shiksha.com
+  - Publisher: Careers360
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjZIQS1xVHFSWlpCZnhQdXh3YVY2QTBZa29NRHRpd09aMmxxRGhVaWZVeUVHbTJyTTNYbFNYY0QtOElHekQtMUJtMG9oTFE0Yk9vR3d0TzhTeDVyNXVRUWs2OHU5WUN6WUMzQ1hVRldtYUNsVzJiWW44dl9CQlJCV3loTmg3aktLY2FJYnMtOW1ubTRNa2ZqTnoyajlCc3lYbDZsVTR3ZkNtczVVdDBnMlZNTlRubHBsVnJZ0gHAAUFVX3lxTE1faWxXOHAtcUVJMmF2eDk2TERfakVwY2pJRkp5TjBQLWFjUVFjUmFfQWNCaTZUY3FTdWRZTGFLdE5hUmVTY1IxdGN1ZGNadllUWkY3T0pkMUZsdWQwZ3pxV2YtRUxXY0lmN0FjZW1YcU9scURNZzJpaGc1TzJuZzZTbTRHSkhXOTVRS3JuV3hOTlFpRlllM2hpY3BpWVdwbGtPYWNiekRkc196UFNyeEk1bmNBNGl3MkJZdnk5d2czVA?oc=5&hl=en-US&gl=US&ceid=US:en
-- Chief Minister M K Stalin on Saturday inaugurated a ₹50.35 crore world-class ornamental fish trade centre at Kolathur, developed by the CMDA.
-  - Publisher: Instagram
+  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWVJaVHJKTklpNHZXSUQzU01zbTZHMDYyTDJYdTZLclhoRWJvMmRfaVBxeHk4RUFkYlJjS1lXa0oxeW5Bc1J0eDdhNWVrMGxkR3RtSFMwcTc2NElHZkl5TWpHUkRrVmp4NERVa0NkWU1oT09NUjdTQzk5WWdrWXlfYndkYmFvdEhlWXl4anNkN3djaTlhd3FQWWw1U29WREVsWnlxb1Z4VWdZN1VQekpHZW5RaXh4cVRyTE11TXhqWFJUVzJSOXBVMllXeWhRZmNBOW5XOXhJTE5vLXhUOGdMVlJQUjI?oc=5
+- Before CLAT 2027 Results, NLU Delhi Declares AILET 2027 Results Careers360
+  - Publisher: Careers360
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fMmJEMS1iNEdubi1XTndkTXk3RHdTQVlsQkdDeS1xanVtQWloVUlwVDRGOVBrNmx6OEFselo3ZTJFREdOWHdMZXpfRmFaRkE5Q3BsdjFB?oc=5&hl=en-US&gl=US&ceid=US:en
-- Spanning 15,945 sqm with 188 shops and five restaurants, the centre features modern facilities and aims to create Instagram
-  - Publisher: Instagram
+  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmszbW1HX2wxTFV0RnE2RE5pVHA5Mld1TzlITHlhRmN6OTlVRk5SY1Y3Um9rRGpqbzJKajBSTXB3UG9RSDRDdVlzYWNYcmtISXlTZVdOM2pVc3h5c0FUdnpzRkxaUTAzOEdLZ2VnemNoakhEQ2FRUmN5cHM1Y2FhbUlTZW9qZXdCTVdvUk5ORkhRVnlJWG1VWFpaeldHcTA?oc=5&hl=en-US&gl=US&ceid=US:en
+- CLAT 2027 result date and time: Final answer key and scorecards to be released soon; check download steps here India Today
+  - Publisher: India Today
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fMmJEMS1iNEdubi1XTndkTXk3RHdTQVlsQkdDeS1xanVtQWloVUlwVDRGOVBrNmx6OEFselo3ZTJFREdOWHdMZXpfRmFaRkE5Q3BsdjFB?oc=5&hl=en-US&gl=US&ceid=US:en
-- Governor Arlekar, CM Vijay, political leaders condole death of Kolathur MLA VS Babu DT Next
-  - Publisher: DT Next
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ0FyMTI2QUtTcDFZY0hpVUNLOWVKODJKRWhTYzlsVFZDSEh6QXQyRzhncXpYWkNCVDFjTFY1aU9xMlVEaXRlWG5RcjNJUW9ZWk5ieXo3a28zSEtHOC1UVVdBM0pJdzZMR3ZzLVhLYWJXWHFRZk9ScTZFUzc5RXN4YS1LNHdPUFNfQTM1M0hxMkdQRWpCanA1ZEJNajR3cXk5aVBvdkhtVVdFc0lUVWdOckxXNW80WFppU1HSAccBQVVfeXFMTjhneFFVeWhCcGt0eTUyYmNVaGJZS0xobkh4c1c4U0J5dFlMOXdXcThPbVh4SHJjWDQ4QUcwZngxcEFZMlBRNEVNN09nb05ydncwNS1LQWlrSDJ0dmZTZVRoSmt3VzBnZjZKSUNqazlkQndLaFRwRFp4cXB0Zk4zODF5aWxjVWRUcjRJUFMzMTBJY0dPTVpJMHFsX3J2d0VkSVVsVVVUUFRaY2Q0YzAxTEN1bTlGNEZUSjc5dkJ6STVGMlZ6ak5pTQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- LIVE : CM Vijay | TVK | VS BABU Passed Away | Kolathur MLA | கொளத்தூர் MLA VS பாபு காலமானார் Dailyhunt
-  - Publisher: Dailyhunt
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFE3RGRfaXlsWWs1bmhTSjU5TFh5VUlUTU1FZm50U1RHdmpSLUppY195c25DTm5FNUNWZUJ5YkRsamJfd3E0UlNYakk1N1JjT0Z1RXNSejlPVEllMWpla1NXdUt5VndIelhSLTJ2Y0N3Nzd2b0tyUlZkRkwxR0NoS2dmTkxMcXpmUktEM3NrQkRNcUU5QkhuQXFiRnpuYUd6TnJ1OWNvc212dDNRQnlWa1NJMA?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQklwTUl2M2xsVm9LTFVfUDhhUktUTE4xTGpGRndBNUZsNWpWdHFxS1B6ZjFKY0RmTDRSWDIzTkwxR3E2WGgxZFZnWFFBZ0tnYlVoa21kaHhsVGhKTnhHTXNPQ1huUEQ3X0xKR1JSOUZxQ0k1TFo0Vy1RY2NCcUNvVmxXazYtN1lUNlZtNWxGLV82UFUwSWVGb2xsN2RmM21GVWRFZFozdDhBQUVwSlZTWHprY3JoczZlU3pXZlR5YVFIWDZ6dWJVeUp3WXByWFI0NWw1dmdPX1REMG95SEZsejBnd0JBeEs2WlBqSVpJTFpxdmM?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 99 words
+**Estimated narration:** 97 words
 
-HOOK: Here's what happened: Who was VS Babu? MLA who defeated MK Stalin in Tamil Nadu’s Kolathur constituency dies of cardiac arrest; aged 75 - Livemint.
+HOOK: Here's what happened: CLAT 2027 Result Link Activated at Consortiumofnlus.ac.in; Check Steps to Download UG, PG Scorecard - Shiksha.com.
 
 REPORTED DETAILS:
-MLA who defeated MK Stalin in Tamil Nadu’s Kolathur constituency dies of cardiac arrest; aged 75 Livemint
-Kolathur TVK MLA VS Babu Who Defeated MK Stalin In 2026 Polls Passes Away ETV Bharat
-Chief Minister M K Stalin on Saturday inaugurated a ₹50.35 crore world-class ornamental fish trade centre at Kolathur, developed by the CMDA.
-Spanning 15,945 sqm with 188 shops and five restaurants, the centre features modern facilities and aims to create Instagram
+CLAT 2027 Result Link Activated at Consortiumofnlus.ac.in; Check Steps to Download UG, PG Scorecard Shiksha.com
+CLAT 2027 Result Link (LIVE): Consortium of NLUS Result UG & PG Scorecard, Final Answer Key, Cut-off, Toppers Careers360 CLAT Result 2027 (OUT) LIVE: NLUs Result and Final Answer Key Released at consortiumofnlus.ac.in; Result & Scorecard Out Shortly Jagran Josh CLAT 2027 75 to 80 Marks: NLU Chances & Admission Scope Shiksha.com
+Before CLAT 2027 Results, NLU Delhi Declares AILET 2027 Results Careers360
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in கொளத்தூர்? Here are the reported details. Follow InfoRush for more.
+What happened in clat result 2027? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -92,89 +98,35 @@ What happened in கொளத்தூர்? Here are the reported details. Fol
 
 ---
 
-## World News: kn654
-**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: ఇందిరమ్మ ఇళ్ల పథకం
+**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Kerala Lottery Result Today: Karunya Plus KN-654 ₹1 Crore D… - theopenpress.in**
-- Publisher: theopenpress.in
-- Published: Thu, 17 Dec 2026 03:26:00 GMT
-- Article: https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXNsc3dZbW92TkwwLXFJb3ZybHVCbWJ2RjRhb0VFVU9hWWFOSDk2cFdUN24yZXY0S3JqWTI5RVVsaGM2ZTUyTzdLeHBnTVZyQmVyUWMtdE14alhmbTJvTDRMalh2YS1iOWp3Vm14dURmOEo2YnVveXlPbmd0NTdaZUM1Si1YeGZJMlhwNF9uZ3FSUmJ0THR2ZVE0RVU?oc=5&hl=en-US&gl=US&ceid=US:en
-
-2. **Kerala Lottery Results Today (17-12-2026) LIVE At 3PM, Karunya Plus KN 654: Who Wins Rs 1 Crore? Winners List - Goodreturns**
-- Publisher: Goodreturns
-- Published: Thu, 17 Dec 2026 09:18:47 GMT
-- Article: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM0JRSDM0eWRvblFKNGJBcDI4eWpaMzZCekZFNTJ4anFPMmxyNDBGNWFwcEZ0bG5ya3A5SmRlc1A3VTktcUtFT1JMbUJ0ZExkZTlpMGUzakVXUU1JY21JZnRmdVFiczVqeXdXd2RJOGJlU1RJcWVBSHJoS2xucnJFdXFFNmJUdjE4RnE2a2RUZjhYV25WSUtNWUVDOU42V3BPWGxwNWQ1ck1FVi0wWm5sX01DaXNhMnkyYjlaVWY3azV0NGFBRnBhSnlzZ1NDM013czc4RVF3Uk9BR1RQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-3. **Kerala Lottery Result Today 17/12/2026: Karunya Plus KN-654 Winning Numbers Out, Check Rs 1 Crore Winner - Asianet Newsable**
-- Publisher: Asianet Newsable
-- Published: Thu, 17 Dec 2026 09:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaGo2d253SmxaWUlIdFprdWVPRVRfcjZOWDZVUUJlc2hkOUp3VUxYT01GcEFBRG5JeEw2R21PUkZKdWVVOU9BM21jQi1RT21vTjFBLW1WOEZQOVA0QkVKaG4yMEdzMkJ6UDdOZHljQnc2VWZORTg5dHpyUkVsdVByY0tBREt3YWhSWVpjN0JzT0NoZ1d5Si1NZUJVdm1uUDAyYlBZQmRCT2ZMS05jaHhlWjBEeGlQeW93V25UcTNia1RyV2RGYnd6a2RqVDlmNW5FeFFWejR6Y3ZLUDg4aWJvcnhjd09OX05ZZXVCTUFNZ3R5Q0dhQ05oamczTdIBgAJBVV95cUxQM0tPVUN3WVpHenM0SWI2T2dOV2hBcFBsby05NzdzWmxzOGJmQm9kT21XWlMxWDMwM0FHaGQtSXAtMHRUM1VSemx3cDlZV0NSdHZtRnRBd09ERWw5bTRSVHphczNWWV9Ub3FmRmFYYXA4X2RnN1hrUFNKRUZpWmlteTBtQTNSU3BPU3JDMFc0cl9SdnZoRHpGQjh5OTEzUHp6WGxQbTRaeU5WNWJjb1VKT3BqNkdOd0FBWG1PUG1meUJLRV9rQjJTM0ppNFV6VWhlbzdXZG41VlVZc1l1c3JZLWFZcXZvX1hjN3lOY1BTZFdRSWVsZVZhWkVDbVVYdTVv?oc=5&hl=en-US&gl=US&ceid=US:en
-
-4. **Kerala Lottery Result Today: Karunya Plus KN-654 Draw at 3 PM, ₹1 Crore Jackpot; Winning Numbers Awaited - theopenpress.in**
-- Publisher: theopenpress.in
-- Published: Thu, 17 Dec 2026 09:33:00 GMT
-- Article: https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0tLOUFmdC1YV3p3N05uNkN3Q3RlVWxFdjI1YnlwcllBUC1XeXhmQjZkbk5ONGIyNHJQOWwwVDVhS2VhTDM3VFJtUENabjd1V0s4ZHJER3Z2TmQ4UkR5MFFEV1JqYXBfR3kzbUlkOUI4SjB0blh6MlZyVmhtMVFKbEhFYWF1dVNSQkhPd0RKS2ZOQzA4dFd0dDdfNF9LcTg?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **Kerala Lottery Karunya Plus KN-654 Result Today, December 17: Rs 1 Crore Jackpot; Check Draw Time and Details - Asianet Newsable**
-- Publisher: Asianet Newsable
-- Published: Thu, 17 Dec 2026 03:18:22 GMT
-- Article: https://news.google.com/rss/articles/CBMigAJBVV95cUxNbEphTWtrZWtldG1hcHVxMU5kT013QUFOUl9kaW1ORlZZd0tkMkZJc1Vka3V2bjE5TFBoNjY3cjQ4NmxqbGc1cjJvS1F4ZWZqeWhpaC1Ea0dmcHJDeE1jTEpyWEEwVG9ydUJmLUxvcW1uQVdxTlBCNXlaeldwbmU1WDVtUjE1UE1Lb1AySWRxdkJIRFFxUmE5TlY3MnhoVnVDRDBiZk9jY1BqanFLUFE2a3ZRck95WUVoUVVCOFA3bEh2dWcyMWNkd2I1Sml4b2ZWVUIyWEh3ZE5DR2FnQ1NBUXdJUDRKMUtORlVsaXVXUlQ0TWdsTjNSQ1JEVzFDWXJt0gGGAkFVX3lxTE5fNjVDOHZja24yeFVULWJoeDJqWlIzVVF6RUxELTdZbUxId3BGY2JXN3AyRXJaZmkzdi1MVUlSNHdsRDg0WjRIMVFLWVFnNFdaR2M4U3l4alUzVzJycnBabGRXWVQtV2RHVktPaUlKQWZXY3hacDY3SEFjSGx1M1RXSjVVRzltYkJ0bUEwTjBaQ1RGc2ZJVGdad2JtYVpaVHppVk9KVE9oMmE5aWk2QURUNmY1YjNvc1lUU3d4MVJjRmRneWl0Y242SmhGTExiMFhIeDB4U04tT0pKckRjX0dfWERzOGFKMTZPcVdGdkdIRVRRdFh6dXpZczhSZmE1dVNuRHBEcWc?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **Kerala Lottery Result Today: Karunya Plus KN-654 ₹1 Crore J… - theopenpress.in**
-- Publisher: theopenpress.in
-- Published: Thu, 17 Dec 2026 09:59:00 GMT
-- Article: https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEI4MHVoUGRjNGlWRmFpQTFBRG5tNV9ZODNCeGxsckh2c2ZvOHYtLUlQQ0QySXd2U0xtdmpTdmQ3d2FES3NGY2VCZ05jbXVvY2dUcDJZYlgyYlA3VHdOaEJjWHB4bFRzRXdPT05BU3R0dWxGMlVycnU2d3dOODFCeWJzbkFrWkVCb1Azbk5Oa21ZcTZiaGc?oc=5
-
-7. **Kerala Lottery Today: ₹1 Crore Karunya Plus Jackpot Up for Grabs! KN-654 Draw at 3 PM, Check Prize Details - theopenpress.in**
-- Publisher: theopenpress.in
-- Published: Thu, 17 Dec 2026 07:28:00 GMT
-- Article: https://news.google.com/rss/articles/CBMilAFBVV95cUxNMXJTNXI2c05LU1dOaV9lRHo0VEVfWWUzLTBMUFlqazU2TVRGNnRvN3oxR3FKTnBFaHJ5N2g1TjZXSlFUWUlmbmM0ODhfTUpmSGE1dGtwcnp5SDdtM2RJTU9kQVJwSktvZ3BZeU5feW5acFJ2R3pjSEIxVXp2RXVRU0xMLXRoTUQ4RGtFRU5DeGFaUm8z?oc=5
-
-8. **Karunya Plus Kerala Lottery Results - Goodreturns**
-- Publisher: Goodreturns
-- Published: Tue, 01 Jul 2025 09:45:31 GMT
-- Article: https://news.google.com/rss/articles/CBMidkFVX3lxTE0zekIyVUtWQzBMc0hPazNhWV9hNUVTRW5PTDVGN0Z3SktISGMwZmhuWk9aMjgwSklqSVI5QkZDdzh1QXl1ZTBZZjZGV1pOZ2VUUl85d1Z2aFpJZDFPQ1B1aklRNmpPYTRNZ1VpSFhnaHNYMTlSYWc?oc=5
+1. **Indiramma Housing Scheme 2026: Telangana offering 2,400 flats for Rs 3.5 lakh; check locations, eligibilit - The Economic Times**
+- Publisher: The Economic Times
+- Published: Fri, 13 Nov 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiqAJBVV95cUxPMThLVHptQnRIQWRNbHBMT1FvRGRKclVKejhGd2tFUm1iNGlIOE1ick96ZjRHQXBNUnhKOVJhcHMzN1R3UHZyNEcwcHRWNGlCTXluYkx2SDAxa3BjNlVoMEp3dG9aNXcwR0JEOUFqNllEVXJkR0JfVWZFbFlieFZMNWU0MVhCelVBbG1sazd2RWpVTmNOWUc0VjRKSEdYQ1JvbXJDOFFXZmFQTUpxN2o0MldVZkRTRGxBRGVXWmkxM3FuSF9pMHFhdThVUlVjclk0VTk5VUVpYVF1Smh5WXpJWVQ4ZW9PTll2cUI4MldTWi1sU3hnRFE4NEJpLXAxY2VQSm9Za1FfYVp2T1c2dGdRNUl3bXRPRDdPbEdQNGI2TVJYMmVEMHpIOdIBrgJBVV95cUxPZnVzTTh1Q0F5eUFBb3h4QzlfVVQ2M0dUZndvbm0wSHpMZW5ORF9xc2xvQjN0ckZWUTlQOGhtdlBYelJnVmxyZUllS3RLbElhXzVuNlFpQjQwYkhaenZXbFBweUhvb2NjUXYxc3JCOTBKb3hmNVlpRmRNdjlWMno5RXFZZjU1cVpoTU5BSXNRTWQ1TGlMLWVQcVRiLXVUZ2paQ1BXYWp3Q19NaVlPRXY5NUM2Mk1wLWZNZXJMRjhYWWd3S0lQbjJkbElGN3dGdS1qdmloV3VqbG1RUEtDVWQxRzhzcVUxc3gzSUR5Sm8xbWRrWTVORTZhSU4yZTBUSTBva0dkbFFJRW1EV0tsaF9DaV9HSDRlZTg3U3NBVDBteGV0TDVpWEVHTlY0LXlNUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- Kerala Lottery Result Today: Karunya Plus KN-654 ₹1 Crore D… theopenpress.in
-  - Publisher: theopenpress.in
+- Indiramma Housing Scheme 2026: Telangana offering 2,400 flats for Rs 3.5 lakh; check locations, eligibilit The Economic Times
+  - Publisher: The Economic Times
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxPOXNsc3dZbW92TkwwLXFJb3ZybHVCbWJ2RjRhb0VFVU9hWWFOSDk2cFdUN24yZXY0S3JqWTI5RVVsaGM2ZTUyTzdLeHBnTVZyQmVyUWMtdE14alhmbTJvTDRMalh2YS1iOWp3Vm14dURmOEo2YnVveXlPbmd0NTdaZUM1Si1YeGZJMlhwNF9uZ3FSUmJ0THR2ZVE0RVU?oc=5&hl=en-US&gl=US&ceid=US:en
-- Kerala Lottery Results Today (17-12-2026) LIVE At 3PM, Karunya Plus KN 654: Who Wins Rs 1 Crore?
-  - Publisher: Goodreturns
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM0JRSDM0eWRvblFKNGJBcDI4eWpaMzZCekZFNTJ4anFPMmxyNDBGNWFwcEZ0bG5ya3A5SmRlc1A3VTktcUtFT1JMbUJ0ZExkZTlpMGUzakVXUU1JY21JZnRmdVFiczVqeXdXd2RJOGJlU1RJcWVBSHJoS2xucnJFdXFFNmJUdjE4RnE2a2RUZjhYV25WSUtNWUVDOU42V3BPWGxwNWQ1ck1FVi0wWm5sX01DaXNhMnkyYjlaVWY3azV0NGFBRnBhSnlzZ1NDM013czc4RVF3Uk9BR1RQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- Kerala Lottery Result Today 17/12/2026: Karunya Plus KN-654 Winning Numbers Out, Check Rs 1 Crore Winner Asianet Newsable
-  - Publisher: Asianet Newsable
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaGo2d253SmxaWUlIdFprdWVPRVRfcjZOWDZVUUJlc2hkOUp3VUxYT01GcEFBRG5JeEw2R21PUkZKdWVVOU9BM21jQi1RT21vTjFBLW1WOEZQOVA0QkVKaG4yMEdzMkJ6UDdOZHljQnc2VWZORTg5dHpyUkVsdVByY0tBREt3YWhSWVpjN0JzT0NoZ1d5Si1NZUJVdm1uUDAyYlBZQmRCT2ZMS05jaHhlWjBEeGlQeW93V25UcTNia1RyV2RGYnd6a2RqVDlmNW5FeFFWejR6Y3ZLUDg4aWJvcnhjd09OX05ZZXVCTUFNZ3R5Q0dhQ05oamczTdIBgAJBVV95cUxQM0tPVUN3WVpHenM0SWI2T2dOV2hBcFBsby05NzdzWmxzOGJmQm9kT21XWlMxWDMwM0FHaGQtSXAtMHRUM1VSemx3cDlZV0NSdHZtRnRBd09ERWw5bTRSVHphczNWWV9Ub3FmRmFYYXA4X2RnN1hrUFNKRUZpWmlteTBtQTNSU3BPU3JDMFc0cl9SdnZoRHpGQjh5OTEzUHp6WGxQbTRaeU5WNWJjb1VKT3BqNkdOd0FBWG1PUG1meUJLRV9rQjJTM0ppNFV6VWhlbzdXZG41VlVZc1l1c3JZLWFZcXZvX1hjN3lOY1BTZFdRSWVsZVZhWkVDbVVYdTVv?oc=5&hl=en-US&gl=US&ceid=US:en
-- Kerala Lottery Result Today: Karunya Plus KN-654 Draw at 3 PM, ₹1 Crore Jackpot; Winning Numbers Awaited theopenpress.in
-  - Publisher: theopenpress.in
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0tLOUFmdC1YV3p3N05uNkN3Q3RlVWxFdjI1YnlwcllBUC1XeXhmQjZkbk5ONGIyNHJQOWwwVDVhS2VhTDM3VFJtUENabjd1V0s4ZHJER3Z2TmQ4UkR5MFFEV1JqYXBfR3kzbUlkOUI4SjB0blh6MlZyVmhtMVFKbEhFYWF1dVNSQkhPd0RKS2ZOQzA4dFd0dDdfNF9LcTg?oc=5&hl=en-US&gl=US&ceid=US:en
-- Kerala Lottery Karunya Plus KN-654 Result Today, December 17: Rs 1 Crore Jackpot; Check Draw Time and Details Asianet Newsable
-  - Publisher: Asianet Newsable
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxNbEphTWtrZWtldG1hcHVxMU5kT013QUFOUl9kaW1ORlZZd0tkMkZJc1Vka3V2bjE5TFBoNjY3cjQ4NmxqbGc1cjJvS1F4ZWZqeWhpaC1Ea0dmcHJDeE1jTEpyWEEwVG9ydUJmLUxvcW1uQVdxTlBCNXlaeldwbmU1WDVtUjE1UE1Lb1AySWRxdkJIRFFxUmE5TlY3MnhoVnVDRDBiZk9jY1BqanFLUFE2a3ZRck95WUVoUVVCOFA3bEh2dWcyMWNkd2I1Sml4b2ZWVUIyWEh3ZE5DR2FnQ1NBUXdJUDRKMUtORlVsaXVXUlQ0TWdsTjNSQ1JEVzFDWXJt0gGGAkFVX3lxTE5fNjVDOHZja24yeFVULWJoeDJqWlIzVVF6RUxELTdZbUxId3BGY2JXN3AyRXJaZmkzdi1MVUlSNHdsRDg0WjRIMVFLWVFnNFdaR2M4U3l4alUzVzJycnBabGRXWVQtV2RHVktPaUlKQWZXY3hacDY3SEFjSGx1M1RXSjVVRzltYkJ0bUEwTjBaQ1RGc2ZJVGdad2JtYVpaVHppVk9KVE9oMmE5aWk2QURUNmY1YjNvc1lUU3d4MVJjRmRneWl0Y242SmhGTExiMFhIeDB4U04tT0pKckRjX0dfWERzOGFKMTZPcVdGdkdIRVRRdFh6dXpZczhSZmE1dVNuRHBEcWc?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMiqAJBVV95cUxPMThLVHptQnRIQWRNbHBMT1FvRGRKclVKejhGd2tFUm1iNGlIOE1ick96ZjRHQXBNUnhKOVJhcHMzN1R3UHZyNEcwcHRWNGlCTXluYkx2SDAxa3BjNlVoMEp3dG9aNXcwR0JEOUFqNllEVXJkR0JfVWZFbFlieFZMNWU0MVhCelVBbG1sazd2RWpVTmNOWUc0VjRKSEdYQ1JvbXJDOFFXZmFQTUpxN2o0MldVZkRTRGxBRGVXWmkxM3FuSF9pMHFhdThVUlVjclk0VTk5VUVpYVF1Smh5WXpJWVQ4ZW9PTll2cUI4MldTWi1sU3hnRFE4NEJpLXAxY2VQSm9Za1FfYVp2T1c2dGdRNUl3bXRPRDdPbEdQNGI2TVJYMmVEMHpIOdIBrgJBVV95cUxPZnVzTTh1Q0F5eUFBb3h4QzlfVVQ2M0dUZndvbm0wSHpMZW5ORF9xc2xvQjN0ckZWUTlQOGhtdlBYelJnVmxyZUllS3RLbElhXzVuNlFpQjQwYkhaenZXbFBweUhvb2NjUXYxc3JCOTBKb3hmNVlpRmRNdjlWMno5RXFZZjU1cVpoTU5BSXNRTWQ1TGlMLWVQcVRiLXVUZ2paQ1BXYWp3Q19NaVlPRXY5NUM2Mk1wLWZNZXJMRjhYWWd3S0lQbjJkbElGN3dGdS1qdmloV3VqbG1RUEtDVWQxRzhzcVUxc3gzSUR5Sm8xbWRrWTVORTZhSU4yZTBUSTBva0dkbFFJRW1EV0tsaF9DaV9HSDRlZTg3U3NBVDBteGV0TDVpWEVHTlY0LXlNUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 79 words
+**Estimated narration:** 40 words
 
-HOOK: Here's what happened: Kerala Lottery Result Today: Karunya Plus KN-654 ₹1 Crore D… - theopenpress.in.
+HOOK: Here's what happened: Indiramma Housing Scheme 2026: Telangana offering 2,400 flats for Rs 3.5 lakh; check locations, eligibilit - The Economic Times.
 
 REPORTED DETAILS:
-Kerala Lottery Result Today: Karunya Plus KN-654 ₹1 Crore D… theopenpress.in
-Kerala Lottery Results Today (17-12-2026) LIVE At 3PM, Karunya Plus KN 654: Who Wins Rs 1 Crore?
-Kerala Lottery Result Today 17/12/2026: Karunya Plus KN-654 Winning Numbers Out, Check Rs 1 Crore Winner Asianet Newsable
-Kerala Lottery Result Today: Karunya Plus KN-654 Draw at 3 PM, ₹1 Crore Jackpot; Winning Numbers Awaited theopenpress.in
+Indiramma Housing Scheme 2026: Telangana offering 2,400 flats for Rs 3.5 lakh; check locations, eligibilit The Economic Times
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in kn654? Here are the reported details. Follow InfoRush for more.
+What happened in ఇందిరమ్మ ఇళ్ల పథకం? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -194,7 +146,7 @@ What happened in kn654? Here are the reported details. Follow InfoRush for more.
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 38
+- Topics found: 39
 - Topics attempted: 2
 - Topics skipped: 0
 
