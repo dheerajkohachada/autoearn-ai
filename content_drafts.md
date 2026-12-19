@@ -1,87 +1,68 @@
 # InfoRush Content Drafts
-Generated: 2026-12-18 09:55:07 UTC
+Generated: 2026-12-19 09:30:00 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: clat result 2027
+## World News: विजय हजारे ट्रॉफी
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **CLAT 2027 Result Link Activated at Consortiumofnlus.ac.in; Check Steps to Download UG, PG Scorecard - Shiksha.com**
-- Publisher: Shiksha.com
-- Published: Fri, 18 Dec 2026 09:34:23 GMT
-- Article: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbm1mOHU5RWxiZzhpWkh6Zk9WSGJrSTJvWXgyWXZTMm1YRWJuS3FRdlFma2IteG82QTl5Q1Fra3R4R0lYaUd0bFdzRHVKZnpxV1h1RGdiZGVpUGlGakd4NGpwaVFsNW9laGhocEJ6TXplZDNKWXAzTXVYT21fYVZpR2drVXNtWlNoUDZTNmU4ZmpVSVpTZS1QQXVBeE9aSmMydVhLWnV2NC1RR2o3WktmVUswZm9wYnVROU1jWE1BX1pQSHZkTGpsclZFZXZ5QjhkZDhqYmUtSWxuOU5G?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Vijay Hazare Trophy 2024-25 Venues and Grounds - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Fri, 18 Dec 2026 09:32:00 GMT
+- Article: https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ3ZXZE9UaXlqYWVHU1Vvb29TZldyU3pNMHAxM21ObzVIeVVIUkN6SGYxQjBjYzVIdFFBYk1VbkFjN0xQNTZ0R1ZaSUZwWm9ZMFNRZG5ueTBqRzR6aktzN3EteEVIZUxBcTdFYTB1dVV0dmkxakt1bFF0OFFIY3g4cXhlN0Z2UQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **CLAT 2027 Result Link (LIVE): Consortium of NLUS Result UG & PG Scorecard, Final Answer Key, Cut-off, Toppers - Careers360**
-- Publisher: Careers360
-- Published: Fri, 18 Dec 2026 07:29:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWVJaVHJKTklpNHZXSUQzU01zbTZHMDYyTDJYdTZLclhoRWJvMmRfaVBxeHk4RUFkYlJjS1lXa0oxeW5Bc1J0eDdhNWVrMGxkR3RtSFMwcTc2NElHZkl5TWpHUkRrVmp4NERVa0NkWU1oT09NUjdTQzk5WWdrWXlfYndkYmFvdEhlWXl4anNkN3djaTlhd3FQWWw1U29WREVsWnlxb1Z4VWdZN1VQekpHZW5RaXh4cVRyTE11TXhqWFJUVzJSOXBVMllXeWhRZmNBOW5XOXhJTE5vLXhUOGdMVlJQUjI?oc=5
+2. **Vijay Hazare Trophy 2025/26 Photos | Latest Match Pictures & Action Shots - Cricinfo**
+- Publisher: Cricinfo
+- Published: Wed, 01 Jul 2026 23:24:14 GMT
+- Article: https://news.google.com/rss/articles/CBMifkFVX3lxTE1KU3BXQUFGdGU2ME1rdE1EVXZtTW5neVUwR0JXalFZYUt3d1E2UHlqMC1SMjBpS0ZwTTBQblNWSTVoejl5Vlp0ZFRQMUZkQmFxV1JtcFE5UnBxcklQUHl6ODNYeTZpZWMzUlN6SmJ6N3ItajdhNDRacElBSHZ1dw?oc=5
 
-3. **Before CLAT 2027 Results, NLU Delhi Declares AILET 2027 Results - Careers360**
-- Publisher: Careers360
-- Published: Thu, 17 Dec 2026 09:08:00 GMT
-- Article: https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmszbW1HX2wxTFV0RnE2RE5pVHA5Mld1TzlITHlhRmN6OTlVRk5SY1Y3Um9rRGpqbzJKajBSTXB3UG9RSDRDdVlzYWNYcmtISXlTZVdOM2pVc3h5c0FUdnpzRkxaUTAzOEdLZ2VnemNoakhEQ2FRUmN5cHM1Y2FhbUlTZW9qZXdCTVdvUk5ORkhRVnlJWG1VWFpaeldHcTA?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **Rishabh Pant available for Delhi in Vijay Hazare Trophy 2026-27 - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Mon, 07 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMivAFBVV95cUxNVDRaOEVTYnRLQ21leGp6bm1EYXpKSWZISURBXzBFR29oaXpwam94MmpBeXlmRExKU2UzanlKaVNyemoxakFhcGZidkRhLUNtUFFvNnJ3UUdHTlJVd0pUNkFlWWYyOEhibm9rY0ctOF9odmNxUHRKdmpBV0VlOEpoMktDbmZHbWVUTklFdUt6SDJjM2JkcnhYaUMzX3NkQTJpOUdwQlA2RXVtNVdnR0NTdk9EaXBBNkx3bVhCUA?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **Is CLAT 2027 Result OUT? Latest Update by Consortium of NLUs - Careers360**
-- Publisher: Careers360
-- Published: Wed, 16 Dec 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMia0FVX3lxTFAwcXFmYmdOZmpJMlhNclFOM1hfanVaSzlDbWpTZGhBczRuY0FITm9NTUxDdHo1M0V5cy15Z0JoMXNJaDlCdzh1b0ctUXp3TG9KVklUZmtMUVpsZ3VxeFJRLW11TmJ6UmFuYVFB?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **CLAT 2027 result date and time: Final answer key and scorecards to be released soon; check download steps here - India Today**
-- Publisher: India Today
-- Published: Wed, 16 Dec 2026 05:17:13 GMT
-- Article: https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQklwTUl2M2xsVm9LTFVfUDhhUktUTE4xTGpGRndBNUZsNWpWdHFxS1B6ZjFKY0RmTDRSWDIzTkwxR3E2WGgxZFZnWFFBZ0tnYlVoa21kaHhsVGhKTnhHTXNPQ1huUEQ3X0xKR1JSOUZxQ0k1TFo0Vy1RY2NCcUNvVmxXazYtN1lUNlZtNWxGLV82UFUwSWVGb2xsN2RmM21GVWRFZFozdDhBQUVwSlZTWHprY3JoczZlU3pXZlR5YVFIWDZ6dWJVeUp3WXByWFI0NWw1dmdPX1REMG95SEZsejBnd0JBeEs2WlBqSVpJTFpxdmM?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **CLAT Result 2027 Live Updates: Result likely this week at consortiumofnlus.ac.in - The Indian Express**
-- Publisher: The Indian Express
-- Published: Fri, 18 Dec 2026 09:49:23 GMT
-- Article: https://news.google.com/rss/articles/CBMiywFBVV95cUxNWjNuTVNWZjQ3U0p0YXE3bHhCV3VwdW1NNFRGUUdjS1A5bkttdE9pbU4xVmpxZ0p2VlhCbFNVdHhvM25SODUtQmFXR09ZWE1TRGI4VVNTbk5mSE5vYlhJbDE2WG1JVnBrQnh5N1FQVlBWdWw0TGpfdTVoQ0toUTVHTExBSVg0VTJBdEVKTW1pemxTR2xETHJYakwyenZQVGZiWFJBdnNKbjFFbHpINnZyUUxWN1JLTkE4Yk5mY05qT21zTDF2MVJPcU9hY9IB0gFBVV95cUxNTF9GOVFaaEVWYXh2cm5XWlpFTnRjT1JKSG1OV3ZfaXE2a1kwTUFqWVdHRUZTUDMyUGMwLWRYaW0xeWJNWEwtVTlYS0g1dVoxcFByWVlMTVEtdGc5QTB3RkJfWm5VLXN2dm9aWnpzbHo2V0xYWXlIZmpKSERyTS1KUFV3TkROT0xSY1BzOHFaYXRoMTRjMk44OVczNURFUDA2S2M4dVZ5QXA0eWNONldOTnl3eDJaU1ZRQnBTVnNENVZpRlNvNEcwS2dZa2VHY0k1Unc?oc=5
-
-7. **CLAT Result 2027: What After Scorecard Release, Expected Cutoff, Counselling Process At NLUs - Jagran Josh**
-- Publisher: Jagran Josh
-- Published: Thu, 17 Dec 2026 11:40:44 GMT
-- Article: https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHBVSFViNHR6SzBsRlh2RkU0RUlwRFJIZjlWbnJvVWpOVlVnaWJtSElrc09PSkYwLUVjcjNJQmxvSHVETkdHTW1UdXNDM2JET2ExOVd2bk1MdzRibWZvNHJiTmlFZzZyM0o1bGN3eHAxNHk2WWlRREVBamVnMGdOSTBB0gGIAUFVX3lxTE1seTFZei1TRmd1VEhRcVlvbFRnRXZJWEZKenNPLTRxUjI4cXItLUNmdlg3WGs5dmZPbmhQdnhGem9GQ2RZNjZEZUhVXzBMRzBlbUVlNGl6UzN6MGluanF3Z3Q3b1dZRFRyMDAzZG5WVXRXcDFjbWZzbEduQnJ2YUJZbHVMbGJEb1o?oc=5
-
-8. **CLAT 2027 Result LIVE: Final Answer Key PDF (OUT), Consortium To Release UG, PG Scores Soon - NDTV**
-- Publisher: NDTV
-- Published: Fri, 18 Dec 2026 09:33:47 GMT
-- Article: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcU5mT090RV9HRWV1UlNEMHBCLVdSalBlY3JCb0JJSzgteDNiQ3dhZEpIWTZBZHEwRnJLRTVDNGQyS2RlUlktZEw0ZGU5Q1dacXFLMUxXNkoyeFpubUxLYW1EVDZoaDFFNmVjeVVPeXZOeUpubmxzLVZ4cmxfMFcxSWlxZlhLMnN3QU5URUc5UXRzVU10NDU5QjhVQk9PLW5CdEpNNzRsY3ozcTM5bXh1d3oyMFJ3cDVaZzFLSjBKYjlTeW12cTRoUFEyOWVxUUVJUkh3VXA0SFlVNFnSAeMBQVVfeXFMT1hPSGNxaWNjSnNSZnFsd0F6Z0loMEhnSy1lWEVzcWk3anJXQ2ZVTjFnQzMyZkdsSFJiNDBzMGRqTm8zbEc1YkpLMi1keFFUNXIyUmw1WHFsNnp6MGtxREJuR0RJaDVlX2t4djd6ckZhOXN3TUw0ZnAzdVIwRG1rUnBmWnNGN0IzWXdXU2Q5bU5jQ3VmS2s1UEZqTFNFN0xmQ2RQV0FwcmRabGhpUHJLa2p0YjBORWNhbmVqSU5zWWQxRnZwVlhVbW5vd0F1eko4cWRMakR2LXg1LUdYSTk5NEdMUVk?oc=5
+4. **Vijay Hazare Trophy Elite 2026-27 Venues and Grounds - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Mon, 25 May 2026 13:37:07 GMT
+- Article: https://news.google.com/rss/articles/CBMijwFBVV95cUxNTzAxdk83dzlweUZNemtIbWFvbVExS2VoeHVUY2d4eFpHWkZxMVR3ZVpIY1lHcjJrUVY0dDBOMHdEeTlteUJUSTcwTmVxWUxib1JYM2U2RDBiUlNrdVc5OTZYSFNvOEhhVkVVRGVJV2EtRS1TaDJjS3M5S29HVmJqc3RBNFBMRjc3WEJ6ZW8xQQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- CLAT 2027 Result Link Activated at Consortiumofnlus.ac.in; Check Steps to Download UG, PG Scorecard Shiksha.com
-  - Publisher: Shiksha.com
+- Vijay Hazare Trophy 2024-25 Venues and Grounds Cricbuzz
+  - Publisher: Cricbuzz
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbm1mOHU5RWxiZzhpWkh6Zk9WSGJrSTJvWXgyWXZTMm1YRWJuS3FRdlFma2IteG82QTl5Q1Fra3R4R0lYaUd0bFdzRHVKZnpxV1h1RGdiZGVpUGlGakd4NGpwaVFsNW9laGhocEJ6TXplZDNKWXAzTXVYT21fYVZpR2drVXNtWlNoUDZTNmU4ZmpVSVpTZS1QQXVBeE9aSmMydVhLWnV2NC1RR2o3WktmVUswZm9wYnVROU1jWE1BX1pQSHZkTGpsclZFZXZ5QjhkZDhqYmUtSWxuOU5G?oc=5&hl=en-US&gl=US&ceid=US:en
-- CLAT 2027 Result Link (LIVE): Consortium of NLUS Result UG & PG Scorecard, Final Answer Key, Cut-off, Toppers Careers360 CLAT Result 2027 (OUT) LIVE: NLUs Result and Final Answer Key Released at consortiumofnlus.ac.in; Result & Scorecard Out Shortly Jagran Josh CLAT 2027 75 to 80 Marks: NLU Chances & Admission Scope Shiksha.com
-  - Publisher: Careers360
+  - Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ3ZXZE9UaXlqYWVHU1Vvb29TZldyU3pNMHAxM21ObzVIeVVIUkN6SGYxQjBjYzVIdFFBYk1VbkFjN0xQNTZ0R1ZaSUZwWm9ZMFNRZG5ueTBqRzR6aktzN3EteEVIZUxBcTdFYTB1dVV0dmkxakt1bFF0OFFIY3g4cXhlN0Z2UQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- Vijay Hazare Trophy 2025/26 Photos | Latest Match Pictures & Action Shots Cricinfo
+  - Publisher: Cricinfo
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWVJaVHJKTklpNHZXSUQzU01zbTZHMDYyTDJYdTZLclhoRWJvMmRfaVBxeHk4RUFkYlJjS1lXa0oxeW5Bc1J0eDdhNWVrMGxkR3RtSFMwcTc2NElHZkl5TWpHUkRrVmp4NERVa0NkWU1oT09NUjdTQzk5WWdrWXlfYndkYmFvdEhlWXl4anNkN3djaTlhd3FQWWw1U29WREVsWnlxb1Z4VWdZN1VQekpHZW5RaXh4cVRyTE11TXhqWFJUVzJSOXBVMllXeWhRZmNBOW5XOXhJTE5vLXhUOGdMVlJQUjI?oc=5
-- Before CLAT 2027 Results, NLU Delhi Declares AILET 2027 Results Careers360
-  - Publisher: Careers360
+  - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE1KU3BXQUFGdGU2ME1rdE1EVXZtTW5neVUwR0JXalFZYUt3d1E2UHlqMC1SMjBpS0ZwTTBQblNWSTVoejl5Vlp0ZFRQMUZkQmFxV1JtcFE5UnBxcklQUHl6ODNYeTZpZWMzUlN6SmJ6N3ItajdhNDRacElBSHZ1dw?oc=5
+- Rishabh Pant available for Delhi in Vijay Hazare Trophy 2026-27 Cricbuzz
+  - Publisher: Cricbuzz
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQMmszbW1HX2wxTFV0RnE2RE5pVHA5Mld1TzlITHlhRmN6OTlVRk5SY1Y3Um9rRGpqbzJKajBSTXB3UG9RSDRDdVlzYWNYcmtISXlTZVdOM2pVc3h5c0FUdnpzRkxaUTAzOEdLZ2VnemNoakhEQ2FRUmN5cHM1Y2FhbUlTZW9qZXdCTVdvUk5ORkhRVnlJWG1VWFpaeldHcTA?oc=5&hl=en-US&gl=US&ceid=US:en
-- CLAT 2027 result date and time: Final answer key and scorecards to be released soon; check download steps here India Today
-  - Publisher: India Today
+  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxNVDRaOEVTYnRLQ21leGp6bm1EYXpKSWZISURBXzBFR29oaXpwam94MmpBeXlmRExKU2UzanlKaVNyemoxakFhcGZidkRhLUNtUFFvNnJ3UUdHTlJVd0pUNkFlWWYyOEhibm9rY0ctOF9odmNxUHRKdmpBV0VlOEpoMktDbmZHbWVUTklFdUt6SDJjM2JkcnhYaUMzX3NkQTJpOUdwQlA2RXVtNVdnR0NTdk9EaXBBNkx3bVhCUA?oc=5&hl=en-US&gl=US&ceid=US:en
+- Vijay Hazare Trophy Elite 2026-27 Venues and Grounds Cricbuzz
+  - Publisher: Cricbuzz
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQklwTUl2M2xsVm9LTFVfUDhhUktUTE4xTGpGRndBNUZsNWpWdHFxS1B6ZjFKY0RmTDRSWDIzTkwxR3E2WGgxZFZnWFFBZ0tnYlVoa21kaHhsVGhKTnhHTXNPQ1huUEQ3X0xKR1JSOUZxQ0k1TFo0Vy1RY2NCcUNvVmxXazYtN1lUNlZtNWxGLV82UFUwSWVGb2xsN2RmM21GVWRFZFozdDhBQUVwSlZTWHprY3JoczZlU3pXZlR5YVFIWDZ6dWJVeUp3WXByWFI0NWw1dmdPX1REMG95SEZsejBnd0JBeEs2WlBqSVpJTFpxdmM?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxNTzAxdk83dzlweUZNemtIbWFvbVExS2VoeHVUY2d4eFpHWkZxMVR3ZVpIY1lHcjJrUVY0dDBOMHdEeTlteUJUSTcwTmVxWUxib1JYM2U2RDBiUlNrdVc5OTZYSFNvOEhhVkVVRGVJV2EtRS1TaDJjS3M5S29HVmJqc3RBNFBMRjc3WEJ6ZW8xQQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 97 words
+**Estimated narration:** 53 words
 
-HOOK: Here's what happened: CLAT 2027 Result Link Activated at Consortiumofnlus.ac.in; Check Steps to Download UG, PG Scorecard - Shiksha.com.
+HOOK: Here's what happened: Vijay Hazare Trophy 2024-25 Venues and Grounds - Cricbuzz.
 
 REPORTED DETAILS:
-CLAT 2027 Result Link Activated at Consortiumofnlus.ac.in; Check Steps to Download UG, PG Scorecard Shiksha.com
-CLAT 2027 Result Link (LIVE): Consortium of NLUS Result UG & PG Scorecard, Final Answer Key, Cut-off, Toppers Careers360 CLAT Result 2027 (OUT) LIVE: NLUs Result and Final Answer Key Released at consortiumofnlus.ac.in; Result & Scorecard Out Shortly Jagran Josh CLAT 2027 75 to 80 Marks: NLU Chances & Admission Scope Shiksha.com
-Before CLAT 2027 Results, NLU Delhi Declares AILET 2027 Results Careers360
+Vijay Hazare Trophy 2024-25 Venues and Grounds Cricbuzz
+Vijay Hazare Trophy 2025/26 Photos | Latest Match Pictures & Action Shots Cricinfo
+Rishabh Pant available for Delhi in Vijay Hazare Trophy 2026-27 Cricbuzz
+Vijay Hazare Trophy Elite 2026-27 Venues and Grounds Cricbuzz
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in clat result 2027? Here are the reported details. Follow InfoRush for more.
+What happened in विजय हजारे ट्रॉफी? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -98,35 +79,85 @@ What happened in clat result 2027? Here are the reported details. Follow InfoRus
 
 ---
 
-## World News: ఇందిరమ్మ ఇళ్ల పథకం
-**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: guru randhawa
+**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Indiramma Housing Scheme 2026: Telangana offering 2,400 flats for Rs 3.5 lakh; check locations, eligibilit - The Economic Times**
-- Publisher: The Economic Times
-- Published: Fri, 13 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiqAJBVV95cUxPMThLVHptQnRIQWRNbHBMT1FvRGRKclVKejhGd2tFUm1iNGlIOE1ick96ZjRHQXBNUnhKOVJhcHMzN1R3UHZyNEcwcHRWNGlCTXluYkx2SDAxa3BjNlVoMEp3dG9aNXcwR0JEOUFqNllEVXJkR0JfVWZFbFlieFZMNWU0MVhCelVBbG1sazd2RWpVTmNOWUc0VjRKSEdYQ1JvbXJDOFFXZmFQTUpxN2o0MldVZkRTRGxBRGVXWmkxM3FuSF9pMHFhdThVUlVjclk0VTk5VUVpYVF1Smh5WXpJWVQ4ZW9PTll2cUI4MldTWi1sU3hnRFE4NEJpLXAxY2VQSm9Za1FfYVp2T1c2dGdRNUl3bXRPRDdPbEdQNGI2TVJYMmVEMHpIOdIBrgJBVV95cUxPZnVzTTh1Q0F5eUFBb3h4QzlfVVQ2M0dUZndvbm0wSHpMZW5ORF9xc2xvQjN0ckZWUTlQOGhtdlBYelJnVmxyZUllS3RLbElhXzVuNlFpQjQwYkhaenZXbFBweUhvb2NjUXYxc3JCOTBKb3hmNVlpRmRNdjlWMno5RXFZZjU1cVpoTU5BSXNRTWQ1TGlMLWVQcVRiLXVUZ2paQ1BXYWp3Q19NaVlPRXY5NUM2Mk1wLWZNZXJMRjhYWWd3S0lQbjJkbElGN3dGdS1qdmloV3VqbG1RUEtDVWQxRzhzcVUxc3gzSUR5Sm8xbWRrWTVORTZhSU4yZTBUSTBva0dkbFFJRW1EV0tsaF9DaV9HSDRlZTg3U3NBVDBteGV0TDVpWEVHTlY0LXlNUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Unknown gunmen open fire at Punjabi singer Guru Randhawa's ancestral home in Gurdaspur - India Today - India Today**
+- Publisher: India Today
+- Published: Fri, 18 Dec 2026 12:15:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMHNyaWpvYlR0S0ZQMVNkV3lOczdHeHFuOUZjczItZjRyQzkyZVpfcGpRVDk1ZVNPRUFPWVI0aUZRUVVwME5HbzUzNzRodVcxbzdDa0RYU2xjZVhUbzZRb2xTT0FfUldEUkxEV3pjTGdSdlJiVjBzcWQ0endPTjFVc1lWSFV5WS1QWmtlTFhfWHJHWU5VTEY3aEcxMnBQcVlrV04wSjdyTFVYaTR3TmZoYk11RFBJZUIyb2FRWjlDWDdHSVhmVEh2VG1aR3F3bzFubVHSAdcBQVVfeXFMTy1RWHJ0cnVOWjZpRWhmV3dxeEw5TFFRMXVneDFvQkROY3JfV2xkSDBPbno4MEx6WTJ6VWRVV09QQ1A2dmxjOHFNQngwdUFuS2tJTTV6TGZ4Tjk4enYzV3dSaEZJZXh3R3JRQ0k5RjBNUnViMi1OQlg0Sk8zLWdGTjQzdVFhMHQtY29hTDZVM3V2VlI0WXRySzcwdVFZNDFzT3pqaTh0TkYzTjh4azdkbzViOWJGSXdpeVNmZk1XTlZ3LTRmUm53RVE0bDU2SEhROWxjWldydTQ?oc=5&hl=en-US&gl=US&ceid=US:en
+
+2. **6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On - NDTV**
+- Publisher: NDTV
+- Published: Fri, 18 Dec 2026 10:08:50 GMT
+- Article: https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmRLZWhwSlBqR25uQzhfeWRoc01uTGktN28zWms0SHBmdy1OQ0p5b251UlBPNkhzWlVLYVdERzVqeVk5dWhybUdEU2ZYMGhSMkg3aWU3YWJKbXRoejI4UU1wc1JGYWUtNDlDLTFUdnJieWZwdVotTTdPa2VtWThqR3RiS3hranFaYThUT29seWtZV2o3NGxWckVuVC1PNzNlNi1qTmVVTmZZRmktb3RFQjNXb1R3Y28?oc=5&hl=en-US&gl=US&ceid=US:en
+
+3. **Guru Randhawa says gunfire cannot shake his love for Punjab and India - India Today**
+- Publisher: India Today
+- Published: Sat, 19 Dec 2026 09:09:12 GMT
+- Article: https://news.google.com/rss/articles/CBMigAJBVV95cUxNUjZiZEVQNTlEc2x1Y3dSOVZScWt6aFRzZTAwUmI1X1ZmSnNycVBkd0RUbVl4WnNHTTNTbnJoQ1E1NUNCUWgydXhnb0lWM0ZVLTBzYzZFRXpUeEZIZVhjNFJPV0l6VXl6cWs3TFpPd0tZV1NBSVVaZUtaUDRNaEtLeThZM0MzQ1ZhSFAxSEVmUXpKSFU4dGJ3Ums4MDlfX3ozeUM3MnVRVl9YZk5rdTVmaVJMV2ctWjNGbW40cVgzTlFZWWhwUFdLLWJSRVd5aGd6QXlHYzZuclUxUG9pcEJCRTh1R0E0akRSaU4tU1NBb3RieXJENlVGLXFINWFGb3Zz0gGGAkFVX3lxTFBQU3ozZUJEYTd1bzdYWmtKbG1ZQjROeEYzNmhCa3lMemtSc2dpWjMxX1hJWFM5cVp6NjVqeXZiNVJTSnRwMHJwLUhrZ1pXZFg1QVpqQTZXWkxTYTJtTW15eklGcjdSSVpGSUFaUllNTnBzMVZtXzZfS2ZKaEZ0QzJBUjg4UGVoa3VLS2VabVl2R2t2eXp5OUV3RnNsQi1QLVJ1WnM3bk14M3BwTHl3Q1VwNDlBamlvdV96UHdFWmJHNjlwNlctUHhVUjdHd3BaQk9tTUYwVXViUUplaWlxZHZGMjB3S2s1T2NTNUJGVVNMbWt2dXlIVkppMnRSN0loYVllcFpfb1E?oc=5&hl=en-US&gl=US&ceid=US:en
+
+4. **Unidentified men open fire at singer Guru Randhawa's residence in Punjab - The New Indian Express**
+- Publisher: The New Indian Express
+- Published: Fri, 18 Dec 2026 18:49:13 GMT
+- Article: https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEVSTi1kSFVzTUJEM0xJdGJfVTVXSDYtYVVFM0xPRDlHaDh3SzlOTkwtMTh6TXZXZncxQTBzNjFKSnVfWlptMURaMllISEN0WHB5OS1TX2ZfcndxXzJsb2tzcHREQ19SXzdORU44X1dOMDh1eUlVMzA1OW9aTmppRVRvb1A1U0V3N1Rpd3Z0ZnhKQjFORlQ4dGpVUk9vYkx5Vk1uZE1qZG5MT0JGTmIzUWtvc2JtX0hDTWFEeTctVdIBzAFBVV95cUxQbmxZZGtLeDczaXRMZHpoNnduRE51S0w0VGZOMGoxbDhqTDZOZDN1SWdLbW1qMC1kTVFfN01lRVlvSEhFYXBuRlJJQXhFNnNmTUo4MTlHaGJaUDR5N3l2a0FoOUtkVEY1dUVfSGlIRlpfMUxyRF9IM05CRk4zc1dCUmdGZVB5Tm5Qd3FUQU5oSm1EeW5zckZKUEhQSTJPVFNPdDVpWlZhMFM0S1ZkMHhpRVhrOHhkVWtMMjgwcmVpS3dFd0VSVk5mWFk2eDM?oc=5
+
+5. **Gunmen open fire at Guru Randhawa’s ancestral home - The Pioneer**
+- Publisher: The Pioneer
+- Published: Fri, 18 Dec 2026 22:31:54 GMT
+- Article: https://news.google.com/rss/articles/CBMihwFBVV95cUxQRGhJN2tlZDR1THg0YnE4NEpEZUFGOVpQYmhHWm9DQ1JFRmVDR3RKcWxKT2xpZUdxZjBIS3gxQ0ZkWmx2MHRrMjh1TmpRNVc4VjdTXzF1bUZCeUlDX1ltOHpYcGdJYU90Z1RERDdmNDJOcWJEc2hBVUdaZFdjM0x5V25mbkZ4UzjSAZQBQVVfeXFMUDVGRjgzMVU0c1VEYlFOV25yOTNjZjM0MHFLOUhlaHB4am93ZXRtbFd3NUhDcnFjeEk3dHZmZUZMdDc1MXRPdGVXNEhNSEdKalptaHJxYVkwUFktemtvV3BCTWlWM1RxRktNSThQNGZybjZFV1JBUWRYVWtKVG94dUpCcTlnaUpWWl8xdHZZVm1DU2tMXw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+6. **Guru Randhawa BREAKS SILENCE after firing at his ancestral home in Punjab: “You can fire shots outside my walls, but you cannot shake the love I carry” - Bollywood Hungama**
+- Publisher: Bollywood Hungama
+- Published: Sat, 19 Dec 2026 08:55:33 GMT
+- Article: https://news.google.com/rss/articles/CBMiogJBVV95cUxQZmtsYVhIRjJJWHBhM0x0cVFzUk8tRlBRQzd6RmU4d0tXbHVfWmdWb0lzQXNOdFA3OEMtRC1ORHFsQUExWnVIMm5UT0VQenZDNldzUVl4YzZvN0FncVI1Tzhkd3prc2xqN3liUzQtSEtoU1V4RF94Z0E2c2dnU1IycW1OcXNhWjZhYzdUUW1VZWRMOUN2bDZOcUVxZ2FYajNEaTFrdC1YRGk0ZkdkQUd3TDdDSGFJZW12dzRnYnpCVl9qbGFvd3F5Y2F1RlpNcGNzRVhRNE5HU3JHTEtEUzlMUnU2WXliTFdtNk9ybkg0c2oxNnR3eHBPNnpKYmNZQ3hFQV9qZXF0VFR6amZCeE1QSEtReDVkUmNKTl9mMkh4NFN3QdIBpwJBVV95cUxQLXA1MjVtMjlzbXlnaTdqeGJDdklxNFF1X1o1cEVKMlRMeXY2TzlrTVNRLVEtNFZLYkI0eWxOb0E1VlFJU0M4NTFOVVhld1g5V3dWcDY4YnJWR3Y5dnY0Q0JsOHhnS1lNaXVYMk9keUYwWXBvYS1TemtyTEY4N2R3aTY2TXBfdTR2S09jLTNpRC1QTXdUWTJVNm1nYjd3aWszNHRsTkNyS0RNZTlwX2hKMmxYWDJaUGlXVVJHdWc4a3JMWE9XVDhiYUhvOVZ0N1ViMGZaMl82ZkZtNnpWWVpaR0R1bHc3Zm5OZmJWdmVSSzQxT094bm1hNFRRY0dQVEVFQm9zdWtwVzJjNGxFQ1ZnZHVEVTBUbDJzRnU5NDYyWHBnTlhfczBj?oc=5
+
+7. **‘Small surprise’: Bishnoi gang claims firing at singer Guru Randhawa’s Punjab home, threatens next target - The Times of India**
+- Publisher: The Times of India
+- Published: Fri, 18 Dec 2026 05:14:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd29keFBKNUxha2xPRlZFaV8zLWJRUXlqSEVTRG9RSFduaGFTSTFZSTZZSEJZR0dfamYtOHJ4Yy1xd1lOUDBWaWQySU5JLWZpaDJKbnhQcmI2RDNBOUgxMTg5YW9Od2kzYWZwdm1mQURTMmo4TnZEbmc1a0VSSjZjX2lJaEFkQUNMcHhJdWFTQThZaG5DSktPS2hDNmV4ZDV4NEFOck4wSTA0MzdtOUktQXhOWEViblBWdVNyRWFSYzNLVXZfRmRmQ0pkNURmNkREVkJNMVR6NnBKQWx2WVRrNVdUS2ljX3N2R2VmRDg2UnV2ZDB1R1gwZTNHLW7SAYICQVVfeXFMUDFySExyYmZPTnlObmRpU1BtcTY3UDh3Y0gzS1NxbWRRanFjcUhSbU1kUS1INGVxdXBjWE5sU3BqRUdJVm82VjNRRnpaWERWQ2FnWWF5SXh4LXQ3QlVJWG5TRGhZZHhNNmRHNFo4WVRIbUh4Ukotc3E5WHVZUDRtT0ZCLVYxUnBQYlNfUkdIbFBGRU5TSU9WN0MyTXpvWm1la01QVUFIenBtNHFQM25EQ0JMelZFdEdPMzdLWHpWakpXTGNVWE1JLXVNV2hIUFpHZ05NZ09xZUFZVjBTRDdWRGVGWml3WlcwTEdja2ZnRkhLNGc2dHNHSjZRVTBaeUl3U3R3?oc=5
+
+8. **Firing at Punjabi singer Guru Randhawa’s house in Gurdaspur - The Tribune**
+- Publisher: The Tribune
+- Published: Fri, 18 Dec 2026 06:00:11 GMT
+- Article: https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU9CUk14VXI0RWNhd1R4Z3VuU0JlcDdtQlNxNXh0d2NqQ0NjS1V1M2dkeWRNUzdCaXlMNFRZUnJfUVIzcm1IN19lWlFZelRKb2xLVEpuU0NIM2xEaHBwUW9LZzJUM1VxU1JXRzdkd3JfNDR0OHlFOHhPQ2dNd00xMFd0UHNGQm9XSWlBU0ZRekp5TGhrUEdIRXdTRnV2YTZTMVBlYdIBqAFBVV95cUxPbjc4WkxlSjJfVXA1ZndVLUFUZFlfUmdRM0JxclBDU2t2MkxlRmNoMGVGbDRqLW56SXVSZGxtck5uazRidTF1N0t0Q3hhZGUyX0kwS2FEREVPaEJ1ekhFSWRweUdIelRZYjJ4X0wyWDIzVnF5aVQzTVdMb2JWeUtxeFV4TFl5aUVzclYtZjVxNktVeUVhS0NlWVB2WGhWekZBNWp1cVJJZU8?oc=5
 
 ### Extracted information
-- Indiramma Housing Scheme 2026: Telangana offering 2,400 flats for Rs 3.5 lakh; check locations, eligibilit The Economic Times
-  - Publisher: The Economic Times
+- 6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On NDTV
+  - Publisher: NDTV
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiqAJBVV95cUxPMThLVHptQnRIQWRNbHBMT1FvRGRKclVKejhGd2tFUm1iNGlIOE1ick96ZjRHQXBNUnhKOVJhcHMzN1R3UHZyNEcwcHRWNGlCTXluYkx2SDAxa3BjNlVoMEp3dG9aNXcwR0JEOUFqNllEVXJkR0JfVWZFbFlieFZMNWU0MVhCelVBbG1sazd2RWpVTmNOWUc0VjRKSEdYQ1JvbXJDOFFXZmFQTUpxN2o0MldVZkRTRGxBRGVXWmkxM3FuSF9pMHFhdThVUlVjclk0VTk5VUVpYVF1Smh5WXpJWVQ4ZW9PTll2cUI4MldTWi1sU3hnRFE4NEJpLXAxY2VQSm9Za1FfYVp2T1c2dGdRNUl3bXRPRDdPbEdQNGI2TVJYMmVEMHpIOdIBrgJBVV95cUxPZnVzTTh1Q0F5eUFBb3h4QzlfVVQ2M0dUZndvbm0wSHpMZW5ORF9xc2xvQjN0ckZWUTlQOGhtdlBYelJnVmxyZUllS3RLbElhXzVuNlFpQjQwYkhaenZXbFBweUhvb2NjUXYxc3JCOTBKb3hmNVlpRmRNdjlWMno5RXFZZjU1cVpoTU5BSXNRTWQ1TGlMLWVQcVRiLXVUZ2paQ1BXYWp3Q19NaVlPRXY5NUM2Mk1wLWZNZXJMRjhYWWd3S0lQbjJkbElGN3dGdS1qdmloV3VqbG1RUEtDVWQxRzhzcVUxc3gzSUR5Sm8xbWRrWTVORTZhSU4yZTBUSTBva0dkbFFJRW1EV0tsaF9DaV9HSDRlZTg3U3NBVDBteGV0TDVpWEVHTlY0LXlNUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmRLZWhwSlBqR25uQzhfeWRoc01uTGktN28zWms0SHBmdy1OQ0p5b251UlBPNkhzWlVLYVdERzVqeVk5dWhybUdEU2ZYMGhSMkg3aWU3YWJKbXRoejI4UU1wc1JGYWUtNDlDLTFUdnJieWZwdVotTTdPa2VtWThqR3RiS3hranFaYThUT29seWtZV2o3NGxWckVuVC1PNzNlNi1qTmVVTmZZRmktb3RFQjNXb1R3Y28?oc=5&hl=en-US&gl=US&ceid=US:en
+- Guru Randhawa says gunfire cannot shake his love for Punjab and India India Today
+  - Publisher: India Today
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxNUjZiZEVQNTlEc2x1Y3dSOVZScWt6aFRzZTAwUmI1X1ZmSnNycVBkd0RUbVl4WnNHTTNTbnJoQ1E1NUNCUWgydXhnb0lWM0ZVLTBzYzZFRXpUeEZIZVhjNFJPV0l6VXl6cWs3TFpPd0tZV1NBSVVaZUtaUDRNaEtLeThZM0MzQ1ZhSFAxSEVmUXpKSFU4dGJ3Ums4MDlfX3ozeUM3MnVRVl9YZk5rdTVmaVJMV2ctWjNGbW40cVgzTlFZWWhwUFdLLWJSRVd5aGd6QXlHYzZuclUxUG9pcEJCRTh1R0E0akRSaU4tU1NBb3RieXJENlVGLXFINWFGb3Zz0gGGAkFVX3lxTFBQU3ozZUJEYTd1bzdYWmtKbG1ZQjROeEYzNmhCa3lMemtSc2dpWjMxX1hJWFM5cVp6NjVqeXZiNVJTSnRwMHJwLUhrZ1pXZFg1QVpqQTZXWkxTYTJtTW15eklGcjdSSVpGSUFaUllNTnBzMVZtXzZfS2ZKaEZ0QzJBUjg4UGVoa3VLS2VabVl2R2t2eXp5OUV3RnNsQi1QLVJ1WnM3bk14M3BwTHl3Q1VwNDlBamlvdV96UHdFWmJHNjlwNlctUHhVUjdHd3BaQk9tTUYwVXViUUplaWlxZHZGMjB3S2s1T2NTNUJGVVNMbWt2dXlIVkppMnRSN0loYVllcFpfb1E?oc=5&hl=en-US&gl=US&ceid=US:en
+- Unidentified men open fire at singer Guru Randhawa's residence in Punjab The New Indian Express
+  - Publisher: The New Indian Express
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEVSTi1kSFVzTUJEM0xJdGJfVTVXSDYtYVVFM0xPRDlHaDh3SzlOTkwtMTh6TXZXZncxQTBzNjFKSnVfWlptMURaMllISEN0WHB5OS1TX2ZfcndxXzJsb2tzcHREQ19SXzdORU44X1dOMDh1eUlVMzA1OW9aTmppRVRvb1A1U0V3N1Rpd3Z0ZnhKQjFORlQ4dGpVUk9vYkx5Vk1uZE1qZG5MT0JGTmIzUWtvc2JtX0hDTWFEeTctVdIBzAFBVV95cUxQbmxZZGtLeDczaXRMZHpoNnduRE51S0w0VGZOMGoxbDhqTDZOZDN1SWdLbW1qMC1kTVFfN01lRVlvSEhFYXBuRlJJQXhFNnNmTUo4MTlHaGJaUDR5N3l2a0FoOUtkVEY1dUVfSGlIRlpfMUxyRF9IM05CRk4zc1dCUmdGZVB5Tm5Qd3FUQU5oSm1EeW5zckZKUEhQSTJPVFNPdDVpWlZhMFM0S1ZkMHhpRVhrOHhkVWtMMjgwcmVpS3dFd0VSVk5mWFk2eDM?oc=5
+- Gunmen open fire at Guru Randhawa’s ancestral home The Pioneer
+  - Publisher: The Pioneer
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxQRGhJN2tlZDR1THg0YnE4NEpEZUFGOVpQYmhHWm9DQ1JFRmVDR3RKcWxKT2xpZUdxZjBIS3gxQ0ZkWmx2MHRrMjh1TmpRNVc4VjdTXzF1bUZCeUlDX1ltOHpYcGdJYU90Z1RERDdmNDJOcWJEc2hBVUdaZFdjM0x5V25mbkZ4UzjSAZQBQVVfeXFMUDVGRjgzMVU0c1VEYlFOV25yOTNjZjM0MHFLOUhlaHB4am93ZXRtbFd3NUhDcnFjeEk3dHZmZUZMdDc1MXRPdGVXNEhNSEdKalptaHJxYVkwUFktemtvV3BCTWlWM1RxRktNSThQNGZybjZFV1JBUWRYVWtKVG94dUpCcTlnaUpWWl8xdHZZVm1DU2tMXw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 40 words
+**Estimated narration:** 75 words
 
-HOOK: Here's what happened: Indiramma Housing Scheme 2026: Telangana offering 2,400 flats for Rs 3.5 lakh; check locations, eligibilit - The Economic Times.
+HOOK: Here's what happened: Unknown gunmen open fire at Punjabi singer Guru Randhawa's ancestral home in Gurdaspur - India Today - India Today.
 
 REPORTED DETAILS:
-Indiramma Housing Scheme 2026: Telangana offering 2,400 flats for Rs 3.5 lakh; check locations, eligibilit The Economic Times
+6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On NDTV
+Guru Randhawa says gunfire cannot shake his love for Punjab and India India Today
+Unidentified men open fire at singer Guru Randhawa's residence in Punjab The New Indian Express
+Gunmen open fire at Guru Randhawa’s ancestral home The Pioneer
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in ఇందిరమ్మ ఇళ్ల పథకం? Here are the reported details. Follow InfoRush for more.
+What happened in guru randhawa? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -146,7 +177,7 @@ What happened in ఇందిరమ్మ ఇళ్ల పథకం? Here are th
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 39
+- Topics found: 37
 - Topics attempted: 2
 - Topics skipped: 0
 
