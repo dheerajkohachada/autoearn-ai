@@ -1,68 +1,88 @@
 # InfoRush Content Drafts
-Generated: 2026-12-19 09:30:00 UTC
+Generated: 2026-12-20 09:37:49 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: विजय हजारे ट्रॉफी
+## World News: lhuan-dre pretorius
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Vijay Hazare Trophy 2024-25 Venues and Grounds - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Fri, 18 Dec 2026 09:32:00 GMT
-- Article: https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ3ZXZE9UaXlqYWVHU1Vvb29TZldyU3pNMHAxM21ObzVIeVVIUkN6SGYxQjBjYzVIdFFBYk1VbkFjN0xQNTZ0R1ZaSUZwWm9ZMFNRZG5ueTBqRzR6aktzN3EteEVIZUxBcTdFYTB1dVV0dmkxakt1bFF0OFFIY3g4cXhlN0Z2UQ?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **South Africa's Lhuan-Dre Pretorius Fractures Thumb During 1st Test Against England - NDTV Sports**
+- Publisher: NDTV Sports
+- Published: Sat, 19 Dec 2026 14:40:58 GMT
+- Article: https://news.google.com/rss/articles/CBMivwFBVV95cUxQa0pKNXJteHBCek9DZWxYVWtNWTVnTzJwaG9fbkdPM0ZyVS1PMkZScmZrUTl4MU9EekhNalpYVldpNFlOZVh4aHRXVDJ6MTBIYVg4a19oRC11UDFaUmNGMUlSdERYaUR3VS1RZ2ExWGROTGJMTUp6clFpZ1VjNkpyUGZUdEloS3dESWl4RjF4VVJ6UkVSdmRrMlpPYTRxdGNSbmM5Rm96aTQzQl85cnQzOEJqWDR3aV9rbEVrVF9iTQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Vijay Hazare Trophy 2025/26 Photos | Latest Match Pictures & Action Shots - Cricinfo**
+2. **Lhuan-dre Pretorius Auction Price & Team - SA20 2027 - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Sat, 19 Dec 2026 17:10:57 GMT
+- Article: https://news.google.com/rss/articles/CBMie0FVX3lxTE83UjF4UHJyM2VZYUU4QWN6TlAyR003TFVhbDQ5cE50YWZVSERpWjN0N0x5bFNKcS1wVWN3a2ZjUmRiQUZseW9xb3FxSFdjc083V1ZoVG5qeG44M0NFRGhrYXliUjVBcUNjRGcxakVEcXR3YWhCUU5HY0phbw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+3. **South Africa pick Pretorius in Test squad for England series - AFP.com**
+- Publisher: AFP.com
+- Published: Sun, 20 Dec 2026 06:00:47 GMT
+- Article: https://news.google.com/rss/articles/CBMiS0FVX3lxTE95WWJxNldfZC13ZmhXbXRSODZwMWhNeWVNNmg5TXBraFltc0JrNVVJOVBMSFBsRlRNb29mZFpyMEdmdllFOVFwbnZZdw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+4. **Lhuan-dre Pretorius Auction Price & Team - IPL 2027 - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Sun, 20 Dec 2026 04:23:45 GMT
+- Article: https://news.google.com/rss/articles/CBMiekFVX3lxTFAyMWVzTnhSSmtKTjE0VUZzQ19nTmhpUDRmUWVEWTE0YzN3NUpBdkZKdkp0aXFzbFp1di13Q21yZDFTeEhlVG5kUWRZbHNLSFc1N2lGbl85a1gtOWd5aHhudXI1SGkwS183dEVQOUNfWUFpNldjSGNBbFVR?oc=5&hl=en-US&gl=US&ceid=US:en
+
+5. **Lhuan-dre Pretorius fractures thumb but will bat in 1st Test - The News Mill**
+- Publisher: The News Mill
+- Published: Sat, 19 Dec 2026 12:12:56 GMT
+- Article: https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0JMT25DZUxvX2s1YXlVMUVtNmdsZmJkMWE0NVJHY1ROTnR3djNwRjlKNnpDY0pRSTE2UTZSUUdmOU10T0NwT1JvWk9ad2JLTk5Qd3dSTHdCay1Db0Z5T3dUd3NRU3lhaWxZZUJ6cU1KMllHUjVTZE9Zb2lpWWxBUHVzWjZPX2lUV3poMkZMRE1kVlM5a0x4Qw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+6. **South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s - Al Jazeera**
+- Publisher: Al Jazeera
+- Published: Sat, 05 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTNjMTFtbHhqMzhVOFdEcEp4ZHY5Q1duNTgzanZGTm83WE0tRE9NMzVkNU1Zb29Ib3RyUWpHZXgtRnFBVzRpMDJmQzl2QlBjZTE5NFprLVdHNDB1eGRVNGFGODFYUVREWFNCcTR1Tm5CSm4zQ2t4eGQ0SjBZd3p4cHBKdVdWY0ZadG9oV016TWZNbDY2MUgwNDA1eFAzSklQN3NTQk1QY2E0WjhOVkdaNNIBtgFBVV95cUxOOEhpVEZkWDZvMTF1dkh5alNZU19VZlVYZFF1SFQ0TGdieTBIUDM5c0ZQVmFkU0NMQnBHZkNOc2QzaGhWWi1lOUI4RHNWaFo4N29WN1pPcmJyTFlBRUxvQm8tRkFzM0l4RGJEVEcxR0ZKaWtvVE80VElWSzQ3Mk0wSkNKbFBfRnlQZV9mY3VaYXlYQVQ1d21qQkNBNUJybFhldWNqTnpQRVpMdVdrcEVJZVZjWkdtZw?oc=5
+
+7. **Lhuan-dre Pretorius leaves the field with an injury - Cricinfo**
 - Publisher: Cricinfo
-- Published: Wed, 01 Jul 2026 23:24:14 GMT
-- Article: https://news.google.com/rss/articles/CBMifkFVX3lxTE1KU3BXQUFGdGU2ME1rdE1EVXZtTW5neVUwR0JXalFZYUt3d1E2UHlqMC1SMjBpS0ZwTTBQblNWSTVoejl5Vlp0ZFRQMUZkQmFxV1JtcFE5UnBxcklQUHl6ODNYeTZpZWMzUlN6SmJ6N3ItajdhNDRacElBSHZ1dw?oc=5
+- Published: Sat, 19 Dec 2026 13:40:33 GMT
+- Article: https://news.google.com/rss/articles/CBMilAFBVV95cUxPZldUeFZnekpkMU5Xb0tWT0RWTTZVMW1VRVpoVVAzUVhqazZYUnV4S3AySW1Ld0kwTXlEckVPXzdITE9xT19MazJodWdVZl9FOTYtdmdrSWdvQl9UeEF2LTB6dnVNOHA5V3FBd1VjWFlvbTVQTXVsblJzZlhjV0dWM3ZSMFJlOVgxSWZrYUZvZmR3b00w?oc=5
 
-3. **Rishabh Pant available for Delhi in Vijay Hazare Trophy 2026-27 - Cricbuzz**
+8. **Lhuan-dre Pretorius’ 57 vs BAN | 1st ODI - Cricbuzz**
 - Publisher: Cricbuzz
-- Published: Mon, 07 Dec 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMivAFBVV95cUxNVDRaOEVTYnRLQ21leGp6bm1EYXpKSWZISURBXzBFR29oaXpwam94MmpBeXlmRExKU2UzanlKaVNyemoxakFhcGZidkRhLUNtUFFvNnJ3UUdHTlJVd0pUNkFlWWYyOEhibm9rY0ctOF9odmNxUHRKdmpBV0VlOEpoMktDbmZHbWVUTklFdUt6SDJjM2JkcnhYaUMzX3NkQTJpOUdwQlA2RXVtNVdnR0NTdk9EaXBBNkx3bVhCUA?oc=5&hl=en-US&gl=US&ceid=US:en
-
-4. **Vijay Hazare Trophy Elite 2026-27 Venues and Grounds - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Mon, 25 May 2026 13:37:07 GMT
-- Article: https://news.google.com/rss/articles/CBMijwFBVV95cUxNTzAxdk83dzlweUZNemtIbWFvbVExS2VoeHVUY2d4eFpHWkZxMVR3ZVpIY1lHcjJrUVY0dDBOMHdEeTlteUJUSTcwTmVxWUxib1JYM2U2RDBiUlNrdVc5OTZYSFNvOEhhVkVVRGVJV2EtRS1TaDJjS3M5S29HVmJqc3RBNFBMRjc3WEJ6ZW8xQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- Published: Sun, 20 Dec 2026 03:51:08 GMT
+- Article: https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVFxeF91ODlXS3dXSi1sc1NFR0pJNlVsZmRTdDdNbUt4TGZuVm1naFdKUTVzc04wOFJadHowTUlkMmh1N0YtdnU2TjdMOG9Bb2xKMkkxUUt2aTRCQW1kZjF4QWRfdEUtTGwwb3BCZTNPNHhDRnk0ek5Hb014WUFHZW1pSEU0VkFTbDV4bA?oc=5
 
 ### Extracted information
-- Vijay Hazare Trophy 2024-25 Venues and Grounds Cricbuzz
+- Lhuan-dre Pretorius Auction Price & Team - SA20 2027 Cricbuzz
   - Publisher: Cricbuzz
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ3ZXZE9UaXlqYWVHU1Vvb29TZldyU3pNMHAxM21ObzVIeVVIUkN6SGYxQjBjYzVIdFFBYk1VbkFjN0xQNTZ0R1ZaSUZwWm9ZMFNRZG5ueTBqRzR6aktzN3EteEVIZUxBcTdFYTB1dVV0dmkxakt1bFF0OFFIY3g4cXhlN0Z2UQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- Vijay Hazare Trophy 2025/26 Photos | Latest Match Pictures & Action Shots Cricinfo
-  - Publisher: Cricinfo
+  - Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE83UjF4UHJyM2VZYUU4QWN6TlAyR003TFVhbDQ5cE50YWZVSERpWjN0N0x5bFNKcS1wVWN3a2ZjUmRiQUZseW9xb3FxSFdjc083V1ZoVG5qeG44M0NFRGhrYXliUjVBcUNjRGcxakVEcXR3YWhCUU5HY0phbw?oc=5&hl=en-US&gl=US&ceid=US:en
+- South Africa pick Pretorius in Test squad for England series AFP.com
+  - Publisher: AFP.com
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE1KU3BXQUFGdGU2ME1rdE1EVXZtTW5neVUwR0JXalFZYUt3d1E2UHlqMC1SMjBpS0ZwTTBQblNWSTVoejl5Vlp0ZFRQMUZkQmFxV1JtcFE5UnBxcklQUHl6ODNYeTZpZWMzUlN6SmJ6N3ItajdhNDRacElBSHZ1dw?oc=5
-- Rishabh Pant available for Delhi in Vijay Hazare Trophy 2026-27 Cricbuzz
+  - Link: https://news.google.com/rss/articles/CBMiS0FVX3lxTE95WWJxNldfZC13ZmhXbXRSODZwMWhNeWVNNmg5TXBraFltc0JrNVVJOVBMSFBsRlRNb29mZFpyMEdmdllFOVFwbnZZdw?oc=5&hl=en-US&gl=US&ceid=US:en
+- Lhuan-dre Pretorius Auction Price & Team - IPL 2027 Cricbuzz
   - Publisher: Cricbuzz
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxNVDRaOEVTYnRLQ21leGp6bm1EYXpKSWZISURBXzBFR29oaXpwam94MmpBeXlmRExKU2UzanlKaVNyemoxakFhcGZidkRhLUNtUFFvNnJ3UUdHTlJVd0pUNkFlWWYyOEhibm9rY0ctOF9odmNxUHRKdmpBV0VlOEpoMktDbmZHbWVUTklFdUt6SDJjM2JkcnhYaUMzX3NkQTJpOUdwQlA2RXVtNVdnR0NTdk9EaXBBNkx3bVhCUA?oc=5&hl=en-US&gl=US&ceid=US:en
-- Vijay Hazare Trophy Elite 2026-27 Venues and Grounds Cricbuzz
-  - Publisher: Cricbuzz
+  - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTFAyMWVzTnhSSmtKTjE0VUZzQ19nTmhpUDRmUWVEWTE0YzN3NUpBdkZKdkp0aXFzbFp1di13Q21yZDFTeEhlVG5kUWRZbHNLSFc1N2lGbl85a1gtOWd5aHhudXI1SGkwS183dEVQOUNfWUFpNldjSGNBbFVR?oc=5&hl=en-US&gl=US&ceid=US:en
+- Lhuan-dre Pretorius fractures thumb but will bat in 1st Test The News Mill
+  - Publisher: The News Mill
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxNTzAxdk83dzlweUZNemtIbWFvbVExS2VoeHVUY2d4eFpHWkZxMVR3ZVpIY1lHcjJrUVY0dDBOMHdEeTlteUJUSTcwTmVxWUxib1JYM2U2RDBiUlNrdVc5OTZYSFNvOEhhVkVVRGVJV2EtRS1TaDJjS3M5S29HVmJqc3RBNFBMRjc3WEJ6ZW8xQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0JMT25DZUxvX2s1YXlVMUVtNmdsZmJkMWE0NVJHY1ROTnR3djNwRjlKNnpDY0pRSTE2UTZSUUdmOU10T0NwT1JvWk9ad2JLTk5Qd3dSTHdCay1Db0Z5T3dUd3NRU3lhaWxZZUJ6cU1KMllHUjVTZE9Zb2lpWWxBUHVzWjZPX2lUV3poMkZMRE1kVlM5a0x4Qw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 53 words
+**Estimated narration:** 61 words
 
-HOOK: Here's what happened: Vijay Hazare Trophy 2024-25 Venues and Grounds - Cricbuzz.
+HOOK: Here's what happened: South Africa's Lhuan-Dre Pretorius Fractures Thumb During 1st Test Against England - NDTV Sports.
 
 REPORTED DETAILS:
-Vijay Hazare Trophy 2024-25 Venues and Grounds Cricbuzz
-Vijay Hazare Trophy 2025/26 Photos | Latest Match Pictures & Action Shots Cricinfo
-Rishabh Pant available for Delhi in Vijay Hazare Trophy 2026-27 Cricbuzz
-Vijay Hazare Trophy Elite 2026-27 Venues and Grounds Cricbuzz
+Lhuan-dre Pretorius Auction Price & Team - SA20 2027 Cricbuzz
+South Africa pick Pretorius in Test squad for England series AFP.com
+Lhuan-dre Pretorius Auction Price & Team - IPL 2027 Cricbuzz
+Lhuan-dre Pretorius fractures thumb but will bat in 1st Test The News Mill
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in विजय हजारे ट्रॉफी? Here are the reported details. Follow InfoRush for more.
+What happened in lhuan-dre pretorius? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -79,85 +99,78 @@ What happened in विजय हजारे ट्रॉफी? Here are the r
 
 ---
 
-## World News: guru randhawa
-**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: उत्तर प्रदेश
+**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Unknown gunmen open fire at Punjabi singer Guru Randhawa's ancestral home in Gurdaspur - India Today - India Today**
-- Publisher: India Today
-- Published: Fri, 18 Dec 2026 12:15:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMHNyaWpvYlR0S0ZQMVNkV3lOczdHeHFuOUZjczItZjRyQzkyZVpfcGpRVDk1ZVNPRUFPWVI0aUZRUVVwME5HbzUzNzRodVcxbzdDa0RYU2xjZVhUbzZRb2xTT0FfUldEUkxEV3pjTGdSdlJiVjBzcWQ0endPTjFVc1lWSFV5WS1QWmtlTFhfWHJHWU5VTEY3aEcxMnBQcVlrV04wSjdyTFVYaTR3TmZoYk11RFBJZUIyb2FRWjlDWDdHSVhmVEh2VG1aR3F3bzFubVHSAdcBQVVfeXFMTy1RWHJ0cnVOWjZpRWhmV3dxeEw5TFFRMXVneDFvQkROY3JfV2xkSDBPbno4MEx6WTJ6VWRVV09QQ1A2dmxjOHFNQngwdUFuS2tJTTV6TGZ4Tjk4enYzV3dSaEZJZXh3R3JRQ0k5RjBNUnViMi1OQlg0Sk8zLWdGTjQzdVFhMHQtY29hTDZVM3V2VlI0WXRySzcwdVFZNDFzT3pqaTh0TkYzTjh4azdkbzViOWJGSXdpeVNmZk1XTlZ3LTRmUm53RVE0bDU2SEhROWxjWldydTQ?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **UP CM Kamal Yojana 2026: Official Portal Not Working or OTP Not Coming? How to Fix a Stuck Online Application - Jagran Josh**
+- Publisher: Jagran Josh
+- Published: Sat, 19 Dec 2026 07:22:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi6AFBVV95cUxON3dKSDQwWHVPS3A3V1ZXQm4wQmN1azE3Tlg2TWZpTkZVMC1weUNZUnpFd0ctWFlXMlRqcFFwanZxSkI2ZlE5eXJvQUhuRkVYVFJoQ2ZFRWlaQVdwN0ZCTlVUN0xfaG1rUFJXX2Q0T2xlWkx4bFJkTnJUaFVEOWY5anlFb3lhOW9kUmJiemkwT3JMd0NoTTJGYVNXLTVtbF96MkF1TGVTRWVKcm9VZTF0ZzBOYVI1ZFctc1pWeEMtNjdpVi1XNUQ3N1pPNlN0eXhZejlGX1NCdkp2NldmTUJYanpOcEVQU1lw0gHvAUFVX3lxTE9feVhxbWVrM3ppc0Y1M08xMzlUNWdFY0pBcmdpSzQ2OW9xOGlTYzlFSWxZM3NuZE0zUFVRcFB4SWhkaUJCNjRDSl9Bck56MVhmVlRZR3hRYUFiaVg2aFpWeVR0UUJaTUxuaEVXUkhfWjRxMjJZTkEtUEVRcTRvZlcwUl9RRzlLbTRJT2RwelRnSFpXR0hWV2o5ZVE5aGlSbElWYUttbG95NHNyN3F4WW5MRmFaVEpSSlhMdzZpeDlwcFJuekdDclFJeTQ4WTd2SXNLQkxhS3NMaEJsVjJIRXNUeXdlSGxjOTBfZTFGSkZB?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On - NDTV**
-- Publisher: NDTV
-- Published: Fri, 18 Dec 2026 10:08:50 GMT
-- Article: https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmRLZWhwSlBqR25uQzhfeWRoc01uTGktN28zWms0SHBmdy1OQ0p5b251UlBPNkhzWlVLYVdERzVqeVk5dWhybUdEU2ZYMGhSMkg3aWU3YWJKbXRoejI4UU1wc1JGYWUtNDlDLTFUdnJieWZwdVotTTdPa2VtWThqR3RiS3hranFaYThUT29seWtZV2o3NGxWckVuVC1PNzNlNi1qTmVVTmZZRmktb3RFQjNXb1R3Y28?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **CM Kamal Yojana Online Registration Form LIVE: Apply Online at cmkamal.up.gov.in, Check Last Date and Eligibility - Jagran Josh**
+- Publisher: Jagran Josh
+- Published: Sun, 20 Dec 2026 04:53:10 GMT
+- Article: https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeXRtRHd2dkxnN05XU1JfcFpCT294b19WV1QwYVZNMjNfcDdSRlgyNU9WazlkZWhRRzZtSGR3X2lOU1lyTjdPczg4Z3puam54NXRWS1NSck1sZmQzQXdpZFZwaV8tZk5zcG1MZVpIV0l6THNKY2lhVmExZVZYSWFqNldfVEVYSkhhRF9DV05QTjFFNWpXMFlpQ2ZjbkpHYjFNUGp4QUQwUjJvRVFYRHNFWUNMUW9VWEFtaG9FU2U4YnkzQWItY2ZybmNlWDI3ajNoY09YTDd6WVFQOGtpbmdkS25rNDRBTGI4MVc5dklGQkJIYm9YbVMzOVh30gGAAkFVX3lxTE56RTZkQVMwM094REtua0xTMHl3Z1ZzcWtYNy1nQnVxaWdESzB6REZMLWtQejZ6YlFRVGdiVVhXQ0JyTDBHVWpLWnlrSGJEQVJJSGVXRFdRQTRaUF9oR2FPX0N6VUV4NU5mZko1aERBUUZrRGpDSmtXZS1BcUY0R2NsRVNHMmNvbjlfWFdpaXBrdFNpWnBBTk1SNjdlZTVDYm93VmQwcXZaM29MWXAzRGx2UEdOa3VEYm1XMFJhZVJfNk1jNXh1dG44UUIybFdQVnU3MXROSHpQQUJQdnBldEotY2hhMElObGR2NndNQzFnaWJOWnVlRk9La0c2VzBWajA?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Guru Randhawa says gunfire cannot shake his love for Punjab and India - India Today**
-- Publisher: India Today
-- Published: Sat, 19 Dec 2026 09:09:12 GMT
-- Article: https://news.google.com/rss/articles/CBMigAJBVV95cUxNUjZiZEVQNTlEc2x1Y3dSOVZScWt6aFRzZTAwUmI1X1ZmSnNycVBkd0RUbVl4WnNHTTNTbnJoQ1E1NUNCUWgydXhnb0lWM0ZVLTBzYzZFRXpUeEZIZVhjNFJPV0l6VXl6cWs3TFpPd0tZV1NBSVVaZUtaUDRNaEtLeThZM0MzQ1ZhSFAxSEVmUXpKSFU4dGJ3Ums4MDlfX3ozeUM3MnVRVl9YZk5rdTVmaVJMV2ctWjNGbW40cVgzTlFZWWhwUFdLLWJSRVd5aGd6QXlHYzZuclUxUG9pcEJCRTh1R0E0akRSaU4tU1NBb3RieXJENlVGLXFINWFGb3Zz0gGGAkFVX3lxTFBQU3ozZUJEYTd1bzdYWmtKbG1ZQjROeEYzNmhCa3lMemtSc2dpWjMxX1hJWFM5cVp6NjVqeXZiNVJTSnRwMHJwLUhrZ1pXZFg1QVpqQTZXWkxTYTJtTW15eklGcjdSSVpGSUFaUllNTnBzMVZtXzZfS2ZKaEZ0QzJBUjg4UGVoa3VLS2VabVl2R2t2eXp5OUV3RnNsQi1QLVJ1WnM3bk14M3BwTHl3Q1VwNDlBamlvdV96UHdFWmJHNjlwNlctUHhVUjdHd3BaQk9tTUYwVXViUUplaWlxZHZGMjB3S2s1T2NTNUJGVVNMbWt2dXlIVkppMnRSN0loYVllcFpfb1E?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **CM Kamal Yojana 2026: How to Check Part Number and Serial Number Online? Know the Complete Process - Jagran Josh**
+- Publisher: Jagran Josh
+- Published: Sat, 19 Dec 2026 10:50:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaFA0Z2kzbmpCYjRDWWhuNUdURGw0V1BwT1JTWjAyRXpWVjVMNkI1THo3aVRyWW9YVjZKRE5ZZ3Z6dDAyeWV6dUVxc0E4QVlfOFBlRnZiTlo4dnJjM0ZYZFVWUXRWNGU4anEzWkNod0xFTTFfbFF2Y1o4ZFYwU3lLQ2IzdVlwM1NZVUxEY1dFcXZVS1BZX0dNMV9vNkRCa093Tk5FYWtFaFUtYmZVWUtfYkNoWFlMSldWWmxORC1pLVI1dmhtQWZ0UHh6eVpiT2hKUlVuVTNuOGdSLUFlc3BVaEctaTTSAesBQVVfeXFMTUFzLXIxa01yWWNqR0ZuMG51b0tfejVxXzB5WGduLTVXVTlNZ1cyU1lvS0R4bGgtYU95Mm1qR0Q3X0IwcXFlTzZPaFFOUUZWTENJMzFDT1g2YjNqb0ktY1hPRWZ0WUNkdlRDcTQtVVFvSHlYeVdHYklKamVRc2lXRWR4bmNtZ2gtcTFFOTVHMENzSjB6c2ZLOGhlTG9FYzFrMl8wbUZSR3VoRDJLcVdWWno3d2pCWkM2dTFVRDN5RlNudFVSQWtKWThDTXE3Y3BMblp4MXVvYkk3T2RiR2NLbXV1S05SUHkweWZNUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **Unidentified men open fire at singer Guru Randhawa's residence in Punjab - The New Indian Express**
-- Publisher: The New Indian Express
-- Published: Fri, 18 Dec 2026 18:49:13 GMT
-- Article: https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEVSTi1kSFVzTUJEM0xJdGJfVTVXSDYtYVVFM0xPRDlHaDh3SzlOTkwtMTh6TXZXZncxQTBzNjFKSnVfWlptMURaMllISEN0WHB5OS1TX2ZfcndxXzJsb2tzcHREQ19SXzdORU44X1dOMDh1eUlVMzA1OW9aTmppRVRvb1A1U0V3N1Rpd3Z0ZnhKQjFORlQ4dGpVUk9vYkx5Vk1uZE1qZG5MT0JGTmIzUWtvc2JtX0hDTWFEeTctVdIBzAFBVV95cUxQbmxZZGtLeDczaXRMZHpoNnduRE51S0w0VGZOMGoxbDhqTDZOZDN1SWdLbW1qMC1kTVFfN01lRVlvSEhFYXBuRlJJQXhFNnNmTUo4MTlHaGJaUDR5N3l2a0FoOUtkVEY1dUVfSGlIRlpfMUxyRF9IM05CRk4zc1dCUmdGZVB5Tm5Qd3FUQU5oSm1EeW5zckZKUEhQSTJPVFNPdDVpWlZhMFM0S1ZkMHhpRVhrOHhkVWtMMjgwcmVpS3dFd0VSVk5mWFk2eDM?oc=5
+4. **cmkamal.up.gov.in, UP CM Kamal Yojana LIVE 2026: Official Sarkari Website Link To Apply Online For Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana - Jagran Josh**
+- Publisher: Jagran Josh
+- Published: Fri, 18 Dec 2026 18:52:57 GMT
+- Article: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMVBWODNPX1NLYkpVenVaUVQ4eXJuY190M0liRTFPNFo3OUJhckZRVFFzV000UWpXNDQybzVaNGU4R19STno5cWRmN24yVllJbXFjRlFzRlVMSl9icXp6TEtlY0lpbnI5LWdJc2czT0xrRjRsTVl2eEpyYVphdmlPcFBXaEhaQUJMMjU5NnU2eXkxTEVTbTBqdnFhSWNveXM1ZHNUMjBBdVZuUlE4M20xa0dCX1o3TXVPUjRpZW9JVGszODByYWhEQ2dpWVBGQzBnUFhz?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **Gunmen open fire at Guru Randhawa’s ancestral home - The Pioneer**
-- Publisher: The Pioneer
-- Published: Fri, 18 Dec 2026 22:31:54 GMT
-- Article: https://news.google.com/rss/articles/CBMihwFBVV95cUxQRGhJN2tlZDR1THg0YnE4NEpEZUFGOVpQYmhHWm9DQ1JFRmVDR3RKcWxKT2xpZUdxZjBIS3gxQ0ZkWmx2MHRrMjh1TmpRNVc4VjdTXzF1bUZCeUlDX1ltOHpYcGdJYU90Z1RERDdmNDJOcWJEc2hBVUdaZFdjM0x5V25mbkZ4UzjSAZQBQVVfeXFMUDVGRjgzMVU0c1VEYlFOV25yOTNjZjM0MHFLOUhlaHB4am93ZXRtbFd3NUhDcnFjeEk3dHZmZUZMdDc1MXRPdGVXNEhNSEdKalptaHJxYVkwUFktemtvV3BCTWlWM1RxRktNSThQNGZybjZFV1JBUWRYVWtKVG94dUpCcTlnaUpWWl8xdHZZVm1DU2tMXw?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **Guru Randhawa BREAKS SILENCE after firing at his ancestral home in Punjab: “You can fire shots outside my walls, but you cannot shake the love I carry” - Bollywood Hungama**
-- Publisher: Bollywood Hungama
-- Published: Sat, 19 Dec 2026 08:55:33 GMT
-- Article: https://news.google.com/rss/articles/CBMiogJBVV95cUxQZmtsYVhIRjJJWHBhM0x0cVFzUk8tRlBRQzd6RmU4d0tXbHVfWmdWb0lzQXNOdFA3OEMtRC1ORHFsQUExWnVIMm5UT0VQenZDNldzUVl4YzZvN0FncVI1Tzhkd3prc2xqN3liUzQtSEtoU1V4RF94Z0E2c2dnU1IycW1OcXNhWjZhYzdUUW1VZWRMOUN2bDZOcUVxZ2FYajNEaTFrdC1YRGk0ZkdkQUd3TDdDSGFJZW12dzRnYnpCVl9qbGFvd3F5Y2F1RlpNcGNzRVhRNE5HU3JHTEtEUzlMUnU2WXliTFdtNk9ybkg0c2oxNnR3eHBPNnpKYmNZQ3hFQV9qZXF0VFR6amZCeE1QSEtReDVkUmNKTl9mMkh4NFN3QdIBpwJBVV95cUxQLXA1MjVtMjlzbXlnaTdqeGJDdklxNFF1X1o1cEVKMlRMeXY2TzlrTVNRLVEtNFZLYkI0eWxOb0E1VlFJU0M4NTFOVVhld1g5V3dWcDY4YnJWR3Y5dnY0Q0JsOHhnS1lNaXVYMk9keUYwWXBvYS1TemtyTEY4N2R3aTY2TXBfdTR2S09jLTNpRC1QTXdUWTJVNm1nYjd3aWszNHRsTkNyS0RNZTlwX2hKMmxYWDJaUGlXVVJHdWc4a3JMWE9XVDhiYUhvOVZ0N1ViMGZaMl82ZkZtNnpWWVpaR0R1bHc3Zm5OZmJWdmVSSzQxT094bm1hNFRRY0dQVEVFQm9zdWtwVzJjNGxFQ1ZnZHVEVTBUbDJzRnU5NDYyWHBnTlhfczBj?oc=5
-
-7. **‘Small surprise’: Bishnoi gang claims firing at singer Guru Randhawa’s Punjab home, threatens next target - The Times of India**
-- Publisher: The Times of India
-- Published: Fri, 18 Dec 2026 05:14:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd29keFBKNUxha2xPRlZFaV8zLWJRUXlqSEVTRG9RSFduaGFTSTFZSTZZSEJZR0dfamYtOHJ4Yy1xd1lOUDBWaWQySU5JLWZpaDJKbnhQcmI2RDNBOUgxMTg5YW9Od2kzYWZwdm1mQURTMmo4TnZEbmc1a0VSSjZjX2lJaEFkQUNMcHhJdWFTQThZaG5DSktPS2hDNmV4ZDV4NEFOck4wSTA0MzdtOUktQXhOWEViblBWdVNyRWFSYzNLVXZfRmRmQ0pkNURmNkREVkJNMVR6NnBKQWx2WVRrNVdUS2ljX3N2R2VmRDg2UnV2ZDB1R1gwZTNHLW7SAYICQVVfeXFMUDFySExyYmZPTnlObmRpU1BtcTY3UDh3Y0gzS1NxbWRRanFjcUhSbU1kUS1INGVxdXBjWE5sU3BqRUdJVm82VjNRRnpaWERWQ2FnWWF5SXh4LXQ3QlVJWG5TRGhZZHhNNmRHNFo4WVRIbUh4Ukotc3E5WHVZUDRtT0ZCLVYxUnBQYlNfUkdIbFBGRU5TSU9WN0MyTXpvWm1la01QVUFIenBtNHFQM25EQ0JMelZFdEdPMzdLWHpWakpXTGNVWE1JLXVNV2hIUFpHZ05NZ09xZUFZVjBTRDdWRGVGWml3WlcwTEdja2ZnRkhLNGc2dHNHSjZRVTBaeUl3U3R3?oc=5
-
-8. **Firing at Punjabi singer Guru Randhawa’s house in Gurdaspur - The Tribune**
-- Publisher: The Tribune
-- Published: Fri, 18 Dec 2026 06:00:11 GMT
-- Article: https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU9CUk14VXI0RWNhd1R4Z3VuU0JlcDdtQlNxNXh0d2NqQ0NjS1V1M2dkeWRNUzdCaXlMNFRZUnJfUVIzcm1IN19lWlFZelRKb2xLVEpuU0NIM2xEaHBwUW9LZzJUM1VxU1JXRzdkd3JfNDR0OHlFOHhPQ2dNd00xMFd0UHNGQm9XSWlBU0ZRekp5TGhrUEdIRXdTRnV2YTZTMVBlYdIBqAFBVV95cUxPbjc4WkxlSjJfVXA1ZndVLUFUZFlfUmdRM0JxclBDU2t2MkxlRmNoMGVGbDRqLW56SXVSZGxtck5uazRidTF1N0t0Q3hhZGUyX0kwS2FEREVPaEJ1ekhFSWRweUdIelRZYjJ4X0wyWDIzVnF5aVQzTVdMb2JWeUtxeFV4TFl5aUVzclYtZjVxNktVeUVhS0NlWVB2WGhWekZBNWp1cVJJZU8?oc=5
+5. **UP PGT 2026 Exam Analysis LIVE: Shift-Wise Difficulty Level, Good Attempts, Memory Based Questions - Jagran Josh**
+- Publisher: Jagran Josh
+- Published: Wed, 16 Dec 2026 17:10:18 GMT
+- Article: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUU13SHBTdGNQcjhZYjdmMzZlQXR3U1huUV9ZQ0I3cGp4X3lYVXVXYk1hMXphdXVXLWFsTTRnM1NTOTZFNHBvOWRONTFYNWlNTGlHX2RZNVQyNUhtcUpTSFZQZ0EwSnNNVDB6cWFvemRma2FuQTY1MGRCZWp6TXdVTS1ZQVIycjJRUThNdm1mcm83MlQ4NUZVOVVZTGVidlc0T1Q5YWFMRzhoRURta2JNWnR5Mzd3RU9vV0hzVzMwX0hsYkZiN0xnZm14Zl81dV9zX1FXQ0Z4aTnSAd8BQVVfeXFMTWEycFMzUHlNY1FvUHZRalkxdXowSDFUa3EyOVBYVXprQ0JEak9BWTA2OW9JZWU4UWxJUkMxSlA4ZGhNb0xuUWdkQ0Q4UlNuaUZvZURvT25GcU1IT1RPQy1yVUxyRm5PR2s1NnFxNGlZVXhrUHdCelhEMlhuVDV0N1BOTjUteG5PbGN4SUstN19XSlRLOHJjcTFXcldybzFZSEhxS2tJSFZCOFRvSjNjTmV4RUprNHg1SktjVU00bVVDLVY5MDZ6aXZkd2ZwZTJUWUx5Vzd1eVdlaUk2bklRcw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- 6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On NDTV
-  - Publisher: NDTV
+- UP CM Kamal Yojana 2026: Official Portal Not Working or OTP Not Coming?
+  - Publisher: Jagran Josh
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmRLZWhwSlBqR25uQzhfeWRoc01uTGktN28zWms0SHBmdy1OQ0p5b251UlBPNkhzWlVLYVdERzVqeVk5dWhybUdEU2ZYMGhSMkg3aWU3YWJKbXRoejI4UU1wc1JGYWUtNDlDLTFUdnJieWZwdVotTTdPa2VtWThqR3RiS3hranFaYThUT29seWtZV2o3NGxWckVuVC1PNzNlNi1qTmVVTmZZRmktb3RFQjNXb1R3Y28?oc=5&hl=en-US&gl=US&ceid=US:en
-- Guru Randhawa says gunfire cannot shake his love for Punjab and India India Today
-  - Publisher: India Today
+  - Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxON3dKSDQwWHVPS3A3V1ZXQm4wQmN1azE3Tlg2TWZpTkZVMC1weUNZUnpFd0ctWFlXMlRqcFFwanZxSkI2ZlE5eXJvQUhuRkVYVFJoQ2ZFRWlaQVdwN0ZCTlVUN0xfaG1rUFJXX2Q0T2xlWkx4bFJkTnJUaFVEOWY5anlFb3lhOW9kUmJiemkwT3JMd0NoTTJGYVNXLTVtbF96MkF1TGVTRWVKcm9VZTF0ZzBOYVI1ZFctc1pWeEMtNjdpVi1XNUQ3N1pPNlN0eXhZejlGX1NCdkp2NldmTUJYanpOcEVQU1lw0gHvAUFVX3lxTE9feVhxbWVrM3ppc0Y1M08xMzlUNWdFY0pBcmdpSzQ2OW9xOGlTYzlFSWxZM3NuZE0zUFVRcFB4SWhkaUJCNjRDSl9Bck56MVhmVlRZR3hRYUFiaVg2aFpWeVR0UUJaTUxuaEVXUkhfWjRxMjJZTkEtUEVRcTRvZlcwUl9RRzlLbTRJT2RwelRnSFpXR0hWV2o5ZVE5aGlSbElWYUttbG95NHNyN3F4WW5MRmFaVEpSSlhMdzZpeDlwcFJuekdDclFJeTQ4WTd2SXNLQkxhS3NMaEJsVjJIRXNUeXdlSGxjOTBfZTFGSkZB?oc=5&hl=en-US&gl=US&ceid=US:en
+- How to Fix a Stuck Online Application Jagran Josh
+  - Publisher: Jagran Josh
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxNUjZiZEVQNTlEc2x1Y3dSOVZScWt6aFRzZTAwUmI1X1ZmSnNycVBkd0RUbVl4WnNHTTNTbnJoQ1E1NUNCUWgydXhnb0lWM0ZVLTBzYzZFRXpUeEZIZVhjNFJPV0l6VXl6cWs3TFpPd0tZV1NBSVVaZUtaUDRNaEtLeThZM0MzQ1ZhSFAxSEVmUXpKSFU4dGJ3Ums4MDlfX3ozeUM3MnVRVl9YZk5rdTVmaVJMV2ctWjNGbW40cVgzTlFZWWhwUFdLLWJSRVd5aGd6QXlHYzZuclUxUG9pcEJCRTh1R0E0akRSaU4tU1NBb3RieXJENlVGLXFINWFGb3Zz0gGGAkFVX3lxTFBQU3ozZUJEYTd1bzdYWmtKbG1ZQjROeEYzNmhCa3lMemtSc2dpWjMxX1hJWFM5cVp6NjVqeXZiNVJTSnRwMHJwLUhrZ1pXZFg1QVpqQTZXWkxTYTJtTW15eklGcjdSSVpGSUFaUllNTnBzMVZtXzZfS2ZKaEZ0QzJBUjg4UGVoa3VLS2VabVl2R2t2eXp5OUV3RnNsQi1QLVJ1WnM3bk14M3BwTHl3Q1VwNDlBamlvdV96UHdFWmJHNjlwNlctUHhVUjdHd3BaQk9tTUYwVXViUUplaWlxZHZGMjB3S2s1T2NTNUJGVVNMbWt2dXlIVkppMnRSN0loYVllcFpfb1E?oc=5&hl=en-US&gl=US&ceid=US:en
-- Unidentified men open fire at singer Guru Randhawa's residence in Punjab The New Indian Express
-  - Publisher: The New Indian Express
+  - Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxON3dKSDQwWHVPS3A3V1ZXQm4wQmN1azE3Tlg2TWZpTkZVMC1weUNZUnpFd0ctWFlXMlRqcFFwanZxSkI2ZlE5eXJvQUhuRkVYVFJoQ2ZFRWlaQVdwN0ZCTlVUN0xfaG1rUFJXX2Q0T2xlWkx4bFJkTnJUaFVEOWY5anlFb3lhOW9kUmJiemkwT3JMd0NoTTJGYVNXLTVtbF96MkF1TGVTRWVKcm9VZTF0ZzBOYVI1ZFctc1pWeEMtNjdpVi1XNUQ3N1pPNlN0eXhZejlGX1NCdkp2NldmTUJYanpOcEVQU1lw0gHvAUFVX3lxTE9feVhxbWVrM3ppc0Y1M08xMzlUNWdFY0pBcmdpSzQ2OW9xOGlTYzlFSWxZM3NuZE0zUFVRcFB4SWhkaUJCNjRDSl9Bck56MVhmVlRZR3hRYUFiaVg2aFpWeVR0UUJaTUxuaEVXUkhfWjRxMjJZTkEtUEVRcTRvZlcwUl9RRzlLbTRJT2RwelRnSFpXR0hWV2o5ZVE5aGlSbElWYUttbG95NHNyN3F4WW5MRmFaVEpSSlhMdzZpeDlwcFJuekdDclFJeTQ4WTd2SXNLQkxhS3NMaEJsVjJIRXNUeXdlSGxjOTBfZTFGSkZB?oc=5&hl=en-US&gl=US&ceid=US:en
+- CM Kamal Yojana Online Registration Form LIVE: Apply Online at cmkamal.up.gov.in, Check Last Date and Eligibility Jagran Josh
+  - Publisher: Jagran Josh
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEVSTi1kSFVzTUJEM0xJdGJfVTVXSDYtYVVFM0xPRDlHaDh3SzlOTkwtMTh6TXZXZncxQTBzNjFKSnVfWlptMURaMllISEN0WHB5OS1TX2ZfcndxXzJsb2tzcHREQ19SXzdORU44X1dOMDh1eUlVMzA1OW9aTmppRVRvb1A1U0V3N1Rpd3Z0ZnhKQjFORlQ4dGpVUk9vYkx5Vk1uZE1qZG5MT0JGTmIzUWtvc2JtX0hDTWFEeTctVdIBzAFBVV95cUxQbmxZZGtLeDczaXRMZHpoNnduRE51S0w0VGZOMGoxbDhqTDZOZDN1SWdLbW1qMC1kTVFfN01lRVlvSEhFYXBuRlJJQXhFNnNmTUo4MTlHaGJaUDR5N3l2a0FoOUtkVEY1dUVfSGlIRlpfMUxyRF9IM05CRk4zc1dCUmdGZVB5Tm5Qd3FUQU5oSm1EeW5zckZKUEhQSTJPVFNPdDVpWlZhMFM0S1ZkMHhpRVhrOHhkVWtMMjgwcmVpS3dFd0VSVk5mWFk2eDM?oc=5
-- Gunmen open fire at Guru Randhawa’s ancestral home The Pioneer
-  - Publisher: The Pioneer
+  - Link: https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeXRtRHd2dkxnN05XU1JfcFpCT294b19WV1QwYVZNMjNfcDdSRlgyNU9WazlkZWhRRzZtSGR3X2lOU1lyTjdPczg4Z3puam54NXRWS1NSck1sZmQzQXdpZFZwaV8tZk5zcG1MZVpIV0l6THNKY2lhVmExZVZYSWFqNldfVEVYSkhhRF9DV05QTjFFNWpXMFlpQ2ZjbkpHYjFNUGp4QUQwUjJvRVFYRHNFWUNMUW9VWEFtaG9FU2U4YnkzQWItY2ZybmNlWDI3ajNoY09YTDd6WVFQOGtpbmdkS25rNDRBTGI4MVc5dklGQkJIYm9YbVMzOVh30gGAAkFVX3lxTE56RTZkQVMwM094REtua0xTMHl3Z1ZzcWtYNy1nQnVxaWdESzB6REZMLWtQejZ6YlFRVGdiVVhXQ0JyTDBHVWpLWnlrSGJEQVJJSGVXRFdRQTRaUF9oR2FPX0N6VUV4NU5mZko1aERBUUZrRGpDSmtXZS1BcUY0R2NsRVNHMmNvbjlfWFdpaXBrdFNpWnBBTk1SNjdlZTVDYm93VmQwcXZaM29MWXAzRGx2UEdOa3VEYm1XMFJhZVJfNk1jNXh1dG44UUIybFdQVnU3MXROSHpQQUJQdnBldEotY2hhMElObGR2NndNQzFnaWJOWnVlRk9La0c2VzBWajA?oc=5&hl=en-US&gl=US&ceid=US:en
+- CM Kamal Yojana 2026: How to Check Part Number and Serial Number Online?
+  - Publisher: Jagran Josh
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxQRGhJN2tlZDR1THg0YnE4NEpEZUFGOVpQYmhHWm9DQ1JFRmVDR3RKcWxKT2xpZUdxZjBIS3gxQ0ZkWmx2MHRrMjh1TmpRNVc4VjdTXzF1bUZCeUlDX1ltOHpYcGdJYU90Z1RERDdmNDJOcWJEc2hBVUdaZFdjM0x5V25mbkZ4UzjSAZQBQVVfeXFMUDVGRjgzMVU0c1VEYlFOV25yOTNjZjM0MHFLOUhlaHB4am93ZXRtbFd3NUhDcnFjeEk3dHZmZUZMdDc1MXRPdGVXNEhNSEdKalptaHJxYVkwUFktemtvV3BCTWlWM1RxRktNSThQNGZybjZFV1JBUWRYVWtKVG94dUpCcTlnaUpWWl8xdHZZVm1DU2tMXw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaFA0Z2kzbmpCYjRDWWhuNUdURGw0V1BwT1JTWjAyRXpWVjVMNkI1THo3aVRyWW9YVjZKRE5ZZ3Z6dDAyeWV6dUVxc0E4QVlfOFBlRnZiTlo4dnJjM0ZYZFVWUXRWNGU4anEzWkNod0xFTTFfbFF2Y1o4ZFYwU3lLQ2IzdVlwM1NZVUxEY1dFcXZVS1BZX0dNMV9vNkRCa093Tk5FYWtFaFUtYmZVWUtfYkNoWFlMSldWWmxORC1pLVI1dmhtQWZ0UHh6eVpiT2hKUlVuVTNuOGdSLUFlc3BVaEctaTTSAesBQVVfeXFMTUFzLXIxa01yWWNqR0ZuMG51b0tfejVxXzB5WGduLTVXVTlNZ1cyU1lvS0R4bGgtYU95Mm1qR0Q3X0IwcXFlTzZPaFFOUUZWTENJMzFDT1g2YjNqb0ktY1hPRWZ0WUNkdlRDcTQtVVFvSHlYeVdHYklKamVRc2lXRWR4bmNtZ2gtcTFFOTVHMENzSjB6c2ZLOGhlTG9FYzFrMl8wbUZSR3VoRDJLcVdWWno3d2pCWkM2dTFVRDN5RlNudFVSQWtKWThDTXE3Y3BMblp4MXVvYkk3T2RiR2NLbXV1S05SUHkweWZNUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- cmkamal.up.gov.in, UP CM Kamal Yojana LIVE 2026: Official Sarkari Website Link To Apply Online For Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana Jagran Josh
+  - Publisher: Jagran Josh
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMVBWODNPX1NLYkpVenVaUVQ4eXJuY190M0liRTFPNFo3OUJhckZRVFFzV000UWpXNDQybzVaNGU4R19STno5cWRmN24yVllJbXFjRlFzRlVMSl9icXp6TEtlY0lpbnI5LWdJc2czT0xrRjRsTVl2eEpyYVphdmlPcFBXaEhaQUJMMjU5NnU2eXkxTEVTbTBqdnFhSWNveXM1ZHNUMjBBdVZuUlE4M20xa0dCX1o3TXVPUjRpZW9JVGszODByYWhEQ2dpWVBGQzBnUFhz?oc=5&hl=en-US&gl=US&ceid=US:en
+- UP PGT 2026 Exam Analysis LIVE: Shift-Wise Difficulty Level, Good Attempts, Memory Based Questions Jagran Josh
+  - Publisher: Jagran Josh
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUU13SHBTdGNQcjhZYjdmMzZlQXR3U1huUV9ZQ0I3cGp4X3lYVXVXYk1hMXphdXVXLWFsTTRnM1NTOTZFNHBvOWRONTFYNWlNTGlHX2RZNVQyNUhtcUpTSFZQZ0EwSnNNVDB6cWFvemRma2FuQTY1MGRCZWp6TXdVTS1ZQVIycjJRUThNdm1mcm83MlQ4NUZVOVVZTGVidlc0T1Q5YWFMRzhoRURta2JNWnR5Mzd3RU9vV0hzVzMwX0hsYkZiN0xnZm14Zl81dV9zX1FXQ0Z4aTnSAd8BQVVfeXFMTWEycFMzUHlNY1FvUHZRalkxdXowSDFUa3EyOVBYVXprQ0JEak9BWTA2OW9JZWU4UWxJUkMxSlA4ZGhNb0xuUWdkQ0Q4UlNuaUZvZURvT25GcU1IT1RPQy1yVUxyRm5PR2s1NnFxNGlZVXhrUHdCelhEMlhuVDV0N1BOTjUteG5PbGN4SUstN19XSlRLOHJjcTFXcldybzFZSEhxS2tJSFZCOFRvSjNjTmV4RUprNHg1SktjVU00bVVDLVY5MDZ6aXZkd2ZwZTJUWUx5Vzd1eVdlaUk2bklRcw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 75 words
+**Estimated narration:** 79 words
 
-HOOK: Here's what happened: Unknown gunmen open fire at Punjabi singer Guru Randhawa's ancestral home in Gurdaspur - India Today - India Today.
+HOOK: Here's what happened: UP CM Kamal Yojana 2026: Official Portal Not Working or OTP Not Coming? How to Fix a Stuck Online Application - Jagran Josh.
 
 REPORTED DETAILS:
-6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On NDTV
-Guru Randhawa says gunfire cannot shake his love for Punjab and India India Today
-Unidentified men open fire at singer Guru Randhawa's residence in Punjab The New Indian Express
-Gunmen open fire at Guru Randhawa’s ancestral home The Pioneer
+UP CM Kamal Yojana 2026: Official Portal Not Working or OTP Not Coming?
+How to Fix a Stuck Online Application Jagran Josh
+CM Kamal Yojana Online Registration Form LIVE: Apply Online at cmkamal.up.gov.in, Check Last Date and Eligibility Jagran Josh
+CM Kamal Yojana 2026: How to Check Part Number and Serial Number Online?
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in guru randhawa? Here are the reported details. Follow InfoRush for more.
+What happened in उत्तर प्रदेश? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -177,7 +190,7 @@ What happened in guru randhawa? Here are the reported details. Follow InfoRush f
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 37
+- Topics found: 39
 - Topics attempted: 2
 - Topics skipped: 0
 
