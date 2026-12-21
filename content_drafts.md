@@ -1,88 +1,87 @@
 # InfoRush Content Drafts
-Generated: 2026-12-20 09:37:49 UTC
+Generated: 2026-12-21 10:58:47 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: lhuan-dre pretorius
+## World News: usman khawaja
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **South Africa's Lhuan-Dre Pretorius Fractures Thumb During 1st Test Against England - NDTV Sports**
+1. **"Nathan Lyon Kissed An Unknown Girl": Usman Khawaja Drops Bombshell, Reveals Australia Players' Partners Felt 'Betrayed' - NDTV Sports**
 - Publisher: NDTV Sports
-- Published: Sat, 19 Dec 2026 14:40:58 GMT
-- Article: https://news.google.com/rss/articles/CBMivwFBVV95cUxQa0pKNXJteHBCek9DZWxYVWtNWTVnTzJwaG9fbkdPM0ZyVS1PMkZScmZrUTl4MU9EekhNalpYVldpNFlOZVh4aHRXVDJ6MTBIYVg4a19oRC11UDFaUmNGMUlSdERYaUR3VS1RZ2ExWGROTGJMTUp6clFpZ1VjNkpyUGZUdEloS3dESWl4RjF4VVJ6UkVSdmRrMlpPYTRxdGNSbmM5Rm96aTQzQl85cnQzOEJqWDR3aV9rbEVrVF9iTQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- Published: Sun, 06 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNHdjdFROWlFhS3pxTVc3WmtSQUxfZUJ3TXBMdEhZVl8xOVBodW5KR01rak1MVVRRMjNqWFM5cnVVdzh4eGZrek01QmNhTzZVbWFJUjJONmNmQ2tmVWltb2MwM0FWZGR4aWVpZ2hvdnVBQTFMVTlvaC1UMFEyYk45a2I2WnVaOWpmZ2N1MmlQWWxoUVp5RUROT0RqY1QzZThWbDRDQS1mNnNGTTlXUk11QzFpNUVvREdsZExxWTdsQUFjaXIxbXBILW5lbkFObWZ4b29tUDU4aUdEWEgwNm9lOWtlblBBcDlRVnc?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Lhuan-dre Pretorius Auction Price & Team - SA20 2027 - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Sat, 19 Dec 2026 17:10:57 GMT
-- Article: https://news.google.com/rss/articles/CBMie0FVX3lxTE83UjF4UHJyM2VZYUU4QWN6TlAyR003TFVhbDQ5cE50YWZVSERpWjN0N0x5bFNKcS1wVWN3a2ZjUmRiQUZseW9xb3FxSFdjc083V1ZoVG5qeG44M0NFRGhrYXliUjVBcUNjRGcxakVEcXR3YWhCUU5HY0phbw?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **'Knew what was going on': Usman Khawaja reveals Nathan Lyon's secret kiss rocked Australia... - Moneycontrol.com**
+- Publisher: Moneycontrol.com
+- Published: Sun, 06 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWjlDbmZrRHZzNFBXVUZJNko0ZEszRXRkYmwwS2RYcmRCRlR5MmdEYU01RlBfc1BxYnFZUndReHUtTTdMUXBsWVRvNW9jYngxNVBIN1dha3hkV3kwVzFDWkJwVGFwUXg3bUxGbDFVdFAySnRTRjdIQk5KYTFiWWd6djhrNnBYU1ZWQTNVNHZCMngxMzRTQm9zaTY5UV9MNTd4SFIyOU10aWhweFhVVllkVHdSV01hSUhGcFlwbEJCZS1fdzVvcFNEaUhxNU5WLXdxSVdJUEQ0dkNrcXpXWTZhOGtCeV9BV1piSkllbl81eTZnZVp0QjBWekpMWdIBgAJBVV95cUxOU25NMVd0S1EtNEsxLWJlaXUyc2ZrMmo5cUotYUZDN1BKWlRtWkdIRXJhUk1raFpqNFBtQkt5MXBWaTRDenRhbml2eVBqS0ZvOGVkeG81NHA4R2EyVXdhNlpUN1I5dVl1cGdMZDZrQVU0VmwzRWZqVEZwNXk3Q2VsaTdVR01YSjl6aGN4WVlQc2xSMWJhVWFIbE82Nlo2MFhDWjI3OVNFSWJWQy0zb3dOODJrOXo2SDVNQXhrcW0wMjVjajNFeVVMejhWLXhlWDZ6TkE1MXFadUJLTW9MNWUwRnpaT2tYOVFfd2prRG5CbEl1U3BOX29mZFNpejF5Q0pC?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **South Africa pick Pretorius in Test squad for England series - AFP.com**
-- Publisher: AFP.com
-- Published: Sun, 20 Dec 2026 06:00:47 GMT
-- Article: https://news.google.com/rss/articles/CBMiS0FVX3lxTE95WWJxNldfZC13ZmhXbXRSODZwMWhNeWVNNmg5TXBraFltc0JrNVVJOVBMSFBsRlRNb29mZFpyMEdmdllFOVFwbnZZdw?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **'I knew what was going on': Usman Khawaja reveals Nathan Lyon kissing an 'unknown girl' during Ashes left - The Times of India**
+- Publisher: The Times of India
+- Published: Sun, 06 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiwgJBVV95cUxOd1dMQXE5ZHlmWFVoT3RtbWJIX194NERUWUZsQ0laYUVnbHRwdnVuYndjc1psNUhkZ3VsU0g4U05MOWFycWR3QWwtT3NIYXN3cWxKNEJsUlR6Qll0LUdIZ3VOUVhIUzVLQnJaX1RhbkMzSDdWamVzQlR2OWxicFZlYURlOVJkalNzTnlVdi1keEViRDdUR1FQSElFamxIVldyWGJ6cFB3YVN2VkZrS1R3dWpXMXhUNkx1a2kxOUVtaC1Zd2duVGxHTVpDWWcyQ3JJOVZfbGx4VDdLZEUxLTlJODgzUWlJWGlValFDQkVDSTdjck1xSkpfREkzRWRWS2VOMWVXeVVvdm5tOHUxckhWbXNfb0hUSzFHaWM4VGpLcFJwOHVleTI1a0M4TDd1YnpRc0Zvd2dkZFI5OEdEWlRYdU1R0gHHAkFVX3lxTE54TEo1X0tkd1FGSU10WHZweWFXMmtyRDNiZDY4WFVVLVFWYi1lTHV0QXJ6c2liNGRoYl9leW9fYXN3bjh0M2R4Ry1sWkpadGswUnBPZDJ4Y0ZyUzY0TUkzU2NPZFhOT0VxclJZZk9IQ0FyOUpxZUlNMGZWT2RiNTBjbWxZc3Nzc0lpbjVCLUhBLUdYcGRjNWpWUXFFXy1UdzlpWEtIeUxWbzdiR1hIcGRNeWFScWVreDhWN3hQbEpieDZwZFJhZ2RuZGRVbjBGWjhURWhFeHpSdmNtdktOMERzQUdYejJMMzBMZ3pxTXJ0b2ZBZHBxdHY2SFVFblRjSWhUeHhOYW0tV1pOVmJIbFpBWFltN0Uwb0VSUExZVXM2cVcyYUFybHdMSURQVlJLMDRoWW94aVIzbUV0Tk9YYmNnNlZWWEE0Yw?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **Lhuan-dre Pretorius Auction Price & Team - IPL 2027 - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Sun, 20 Dec 2026 04:23:45 GMT
-- Article: https://news.google.com/rss/articles/CBMiekFVX3lxTFAyMWVzTnhSSmtKTjE0VUZzQ19nTmhpUDRmUWVEWTE0YzN3NUpBdkZKdkp0aXFzbFp1di13Q21yZDFTeEhlVG5kUWRZbHNLSFc1N2lGbl85a1gtOWd5aHhudXI1SGkwS183dEVQOUNfWUFpNldjSGNBbFVR?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **Grace Under Fire: Lessons From How Usman Khawaja Handled Sandpaper Gate 2.0 - TheWire.in**
+- Publisher: TheWire.in
+- Published: Thu, 03 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHhHNF9ydFRxRFlQN0s2OVdrNFpPUGplSEZkcTNGd0JFbndBS0JZOFhQRjVMS3Q1TDJwUVZ4US1pVXVYU0IzcGNhYXFqTzcwTmo3aDVyR0lpdVc1eHpJdlhCOHpDdHEwakJpVE9kRmtVZlh4Zk00NGh6cEFjTDZMdzU2dlRkSXhVRW1yblI4eUFRUzB6aFVCX1ctdmp3T29vWlpfeDlpX3J5bnk4alHSAbMBQVVfeXFMTkJwNHZod3g2RUQxZUdtcTNDSVp6aXQtWFFELU1ZdVBDWl9iWFNad21KQmFiY2JXdTJ3bGhBMUxwSnhFWWRoMk93R3M0SGZnU2ZjOXo1Vkl2MzN2WTdsZEQ1UXBsb09qb1BZbDBUZEpUUS1pWExBNVNfZGxHZnFEeTJBakM5N1huUU43RkU4T18xb2RSR0tGeWJzODNOMHNpb210NmFXRmlDakFIR3ZNVDlwdWs?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **Lhuan-dre Pretorius fractures thumb but will bat in 1st Test - The News Mill**
-- Publisher: The News Mill
-- Published: Sat, 19 Dec 2026 12:12:56 GMT
-- Article: https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0JMT25DZUxvX2s1YXlVMUVtNmdsZmJkMWE0NVJHY1ROTnR3djNwRjlKNnpDY0pRSTE2UTZSUUdmOU10T0NwT1JvWk9ad2JLTk5Qd3dSTHdCay1Db0Z5T3dUd3NRU3lhaWxZZUJ6cU1KMllHUjVTZE9Zb2lpWWxBUHVzWjZPX2lUV3poMkZMRE1kVlM5a0x4Qw?oc=5&hl=en-US&gl=US&ceid=US:en
+5. **Pat Cummins leaves Usman Khawaja relationship on shaky ground: ‘Not a priority for me’ - The Guardian**
+- Publisher: The Guardian
+- Published: Tue, 08 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiugFBVV95cUxPSVVyb3k0Nk5PT0RLcnhBMGk1aFpaMUx0T1J5WEV5VFB5c3d0ZHNsNTlkVHU3SVd6TUFTRlVXdXdvNXFKcVprMjhKMG9OeHBhd19NNmV4OE5RV1o1Tzk2eGdOVFd1NWVITU1LUEtJMzNZYWQwUXYtWWxna2NzWXBEOTVIRHQ3Y3JOWVViYU4xWko3OXRMOEVBSW5qQzR2MWlUbElDWk5oQWlBazZEUjNwRTFYekVsUmc0LUE?oc=5&hl=en-US&gl=US&ceid=US:en
 
-6. **South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s - Al Jazeera**
-- Publisher: Al Jazeera
-- Published: Sat, 05 Dec 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTNjMTFtbHhqMzhVOFdEcEp4ZHY5Q1duNTgzanZGTm83WE0tRE9NMzVkNU1Zb29Ib3RyUWpHZXgtRnFBVzRpMDJmQzl2QlBjZTE5NFprLVdHNDB1eGRVNGFGODFYUVREWFNCcTR1Tm5CSm4zQ2t4eGQ0SjBZd3p4cHBKdVdWY0ZadG9oV016TWZNbDY2MUgwNDA1eFAzSklQN3NTQk1QY2E0WjhOVkdaNNIBtgFBVV95cUxOOEhpVEZkWDZvMTF1dkh5alNZU19VZlVYZFF1SFQ0TGdieTBIUDM5c0ZQVmFkU0NMQnBHZkNOc2QzaGhWWi1lOUI4RHNWaFo4N29WN1pPcmJyTFlBRUxvQm8tRkFzM0l4RGJEVEcxR0ZKaWtvVE80VElWSzQ3Mk0wSkNKbFBfRnlQZV9mY3VaYXlYQVQ1d21qQkNBNUJybFhldWNqTnpQRVpMdVdrcEVJZVZjWkdtZw?oc=5
+6. **More Than Cricket: Usman Khawaja’s Journey of Identity and Belonging - Oz Arab Media**
+- Publisher: Oz Arab Media
+- Published: Sun, 20 Dec 2026 21:59:20 GMT
+- Article: https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEwtdnRFYVd2aWVDTWpETUhFeXc3YVNTNFBpczVuZDFISXAyNUw2SWxqbkJabE43dXpmWnVSYzBMd2dVS3NzWndhNGtCOXBNYVZlMzB1LWJITWpkeXNtYmZ6TmVwS29la1d0S2xTcFNTdE9tWEFHVXU3S1Y1UHEtc0Rkd0cxRXZoSThSaWRHSnFUUQ?oc=5
 
-7. **Lhuan-dre Pretorius leaves the field with an injury - Cricinfo**
-- Publisher: Cricinfo
-- Published: Sat, 19 Dec 2026 13:40:33 GMT
-- Article: https://news.google.com/rss/articles/CBMilAFBVV95cUxPZldUeFZnekpkMU5Xb0tWT0RWTTZVMW1VRVpoVVAzUVhqazZYUnV4S3AySW1Ld0kwTXlEckVPXzdITE9xT19MazJodWdVZl9FOTYtdmdrSWdvQl9UeEF2LTB6dnVNOHA5V3FBd1VjWFlvbTVQTXVsblJzZlhjV0dWM3ZSMFJlOVgxSWZrYUZvZmR3b00w?oc=5
-
-8. **Lhuan-dre Pretorius’ 57 vs BAN | 1st ODI - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Sun, 20 Dec 2026 03:51:08 GMT
-- Article: https://news.google.com/rss/articles/CBMijAFBVV95cUxQQVFxeF91ODlXS3dXSi1sc1NFR0pJNlVsZmRTdDdNbUt4TGZuVm1naFdKUTVzc04wOFJadHowTUlkMmh1N0YtdnU2TjdMOG9Bb2xKMkkxUUt2aTRCQW1kZjF4QWRfdEUtTGwwb3BCZTNPNHhDRnk0ek5Hb014WUFHZW1pSEU0VkFTbDV4bA?oc=5
+7. **Usman Khawaja's book drops another bombshell, makes fresh revelation on Nathan Lyon - India Today**
+- Publisher: India Today
+- Published: Sun, 06 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMivgFBVV95cUxOeVZtOGdzMXhMWFI4QzFxenI3X2F3cm1rMExnZmdTWTdwcjdZeV9IbWRfMzNMUXdMaDZYRTVBWVNnRDBSZm9tZzByWnhReTZ4Nk1FeXpTVGNsSW5QMVQtc1huenlDU09FOEp5el80RlpRYnRlMkVDR1JKbkl0Wjg3RzFjM1pCNExMQ1RuWkw3N3gtN3FvTUIxVFlfRHlrckxCOGhCdmtOZXNWYy1JSk5STnF3bGtOU3g1TThmV0hB0gHDAUFVX3lxTE42Q09tUnZzeU5vTGNnZzhsTjFKVGUzcl95TDBNWWVOcmc4UmkxMUhvMUE5Q05KcU1aZTNGYThGc2g3anJzNVVrVXdFNElVeGdmNm5OdG54WDlfeG5YYWJqOElBQzJ4ZUwxWVVWUkJFaWRUeVFFR08zU1doMTZGU0xNMFd2TnpDNFBvcnE2ZDIyTEtVcGdMYUdxU1liV041aFluTFNhYVgydEE5TWttVjJUOHFVZHRGWFpHNGFOSFpaRmxjOA?oc=5
 
 ### Extracted information
-- Lhuan-dre Pretorius Auction Price & Team - SA20 2027 Cricbuzz
-  - Publisher: Cricbuzz
+- "Nathan Lyon Kissed An Unknown Girl": Usman Khawaja Drops Bombshell, Reveals Australia Players' Partners Felt 'Betrayed' NDTV Sports
+  - Publisher: NDTV Sports
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMie0FVX3lxTE83UjF4UHJyM2VZYUU4QWN6TlAyR003TFVhbDQ5cE50YWZVSERpWjN0N0x5bFNKcS1wVWN3a2ZjUmRiQUZseW9xb3FxSFdjc083V1ZoVG5qeG44M0NFRGhrYXliUjVBcUNjRGcxakVEcXR3YWhCUU5HY0phbw?oc=5&hl=en-US&gl=US&ceid=US:en
-- South Africa pick Pretorius in Test squad for England series AFP.com
-  - Publisher: AFP.com
+  - Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNHdjdFROWlFhS3pxTVc3WmtSQUxfZUJ3TXBMdEhZVl8xOVBodW5KR01rak1MVVRRMjNqWFM5cnVVdzh4eGZrek01QmNhTzZVbWFJUjJONmNmQ2tmVWltb2MwM0FWZGR4aWVpZ2hvdnVBQTFMVTlvaC1UMFEyYk45a2I2WnVaOWpmZ2N1MmlQWWxoUVp5RUROT0RqY1QzZThWbDRDQS1mNnNGTTlXUk11QzFpNUVvREdsZExxWTdsQUFjaXIxbXBILW5lbkFObWZ4b29tUDU4aUdEWEgwNm9lOWtlblBBcDlRVnc?oc=5&hl=en-US&gl=US&ceid=US:en
+- 'Knew what was going on': Usman Khawaja reveals Nathan Lyon's secret kiss rocked Australia...
+  - Publisher: Moneycontrol.com
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiS0FVX3lxTE95WWJxNldfZC13ZmhXbXRSODZwMWhNeWVNNmg5TXBraFltc0JrNVVJOVBMSFBsRlRNb29mZFpyMEdmdllFOVFwbnZZdw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Lhuan-dre Pretorius Auction Price & Team - IPL 2027 Cricbuzz
-  - Publisher: Cricbuzz
+  - Link: https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWjlDbmZrRHZzNFBXVUZJNko0ZEszRXRkYmwwS2RYcmRCRlR5MmdEYU01RlBfc1BxYnFZUndReHUtTTdMUXBsWVRvNW9jYngxNVBIN1dha3hkV3kwVzFDWkJwVGFwUXg3bUxGbDFVdFAySnRTRjdIQk5KYTFiWWd6djhrNnBYU1ZWQTNVNHZCMngxMzRTQm9zaTY5UV9MNTd4SFIyOU10aWhweFhVVllkVHdSV01hSUhGcFlwbEJCZS1fdzVvcFNEaUhxNU5WLXdxSVdJUEQ0dkNrcXpXWTZhOGtCeV9BV1piSkllbl81eTZnZVp0QjBWekpMWdIBgAJBVV95cUxOU25NMVd0S1EtNEsxLWJlaXUyc2ZrMmo5cUotYUZDN1BKWlRtWkdIRXJhUk1raFpqNFBtQkt5MXBWaTRDenRhbml2eVBqS0ZvOGVkeG81NHA4R2EyVXdhNlpUN1I5dVl1cGdMZDZrQVU0VmwzRWZqVEZwNXk3Q2VsaTdVR01YSjl6aGN4WVlQc2xSMWJhVWFIbE82Nlo2MFhDWjI3OVNFSWJWQy0zb3dOODJrOXo2SDVNQXhrcW0wMjVjajNFeVVMejhWLXhlWDZ6TkE1MXFadUJLTW9MNWUwRnpaT2tYOVFfd2prRG5CbEl1U3BOX29mZFNpejF5Q0pC?oc=5&hl=en-US&gl=US&ceid=US:en
+- 'I knew what was going on': Usman Khawaja reveals Nathan Lyon kissing an 'unknown girl' during Ashes left The Times of India
+  - Publisher: The Times of India
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTFAyMWVzTnhSSmtKTjE0VUZzQ19nTmhpUDRmUWVEWTE0YzN3NUpBdkZKdkp0aXFzbFp1di13Q21yZDFTeEhlVG5kUWRZbHNLSFc1N2lGbl85a1gtOWd5aHhudXI1SGkwS183dEVQOUNfWUFpNldjSGNBbFVR?oc=5&hl=en-US&gl=US&ceid=US:en
-- Lhuan-dre Pretorius fractures thumb but will bat in 1st Test The News Mill
-  - Publisher: The News Mill
+  - Link: https://news.google.com/rss/articles/CBMiwgJBVV95cUxOd1dMQXE5ZHlmWFVoT3RtbWJIX194NERUWUZsQ0laYUVnbHRwdnVuYndjc1psNUhkZ3VsU0g4U05MOWFycWR3QWwtT3NIYXN3cWxKNEJsUlR6Qll0LUdIZ3VOUVhIUzVLQnJaX1RhbkMzSDdWamVzQlR2OWxicFZlYURlOVJkalNzTnlVdi1keEViRDdUR1FQSElFamxIVldyWGJ6cFB3YVN2VkZrS1R3dWpXMXhUNkx1a2kxOUVtaC1Zd2duVGxHTVpDWWcyQ3JJOVZfbGx4VDdLZEUxLTlJODgzUWlJWGlValFDQkVDSTdjck1xSkpfREkzRWRWS2VOMWVXeVVvdm5tOHUxckhWbXNfb0hUSzFHaWM4VGpLcFJwOHVleTI1a0M4TDd1YnpRc0Zvd2dkZFI5OEdEWlRYdU1R0gHHAkFVX3lxTE54TEo1X0tkd1FGSU10WHZweWFXMmtyRDNiZDY4WFVVLVFWYi1lTHV0QXJ6c2liNGRoYl9leW9fYXN3bjh0M2R4Ry1sWkpadGswUnBPZDJ4Y0ZyUzY0TUkzU2NPZFhOT0VxclJZZk9IQ0FyOUpxZUlNMGZWT2RiNTBjbWxZc3Nzc0lpbjVCLUhBLUdYcGRjNWpWUXFFXy1UdzlpWEtIeUxWbzdiR1hIcGRNeWFScWVreDhWN3hQbEpieDZwZFJhZ2RuZGRVbjBGWjhURWhFeHpSdmNtdktOMERzQUdYejJMMzBMZ3pxTXJ0b2ZBZHBxdHY2SFVFblRjSWhUeHhOYW0tV1pOVmJIbFpBWFltN0Uwb0VSUExZVXM2cVcyYUFybHdMSURQVlJLMDRoWW94aVIzbUV0Tk9YYmNnNlZWWEE0Yw?oc=5&hl=en-US&gl=US&ceid=US:en
+- Grace Under Fire: Lessons From How Usman Khawaja Handled Sandpaper Gate 2.0 TheWire.in
+  - Publisher: TheWire.in
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0JMT25DZUxvX2s1YXlVMUVtNmdsZmJkMWE0NVJHY1ROTnR3djNwRjlKNnpDY0pRSTE2UTZSUUdmOU10T0NwT1JvWk9ad2JLTk5Qd3dSTHdCay1Db0Z5T3dUd3NRU3lhaWxZZUJ6cU1KMllHUjVTZE9Zb2lpWWxBUHVzWjZPX2lUV3poMkZMRE1kVlM5a0x4Qw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHhHNF9ydFRxRFlQN0s2OVdrNFpPUGplSEZkcTNGd0JFbndBS0JZOFhQRjVMS3Q1TDJwUVZ4US1pVXVYU0IzcGNhYXFqTzcwTmo3aDVyR0lpdVc1eHpJdlhCOHpDdHEwakJpVE9kRmtVZlh4Zk00NGh6cEFjTDZMdzU2dlRkSXhVRW1yblI4eUFRUzB6aFVCX1ctdmp3T29vWlpfeDlpX3J5bnk4alHSAbMBQVVfeXFMTkJwNHZod3g2RUQxZUdtcTNDSVp6aXQtWFFELU1ZdVBDWl9iWFNad21KQmFiY2JXdTJ3bGhBMUxwSnhFWWRoMk93R3M0SGZnU2ZjOXo1Vkl2MzN2WTdsZEQ1UXBsb09qb1BZbDBUZEpUUS1pWExBNVNfZGxHZnFEeTJBakM5N1huUU43RkU4T18xb2RSR0tGeWJzODNOMHNpb210NmFXRmlDakFIR3ZNVDlwdWs?oc=5&hl=en-US&gl=US&ceid=US:en
+- Pat Cummins leaves Usman Khawaja relationship on shaky ground: ‘Not a priority for me’ The Guardian
+  - Publisher: The Guardian
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPSVVyb3k0Nk5PT0RLcnhBMGk1aFpaMUx0T1J5WEV5VFB5c3d0ZHNsNTlkVHU3SVd6TUFTRlVXdXdvNXFKcVprMjhKMG9OeHBhd19NNmV4OE5RV1o1Tzk2eGdOVFd1NWVITU1LUEtJMzNZYWQwUXYtWWxna2NzWXBEOTVIRHQ3Y3JOWVViYU4xWko3OXRMOEVBSW5qQzR2MWlUbElDWk5oQWlBazZEUjNwRTFYekVsUmc0LUE?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 61 words
+**Estimated narration:** 89 words
 
-HOOK: Here's what happened: South Africa's Lhuan-Dre Pretorius Fractures Thumb During 1st Test Against England - NDTV Sports.
+HOOK: Here's what happened: "Nathan Lyon Kissed An Unknown Girl": Usman Khawaja Drops Bombshell, Reveals Australia Players' Partners Felt 'Betrayed' - NDTV Sports.
 
 REPORTED DETAILS:
-Lhuan-dre Pretorius Auction Price & Team - SA20 2027 Cricbuzz
-South Africa pick Pretorius in Test squad for England series AFP.com
-Lhuan-dre Pretorius Auction Price & Team - IPL 2027 Cricbuzz
-Lhuan-dre Pretorius fractures thumb but will bat in 1st Test The News Mill
+"Nathan Lyon Kissed An Unknown Girl": Usman Khawaja Drops Bombshell, Reveals Australia Players' Partners Felt 'Betrayed' NDTV Sports
+'Knew what was going on': Usman Khawaja reveals Nathan Lyon's secret kiss rocked Australia...
+'I knew what was going on': Usman Khawaja reveals Nathan Lyon kissing an 'unknown girl' during Ashes left The Times of India
+Grace Under Fire: Lessons From How Usman Khawaja Handled Sandpaper Gate 2.0 TheWire.in
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in lhuan-dre pretorius? Here are the reported details. Follow InfoRush for more.
+What happened in usman khawaja? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -99,78 +98,50 @@ What happened in lhuan-dre pretorius? Here are the reported details. Follow Info
 
 ---
 
-## World News: उत्तर प्रदेश
-**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: मुशीर खान
+**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **UP CM Kamal Yojana 2026: Official Portal Not Working or OTP Not Coming? How to Fix a Stuck Online Application - Jagran Josh**
-- Publisher: Jagran Josh
-- Published: Sat, 19 Dec 2026 07:22:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi6AFBVV95cUxON3dKSDQwWHVPS3A3V1ZXQm4wQmN1azE3Tlg2TWZpTkZVMC1weUNZUnpFd0ctWFlXMlRqcFFwanZxSkI2ZlE5eXJvQUhuRkVYVFJoQ2ZFRWlaQVdwN0ZCTlVUN0xfaG1rUFJXX2Q0T2xlWkx4bFJkTnJUaFVEOWY5anlFb3lhOW9kUmJiemkwT3JMd0NoTTJGYVNXLTVtbF96MkF1TGVTRWVKcm9VZTF0ZzBOYVI1ZFctc1pWeEMtNjdpVi1XNUQ3N1pPNlN0eXhZejlGX1NCdkp2NldmTUJYanpOcEVQU1lw0gHvAUFVX3lxTE9feVhxbWVrM3ppc0Y1M08xMzlUNWdFY0pBcmdpSzQ2OW9xOGlTYzlFSWxZM3NuZE0zUFVRcFB4SWhkaUJCNjRDSl9Bck56MVhmVlRZR3hRYUFiaVg2aFpWeVR0UUJaTUxuaEVXUkhfWjRxMjJZTkEtUEVRcTRvZlcwUl9RRzlLbTRJT2RwelRnSFpXR0hWV2o5ZVE5aGlSbElWYUttbG95NHNyN3F4WW5MRmFaVEpSSlhMdzZpeDlwcFJuekdDclFJeTQ4WTd2SXNLQkxhS3NMaEJsVjJIRXNUeXdlSGxjOTBfZTFGSkZB?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Musheer Khan Auction Price & Team - IPL 2026 - Cricbuzz**
+- Publisher: Cricbuzz
+- Published: Mon, 21 Dec 2026 04:24:04 GMT
+- Article: https://news.google.com/rss/articles/CBMiekFVX3lxTFB2WjF0cWpZRGRscUxud1QwRVM5SGxKaTlBYVg4dXlvTVYtSVRhT0gxenUyWGZRaTdQdHVPUHF3RGJibFQ4OU9VdEtMY2tKVm1QTlZIZDYyeVlSRjJ1bFQ1T3oyX1d5eGJUM2E1SzdVV0g5Mk41Y05RN0h3?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **CM Kamal Yojana Online Registration Form LIVE: Apply Online at cmkamal.up.gov.in, Check Last Date and Eligibility - Jagran Josh**
-- Publisher: Jagran Josh
-- Published: Sun, 20 Dec 2026 04:53:10 GMT
-- Article: https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeXRtRHd2dkxnN05XU1JfcFpCT294b19WV1QwYVZNMjNfcDdSRlgyNU9WazlkZWhRRzZtSGR3X2lOU1lyTjdPczg4Z3puam54NXRWS1NSck1sZmQzQXdpZFZwaV8tZk5zcG1MZVpIV0l6THNKY2lhVmExZVZYSWFqNldfVEVYSkhhRF9DV05QTjFFNWpXMFlpQ2ZjbkpHYjFNUGp4QUQwUjJvRVFYRHNFWUNMUW9VWEFtaG9FU2U4YnkzQWItY2ZybmNlWDI3ajNoY09YTDd6WVFQOGtpbmdkS25rNDRBTGI4MVc5dklGQkJIYm9YbVMzOVh30gGAAkFVX3lxTE56RTZkQVMwM094REtua0xTMHl3Z1ZzcWtYNy1nQnVxaWdESzB6REZMLWtQejZ6YlFRVGdiVVhXQ0JyTDBHVWpLWnlrSGJEQVJJSGVXRFdRQTRaUF9oR2FPX0N6VUV4NU5mZko1aERBUUZrRGpDSmtXZS1BcUY0R2NsRVNHMmNvbjlfWFdpaXBrdFNpWnBBTk1SNjdlZTVDYm93VmQwcXZaM29MWXAzRGx2UEdOa3VEYm1XMFJhZVJfNk1jNXh1dG44UUIybFdQVnU3MXROSHpQQUJQdnBldEotY2hhMElObGR2NndNQzFnaWJOWnVlRk9La0c2VzBWajA?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Musheer Khan Career Stats - Cricinfo**
+- Publisher: Cricinfo
+- Published: Tue, 16 Jun 2026 23:03:44 GMT
+- Article: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpcWRqclotZDFKNjJsUkVJempUS3VFS1lORjJpYnVUUzVRUG4ycUVUcndocm1vY1JCanJqNENnYW04ZkM0Yl9aWW5HbFVhRTNGYlBxclJIWlhfVXljZmdjTktsTTlGajQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **CM Kamal Yojana 2026: How to Check Part Number and Serial Number Online? Know the Complete Process - Jagran Josh**
-- Publisher: Jagran Josh
-- Published: Sat, 19 Dec 2026 10:50:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaFA0Z2kzbmpCYjRDWWhuNUdURGw0V1BwT1JTWjAyRXpWVjVMNkI1THo3aVRyWW9YVjZKRE5ZZ3Z6dDAyeWV6dUVxc0E4QVlfOFBlRnZiTlo4dnJjM0ZYZFVWUXRWNGU4anEzWkNod0xFTTFfbFF2Y1o4ZFYwU3lLQ2IzdVlwM1NZVUxEY1dFcXZVS1BZX0dNMV9vNkRCa093Tk5FYWtFaFUtYmZVWUtfYkNoWFlMSldWWmxORC1pLVI1dmhtQWZ0UHh6eVpiT2hKUlVuVTNuOGdSLUFlc3BVaEctaTTSAesBQVVfeXFMTUFzLXIxa01yWWNqR0ZuMG51b0tfejVxXzB5WGduLTVXVTlNZ1cyU1lvS0R4bGgtYU95Mm1qR0Q3X0IwcXFlTzZPaFFOUUZWTENJMzFDT1g2YjNqb0ktY1hPRWZ0WUNkdlRDcTQtVVFvSHlYeVdHYklKamVRc2lXRWR4bmNtZ2gtcTFFOTVHMENzSjB6c2ZLOGhlTG9FYzFrMl8wbUZSR3VoRDJLcVdWWno3d2pCWkM2dTFVRDN5RlNudFVSQWtKWThDTXE3Y3BMblp4MXVvYkk3T2RiR2NLbXV1S05SUHkweWZNUQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-4. **cmkamal.up.gov.in, UP CM Kamal Yojana LIVE 2026: Official Sarkari Website Link To Apply Online For Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana - Jagran Josh**
-- Publisher: Jagran Josh
-- Published: Fri, 18 Dec 2026 18:52:57 GMT
-- Article: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMVBWODNPX1NLYkpVenVaUVQ4eXJuY190M0liRTFPNFo3OUJhckZRVFFzV000UWpXNDQybzVaNGU4R19STno5cWRmN24yVllJbXFjRlFzRlVMSl9icXp6TEtlY0lpbnI5LWdJc2czT0xrRjRsTVl2eEpyYVphdmlPcFBXaEhaQUJMMjU5NnU2eXkxTEVTbTBqdnFhSWNveXM1ZHNUMjBBdVZuUlE4M20xa0dCX1o3TXVPUjRpZW9JVGszODByYWhEQ2dpWVBGQzBnUFhz?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **UP PGT 2026 Exam Analysis LIVE: Shift-Wise Difficulty Level, Good Attempts, Memory Based Questions - Jagran Josh**
-- Publisher: Jagran Josh
-- Published: Wed, 16 Dec 2026 17:10:18 GMT
-- Article: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUU13SHBTdGNQcjhZYjdmMzZlQXR3U1huUV9ZQ0I3cGp4X3lYVXVXYk1hMXphdXVXLWFsTTRnM1NTOTZFNHBvOWRONTFYNWlNTGlHX2RZNVQyNUhtcUpTSFZQZ0EwSnNNVDB6cWFvemRma2FuQTY1MGRCZWp6TXdVTS1ZQVIycjJRUThNdm1mcm83MlQ4NUZVOVVZTGVidlc0T1Q5YWFMRzhoRURta2JNWnR5Mzd3RU9vV0hzVzMwX0hsYkZiN0xnZm14Zl81dV9zX1FXQ0Z4aTnSAd8BQVVfeXFMTWEycFMzUHlNY1FvUHZRalkxdXowSDFUa3EyOVBYVXprQ0JEak9BWTA2OW9JZWU4UWxJUkMxSlA4ZGhNb0xuUWdkQ0Q4UlNuaUZvZURvT25GcU1IT1RPQy1yVUxyRm5PR2s1NnFxNGlZVXhrUHdCelhEMlhuVDV0N1BOTjUteG5PbGN4SUstN19XSlRLOHJjcTFXcldybzFZSEhxS2tJSFZCOFRvSjNjTmV4RUprNHg1SktjVU00bVVDLVY5MDZ6aXZkd2ZwZTJUWUx5Vzd1eVdlaUk2bklRcw?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **‘Ye To Pani Pilata Hai’ Virat Kohli Seemingly Belittles PBKS 20-YO Impact Sub Musheer Khan - MensXP**
+- Publisher: MensXP
+- Published: Fri, 30 May 2025 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMitwFBVV95cUxNaFF0S05zR3NaSmprUHpGTGRid2FPUDIycC1FNHhxaE83TEsxeE9nWXVnQmlIaHdydGc1WTBfN3VYSC1yNDZNVGhkZERuYkpvWUk0UVBoYnRBNEl2V1VyWlZpYkRsQm1jR0JxX1lkRmpqbkYtWThPeUcxWWtWelBRRVRHdlJQTDluNjJnSmxCcXNXYnk3V0tiUFVoVkd3TWVhWUJ0QUZUczFCR2J6YU16a2ZNNW83ZzDSAbwBQVVfeXFMTTAwT1dYY2ZkQ3FtTUdoR3d1SzFrc05VbHkwbUdlOGx4Vl9aRmZURU9qSGxJSW1BZGRnVURQZFJ0V3VDRV9UN3ZkQkw3QnN1VHZmQ0lQTFoyeWFsc29qalJRVEhIM054M1lGcV9odU5YajAtWEdYZ29lcXZDNkdKUXpEWlZqMTc2eXdxVXNLQXo0Wl9RUUp4bHI1RGUyY21sM2hrcjE2VTR3Y2xLcmpCYWhZTDFaSTZoeEJKYnY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- UP CM Kamal Yojana 2026: Official Portal Not Working or OTP Not Coming?
-  - Publisher: Jagran Josh
+- Musheer Khan Auction Price & Team - IPL 2026 Cricbuzz
+  - Publisher: Cricbuzz
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxON3dKSDQwWHVPS3A3V1ZXQm4wQmN1azE3Tlg2TWZpTkZVMC1weUNZUnpFd0ctWFlXMlRqcFFwanZxSkI2ZlE5eXJvQUhuRkVYVFJoQ2ZFRWlaQVdwN0ZCTlVUN0xfaG1rUFJXX2Q0T2xlWkx4bFJkTnJUaFVEOWY5anlFb3lhOW9kUmJiemkwT3JMd0NoTTJGYVNXLTVtbF96MkF1TGVTRWVKcm9VZTF0ZzBOYVI1ZFctc1pWeEMtNjdpVi1XNUQ3N1pPNlN0eXhZejlGX1NCdkp2NldmTUJYanpOcEVQU1lw0gHvAUFVX3lxTE9feVhxbWVrM3ppc0Y1M08xMzlUNWdFY0pBcmdpSzQ2OW9xOGlTYzlFSWxZM3NuZE0zUFVRcFB4SWhkaUJCNjRDSl9Bck56MVhmVlRZR3hRYUFiaVg2aFpWeVR0UUJaTUxuaEVXUkhfWjRxMjJZTkEtUEVRcTRvZlcwUl9RRzlLbTRJT2RwelRnSFpXR0hWV2o5ZVE5aGlSbElWYUttbG95NHNyN3F4WW5MRmFaVEpSSlhMdzZpeDlwcFJuekdDclFJeTQ4WTd2SXNLQkxhS3NMaEJsVjJIRXNUeXdlSGxjOTBfZTFGSkZB?oc=5&hl=en-US&gl=US&ceid=US:en
-- How to Fix a Stuck Online Application Jagran Josh
-  - Publisher: Jagran Josh
+  - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTFB2WjF0cWpZRGRscUxud1QwRVM5SGxKaTlBYVg4dXlvTVYtSVRhT0gxenUyWGZRaTdQdHVPUHF3RGJibFQ4OU9VdEtMY2tKVm1QTlZIZDYyeVlSRjJ1bFQ1T3oyX1d5eGJUM2E1SzdVV0g5Mk41Y05RN0h3?oc=5&hl=en-US&gl=US&ceid=US:en
+- ‘Ye To Pani Pilata Hai’ Virat Kohli Seemingly Belittles PBKS 20-YO Impact Sub Musheer Khan MensXP
+  - Publisher: MensXP
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi6AFBVV95cUxON3dKSDQwWHVPS3A3V1ZXQm4wQmN1azE3Tlg2TWZpTkZVMC1weUNZUnpFd0ctWFlXMlRqcFFwanZxSkI2ZlE5eXJvQUhuRkVYVFJoQ2ZFRWlaQVdwN0ZCTlVUN0xfaG1rUFJXX2Q0T2xlWkx4bFJkTnJUaFVEOWY5anlFb3lhOW9kUmJiemkwT3JMd0NoTTJGYVNXLTVtbF96MkF1TGVTRWVKcm9VZTF0ZzBOYVI1ZFctc1pWeEMtNjdpVi1XNUQ3N1pPNlN0eXhZejlGX1NCdkp2NldmTUJYanpOcEVQU1lw0gHvAUFVX3lxTE9feVhxbWVrM3ppc0Y1M08xMzlUNWdFY0pBcmdpSzQ2OW9xOGlTYzlFSWxZM3NuZE0zUFVRcFB4SWhkaUJCNjRDSl9Bck56MVhmVlRZR3hRYUFiaVg2aFpWeVR0UUJaTUxuaEVXUkhfWjRxMjJZTkEtUEVRcTRvZlcwUl9RRzlLbTRJT2RwelRnSFpXR0hWV2o5ZVE5aGlSbElWYUttbG95NHNyN3F4WW5MRmFaVEpSSlhMdzZpeDlwcFJuekdDclFJeTQ4WTd2SXNLQkxhS3NMaEJsVjJIRXNUeXdlSGxjOTBfZTFGSkZB?oc=5&hl=en-US&gl=US&ceid=US:en
-- CM Kamal Yojana Online Registration Form LIVE: Apply Online at cmkamal.up.gov.in, Check Last Date and Eligibility Jagran Josh
-  - Publisher: Jagran Josh
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeXRtRHd2dkxnN05XU1JfcFpCT294b19WV1QwYVZNMjNfcDdSRlgyNU9WazlkZWhRRzZtSGR3X2lOU1lyTjdPczg4Z3puam54NXRWS1NSck1sZmQzQXdpZFZwaV8tZk5zcG1MZVpIV0l6THNKY2lhVmExZVZYSWFqNldfVEVYSkhhRF9DV05QTjFFNWpXMFlpQ2ZjbkpHYjFNUGp4QUQwUjJvRVFYRHNFWUNMUW9VWEFtaG9FU2U4YnkzQWItY2ZybmNlWDI3ajNoY09YTDd6WVFQOGtpbmdkS25rNDRBTGI4MVc5dklGQkJIYm9YbVMzOVh30gGAAkFVX3lxTE56RTZkQVMwM094REtua0xTMHl3Z1ZzcWtYNy1nQnVxaWdESzB6REZMLWtQejZ6YlFRVGdiVVhXQ0JyTDBHVWpLWnlrSGJEQVJJSGVXRFdRQTRaUF9oR2FPX0N6VUV4NU5mZko1aERBUUZrRGpDSmtXZS1BcUY0R2NsRVNHMmNvbjlfWFdpaXBrdFNpWnBBTk1SNjdlZTVDYm93VmQwcXZaM29MWXAzRGx2UEdOa3VEYm1XMFJhZVJfNk1jNXh1dG44UUIybFdQVnU3MXROSHpQQUJQdnBldEotY2hhMElObGR2NndNQzFnaWJOWnVlRk9La0c2VzBWajA?oc=5&hl=en-US&gl=US&ceid=US:en
-- CM Kamal Yojana 2026: How to Check Part Number and Serial Number Online?
-  - Publisher: Jagran Josh
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaFA0Z2kzbmpCYjRDWWhuNUdURGw0V1BwT1JTWjAyRXpWVjVMNkI1THo3aVRyWW9YVjZKRE5ZZ3Z6dDAyeWV6dUVxc0E4QVlfOFBlRnZiTlo4dnJjM0ZYZFVWUXRWNGU4anEzWkNod0xFTTFfbFF2Y1o4ZFYwU3lLQ2IzdVlwM1NZVUxEY1dFcXZVS1BZX0dNMV9vNkRCa093Tk5FYWtFaFUtYmZVWUtfYkNoWFlMSldWWmxORC1pLVI1dmhtQWZ0UHh6eVpiT2hKUlVuVTNuOGdSLUFlc3BVaEctaTTSAesBQVVfeXFMTUFzLXIxa01yWWNqR0ZuMG51b0tfejVxXzB5WGduLTVXVTlNZ1cyU1lvS0R4bGgtYU95Mm1qR0Q3X0IwcXFlTzZPaFFOUUZWTENJMzFDT1g2YjNqb0ktY1hPRWZ0WUNkdlRDcTQtVVFvSHlYeVdHYklKamVRc2lXRWR4bmNtZ2gtcTFFOTVHMENzSjB6c2ZLOGhlTG9FYzFrMl8wbUZSR3VoRDJLcVdWWno3d2pCWkM2dTFVRDN5RlNudFVSQWtKWThDTXE3Y3BMblp4MXVvYkk3T2RiR2NLbXV1S05SUHkweWZNUQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- cmkamal.up.gov.in, UP CM Kamal Yojana LIVE 2026: Official Sarkari Website Link To Apply Online For Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana Jagran Josh
-  - Publisher: Jagran Josh
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMVBWODNPX1NLYkpVenVaUVQ4eXJuY190M0liRTFPNFo3OUJhckZRVFFzV000UWpXNDQybzVaNGU4R19STno5cWRmN24yVllJbXFjRlFzRlVMSl9icXp6TEtlY0lpbnI5LWdJc2czT0xrRjRsTVl2eEpyYVphdmlPcFBXaEhaQUJMMjU5NnU2eXkxTEVTbTBqdnFhSWNveXM1ZHNUMjBBdVZuUlE4M20xa0dCX1o3TXVPUjRpZW9JVGszODByYWhEQ2dpWVBGQzBnUFhz?oc=5&hl=en-US&gl=US&ceid=US:en
-- UP PGT 2026 Exam Analysis LIVE: Shift-Wise Difficulty Level, Good Attempts, Memory Based Questions Jagran Josh
-  - Publisher: Jagran Josh
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUU13SHBTdGNQcjhZYjdmMzZlQXR3U1huUV9ZQ0I3cGp4X3lYVXVXYk1hMXphdXVXLWFsTTRnM1NTOTZFNHBvOWRONTFYNWlNTGlHX2RZNVQyNUhtcUpTSFZQZ0EwSnNNVDB6cWFvemRma2FuQTY1MGRCZWp6TXdVTS1ZQVIycjJRUThNdm1mcm83MlQ4NUZVOVVZTGVidlc0T1Q5YWFMRzhoRURta2JNWnR5Mzd3RU9vV0hzVzMwX0hsYkZiN0xnZm14Zl81dV9zX1FXQ0Z4aTnSAd8BQVVfeXFMTWEycFMzUHlNY1FvUHZRalkxdXowSDFUa3EyOVBYVXprQ0JEak9BWTA2OW9JZWU4UWxJUkMxSlA4ZGhNb0xuUWdkQ0Q4UlNuaUZvZURvT25GcU1IT1RPQy1yVUxyRm5PR2s1NnFxNGlZVXhrUHdCelhEMlhuVDV0N1BOTjUteG5PbGN4SUstN19XSlRLOHJjcTFXcldybzFZSEhxS2tJSFZCOFRvSjNjTmV4RUprNHg1SktjVU00bVVDLVY5MDZ6aXZkd2ZwZTJUWUx5Vzd1eVdlaUk2bklRcw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNaFF0S05zR3NaSmprUHpGTGRid2FPUDIycC1FNHhxaE83TEsxeE9nWXVnQmlIaHdydGc1WTBfN3VYSC1yNDZNVGhkZERuYkpvWUk0UVBoYnRBNEl2V1VyWlZpYkRsQm1jR0JxX1lkRmpqbkYtWThPeUcxWWtWelBRRVRHdlJQTDluNjJnSmxCcXNXYnk3V0tiUFVoVkd3TWVhWUJ0QUZUczFCR2J6YU16a2ZNNW83ZzDSAbwBQVVfeXFMTTAwT1dYY2ZkQ3FtTUdoR3d1SzFrc05VbHkwbUdlOGx4Vl9aRmZURU9qSGxJSW1BZGRnVURQZFJ0V3VDRV9UN3ZkQkw3QnN1VHZmQ0lQTFoyeWFsc29qalJRVEhIM054M1lGcV9odU5YajAtWEdYZ29lcXZDNkdKUXpEWlZqMTc2eXdxVXNLQXo0Wl9RUUp4bHI1RGUyY21sM2hrcjE2VTR3Y2xLcmpCYWhZTDFaSTZoeEJKYnY?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 79 words
+**Estimated narration:** 40 words
 
-HOOK: Here's what happened: UP CM Kamal Yojana 2026: Official Portal Not Working or OTP Not Coming? How to Fix a Stuck Online Application - Jagran Josh.
+HOOK: Here's what happened: Musheer Khan Auction Price & Team - IPL 2026 - Cricbuzz.
 
 REPORTED DETAILS:
-UP CM Kamal Yojana 2026: Official Portal Not Working or OTP Not Coming?
-How to Fix a Stuck Online Application Jagran Josh
-CM Kamal Yojana Online Registration Form LIVE: Apply Online at cmkamal.up.gov.in, Check Last Date and Eligibility Jagran Josh
-CM Kamal Yojana 2026: How to Check Part Number and Serial Number Online?
+Musheer Khan Auction Price & Team - IPL 2026 Cricbuzz
+‘Ye To Pani Pilata Hai’ Virat Kohli Seemingly Belittles PBKS 20-YO Impact Sub Musheer Khan MensXP
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in उत्तर प्रदेश? Here are the reported details. Follow InfoRush for more.
+What happened in मुशीर खान? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -190,7 +161,7 @@ What happened in उत्तर प्रदेश? Here are the reported detai
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 39
+- Topics found: 40
 - Topics attempted: 2
 - Topics skipped: 0
 
