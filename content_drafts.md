@@ -1,87 +1,82 @@
 # InfoRush Content Drafts
-Generated: 2026-12-21 10:58:47 UTC
+Generated: 2026-12-22 10:36:05 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: usman khawaja
+## World News: तुकाराम मुंढे
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **"Nathan Lyon Kissed An Unknown Girl": Usman Khawaja Drops Bombshell, Reveals Australia Players' Partners Felt 'Betrayed' - NDTV Sports**
-- Publisher: NDTV Sports
-- Published: Sun, 06 Dec 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNHdjdFROWlFhS3pxTVc3WmtSQUxfZUJ3TXBMdEhZVl8xOVBodW5KR01rak1MVVRRMjNqWFM5cnVVdzh4eGZrek01QmNhTzZVbWFJUjJONmNmQ2tmVWltb2MwM0FWZGR4aWVpZ2hvdnVBQTFMVTlvaC1UMFEyYk45a2I2WnVaOWpmZ2N1MmlQWWxoUVp5RUROT0RqY1QzZThWbDRDQS1mNnNGTTlXUk11QzFpNUVvREdsZExxWTdsQUFjaXIxbXBILW5lbkFObWZ4b29tUDU4aUdEWEgwNm9lOWtlblBBcDlRVnc?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Tukaram Mundhe News | राजकारणात कधी येणार का? मुंढेंनी भविष्य सांगून दिलं | Samruddha Maharashtra - News18 Marathi**
+- Publisher: News18 Marathi
+- Published: Mon, 14 Dec 2026 11:01:01 GMT
+- Article: https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTJGcEVFazZLYm05cklhaWNzUjBOQk8yWkpaQ0lLRTFUM2c2RTB0Nl9uc3BKTzhobUhIa3RPc2VjazdXa0NXVWlFTXdhUi1pdU11VWUzMjhpWnpSdXNsRkJlNTlnMjVVc1BENmkzTGs2MjBVRk9OTjh2N0lQb0MtVzJVcmxiaHR1N0pEX0EzVjV2Wm9tcnhTQzU3Ykd6YU9M?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **'Knew what was going on': Usman Khawaja reveals Nathan Lyon's secret kiss rocked Australia... - Moneycontrol.com**
-- Publisher: Moneycontrol.com
-- Published: Sun, 06 Dec 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWjlDbmZrRHZzNFBXVUZJNko0ZEszRXRkYmwwS2RYcmRCRlR5MmdEYU01RlBfc1BxYnFZUndReHUtTTdMUXBsWVRvNW9jYngxNVBIN1dha3hkV3kwVzFDWkJwVGFwUXg3bUxGbDFVdFAySnRTRjdIQk5KYTFiWWd6djhrNnBYU1ZWQTNVNHZCMngxMzRTQm9zaTY5UV9MNTd4SFIyOU10aWhweFhVVllkVHdSV01hSUhGcFlwbEJCZS1fdzVvcFNEaUhxNU5WLXdxSVdJUEQ0dkNrcXpXWTZhOGtCeV9BV1piSkllbl81eTZnZVp0QjBWekpMWdIBgAJBVV95cUxOU25NMVd0S1EtNEsxLWJlaXUyc2ZrMmo5cUotYUZDN1BKWlRtWkdIRXJhUk1raFpqNFBtQkt5MXBWaTRDenRhbml2eVBqS0ZvOGVkeG81NHA4R2EyVXdhNlpUN1I5dVl1cGdMZDZrQVU0VmwzRWZqVEZwNXk3Q2VsaTdVR01YSjl6aGN4WVlQc2xSMWJhVWFIbE82Nlo2MFhDWjI3OVNFSWJWQy0zb3dOODJrOXo2SDVNQXhrcW0wMjVjajNFeVVMejhWLXhlWDZ6TkE1MXFadUJLTW9MNWUwRnpaT2tYOVFfd2prRG5CbEl1U3BOX29mZFNpejF5Q0pC?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Gauri Khan's restaurant controversy: Tukaram Mundhe says licence will be suspended 'even if hotel scores 99 .. - ETHospitalityWorld**
+- Publisher: ETHospitalityWorld
+- Published: Sat, 12 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMilwJBVV95cUxPSUNnZUdpQXBVcmk5Z3p6WFAwaXhOa1ZvY3hFbFA3eTBYMEUtOHhWR0ViXzl1YWh3MjdiTVZOc0R2VXlfMzRTQ2FQZ0ZlOGpfdE90N19FUzFDMlFTR3JXZ0xRVEZFQlFVMzdFVkszWWVSaFhUdEhMbmt3QmQ1MVEyVjZBblhTbmNXVVYxWjJXYmdRa2UwOHFMVGxXbHpsQWIwaEU0YlZoc3MtV0ctYjhfMjNPdE1ZYUxFdEdQY2FCUkgyeDF4TDZDMkVhLVRJUU15Z3dTQkM2b21RNVYtUmxwYWtEVURPZlRSTFg3RHBmM2pCeUlzRXpTcEctQU1feHlBRk5xcGpQVG9TdTNCOHA0VlFJckNVU2vSAZwCQVVfeXFMTmkwM0J6MVByU2puS05PaWFreDR2MWdjajVVWXpmWWhXUFVZeWNzLWE5UDlVenhSTGYycGp6Wmk4bGFMelZPbWh4dWZRZGVBckxMaHRmSlh6UGdNUF8zLTdsWUU2emxoamlmWVROSnJvUHhiaXdyU3ZhUURucTJ5bU93YTI5ZGpfT2stbGxiOEtYRDd0NGhBZUNsazlVMjF0ZUdNZDJ6dGI3c1U5aFZEMFl2dll5Y0FsYnFVLUdqeUFBb1lTWXRXSkNhdUxuRkFkN2NNX3gzM2Jlc3hiWjZqUkRYRVBoVHExYXNVdUkwTFZ1Z0ZSQmYtaXM5U1dEYm5maVZCZ1JKMGwwUDlHWTZDUmdTSkdQZFJBZUY4VVg?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **'I knew what was going on': Usman Khawaja reveals Nathan Lyon kissing an 'unknown girl' during Ashes left - The Times of India**
+3. **Mumbai restaurants vs FDA: Congress's Aslam Shaikh tells Tukaram Mundhe to 'work like an officer, not a c - The Times of India**
 - Publisher: The Times of India
-- Published: Sun, 06 Dec 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiwgJBVV95cUxOd1dMQXE5ZHlmWFVoT3RtbWJIX194NERUWUZsQ0laYUVnbHRwdnVuYndjc1psNUhkZ3VsU0g4U05MOWFycWR3QWwtT3NIYXN3cWxKNEJsUlR6Qll0LUdIZ3VOUVhIUzVLQnJaX1RhbkMzSDdWamVzQlR2OWxicFZlYURlOVJkalNzTnlVdi1keEViRDdUR1FQSElFamxIVldyWGJ6cFB3YVN2VkZrS1R3dWpXMXhUNkx1a2kxOUVtaC1Zd2duVGxHTVpDWWcyQ3JJOVZfbGx4VDdLZEUxLTlJODgzUWlJWGlValFDQkVDSTdjck1xSkpfREkzRWRWS2VOMWVXeVVvdm5tOHUxckhWbXNfb0hUSzFHaWM4VGpLcFJwOHVleTI1a0M4TDd1YnpRc0Zvd2dkZFI5OEdEWlRYdU1R0gHHAkFVX3lxTE54TEo1X0tkd1FGSU10WHZweWFXMmtyRDNiZDY4WFVVLVFWYi1lTHV0QXJ6c2liNGRoYl9leW9fYXN3bjh0M2R4Ry1sWkpadGswUnBPZDJ4Y0ZyUzY0TUkzU2NPZFhOT0VxclJZZk9IQ0FyOUpxZUlNMGZWT2RiNTBjbWxZc3Nzc0lpbjVCLUhBLUdYcGRjNWpWUXFFXy1UdzlpWEtIeUxWbzdiR1hIcGRNeWFScWVreDhWN3hQbEpieDZwZFJhZ2RuZGRVbjBGWjhURWhFeHpSdmNtdktOMERzQUdYejJMMzBMZ3pxTXJ0b2ZBZHBxdHY2SFVFblRjSWhUeHhOYW0tV1pOVmJIbFpBWFltN0Uwb0VSUExZVXM2cVcyYUFybHdMSURQVlJLMDRoWW94aVIzbUV0Tk9YYmNnNlZWWEE0Yw?oc=5&hl=en-US&gl=US&ceid=US:en
+- Published: Mon, 14 Dec 2026 11:04:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi-gJBVV95cUxPN2dYa0dDWlFsY2QxZU1fNWUyb3U1aXZoMmlEYnZmSkNCMzhYRzF2Y293dEdkenJuenlpVWpoREJycHlrOTF0S2o4U0o0MkxGUkZubTU2OUJSNVVGR3ZNRGhtaExsWjFRTGZzRHB5V09JcG5KVTl4aHRqV0UyV2kwaUphYk51SERKUkpRYXlqVkg1OWRXUUVNZHFpbWlyZUJFeDVrYlZPbmVrU0NmZG4tN1lKek1KSTVVWTAzNHhzWUlhVWVoaHBrem5EeW05VGJpSExvWWtQRndmMFRRcE5heXNLZFBOOHVPODZFdVk1QUxGYmt3N0pmeDVKSzk2ZmNCYmdPNGd3NWs3MkhOeHU1REV5bVFzVnVTdURRMW9uVHN4aDdndWRMZEVuVXN6TVl3OV8wZEQ0S0FvNTVLY1A0WmxzblBmcngxbkZDUzQ3am1LRkw1ZS00cHVhS0tsN0prSC1UY1JSWktmY2RNU0ZFYkJmWUhFUHhTM0HSAf8CQVVfeXFMTXlSYWhGaU9BbERORXdabFFwMWRveU5OVGttRWZ5UkxlS0ExMlFqakpsQjhnSkVITEV6QW85V0ZScVVmaElBcld1Q2R6aW5MMllCXzVralF6TjVxdkdBV0tiVG1BX3VlczdJR3VqT2Y4SlU1MHVXOEJmWE9jLWZYN3dXR1RPVFRRSldJakt6Uk1SQ1gzYVlKQlpDbEtYampWcWNNMUUwamRjWWtxcHdNRGplemNpenZzdlNUbFlITXJmZmwyRjR5czRoOHdJMFR4aV93RlNVdVc1aWp2ZDIyVzBxTVNxSWpjMTRJTVBPMHBQV1B0d1JpMl9BNmpoWGEyT18zZWEyTV9hUFcwVi12ZlZRYnBmeXdVMDBXSEdqdjctaDVyZWlJUERlRUxQblhuMGZKck91dEQ4N0ZtMk02bzN5NUVyT19JQlRUNk9fLUVrOTdoeTd0ZzROeVFwMF9aY04yZWxoREtKRnlKV21nMk1tSUpBSVhMc195eEVyUVk?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **Grace Under Fire: Lessons From How Usman Khawaja Handled Sandpaper Gate 2.0 - TheWire.in**
-- Publisher: TheWire.in
-- Published: Thu, 03 Dec 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHhHNF9ydFRxRFlQN0s2OVdrNFpPUGplSEZkcTNGd0JFbndBS0JZOFhQRjVMS3Q1TDJwUVZ4US1pVXVYU0IzcGNhYXFqTzcwTmo3aDVyR0lpdVc1eHpJdlhCOHpDdHEwakJpVE9kRmtVZlh4Zk00NGh6cEFjTDZMdzU2dlRkSXhVRW1yblI4eUFRUzB6aFVCX1ctdmp3T29vWlpfeDlpX3J5bnk4alHSAbMBQVVfeXFMTkJwNHZod3g2RUQxZUdtcTNDSVp6aXQtWFFELU1ZdVBDWl9iWFNad21KQmFiY2JXdTJ3bGhBMUxwSnhFWWRoMk93R3M0SGZnU2ZjOXo1Vkl2MzN2WTdsZEQ1UXBsb09qb1BZbDBUZEpUUS1pWExBNVNfZGxHZnFEeTJBakM5N1huUU43RkU4T18xb2RSR0tGeWJzODNOMHNpb210NmFXRmlDakFIR3ZNVDlwdWs?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **Tukaram Mundhe on Celebrities | प्रसिद्धीसाठी करता? मुंढेंनी सेलिब्रेटींवर परखडपणे सांगून दिलं - News18 Marathi**
+- Publisher: News18 Marathi
+- Published: Mon, 14 Dec 2026 10:51:48 GMT
+- Article: https://news.google.com/rss/articles/CBMikAFBVV95cUxQTVhIVnlHOE50LXRmWS1Lc3ByMEVacGpnT3RoeTE4ZTdpbHlUZWdXaXo5RFk3NU9mQnVQdU1LNUVCR0JEazJlZnNNVk9SUlJjd19NeXR6T2xXQzY2M054SGRSQzBfMEJyenVmTFdzbzI5bFFVM0E5QkE4dTBwYjNzdlFtcGtQYm1BaUg2d2dhQUE?oc=5&hl=en-US&gl=US&ceid=US:en
 
-5. **Pat Cummins leaves Usman Khawaja relationship on shaky ground: ‘Not a priority for me’ - The Guardian**
-- Publisher: The Guardian
+5. **Tukaram Mundhe News | औषधांवरील MRP च्या मुद्द्यावरून महत्वाचं बोलले! तुकाराम मुंढे EXCLUSIVE - News18 Marathi**
+- Publisher: News18 Marathi
+- Published: Fri, 18 Sep 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFE3Y1BRSFlpZXQzeGZWMzVBZU5xTk1laUwtYTJsZ3I2SmxPQUtxTFREQWRNcl9vbnJWMmtnZmh4eGNrbFJrV2Z3S3loOWIxVVNkOEIyY0o5ZHFSWmhqZ1ctaEVaSDFxb2VOUG9yVkVTbTBhZW83ODJtSWV3bWJCX3ctZHg3U29yaFMxRjlJNzRGT2t2UGc?oc=5&hl=en-US&gl=US&ceid=US:en
+
+6. **Tukaram Mundhe News | तुकाराम मुंढेंची मोठी कारवाई, FDA च्या 4 अधिकाऱ्यांचं निलंबन - News18 Marathi**
+- Publisher: News18 Marathi
 - Published: Tue, 08 Dec 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiugFBVV95cUxPSVVyb3k0Nk5PT0RLcnhBMGk1aFpaMUx0T1J5WEV5VFB5c3d0ZHNsNTlkVHU3SVd6TUFTRlVXdXdvNXFKcVprMjhKMG9OeHBhd19NNmV4OE5RV1o1Tzk2eGdOVFd1NWVITU1LUEtJMzNZYWQwUXYtWWxna2NzWXBEOTVIRHQ3Y3JOWVViYU4xWko3OXRMOEVBSW5qQzR2MWlUbElDWk5oQWlBazZEUjNwRTFYekVsUmc0LUE?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **More Than Cricket: Usman Khawaja’s Journey of Identity and Belonging - Oz Arab Media**
-- Publisher: Oz Arab Media
-- Published: Sun, 20 Dec 2026 21:59:20 GMT
-- Article: https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEwtdnRFYVd2aWVDTWpETUhFeXc3YVNTNFBpczVuZDFISXAyNUw2SWxqbkJabE43dXpmWnVSYzBMd2dVS3NzWndhNGtCOXBNYVZlMzB1LWJITWpkeXNtYmZ6TmVwS29la1d0S2xTcFNTdE9tWEFHVXU3S1Y1UHEtc0Rkd0cxRXZoSThSaWRHSnFUUQ?oc=5
-
-7. **Usman Khawaja's book drops another bombshell, makes fresh revelation on Nathan Lyon - India Today**
-- Publisher: India Today
-- Published: Sun, 06 Dec 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMivgFBVV95cUxOeVZtOGdzMXhMWFI4QzFxenI3X2F3cm1rMExnZmdTWTdwcjdZeV9IbWRfMzNMUXdMaDZYRTVBWVNnRDBSZm9tZzByWnhReTZ4Nk1FeXpTVGNsSW5QMVQtc1huenlDU09FOEp5el80RlpRYnRlMkVDR1JKbkl0Wjg3RzFjM1pCNExMQ1RuWkw3N3gtN3FvTUIxVFlfRHlrckxCOGhCdmtOZXNWYy1JSk5STnF3bGtOU3g1TThmV0hB0gHDAUFVX3lxTE42Q09tUnZzeU5vTGNnZzhsTjFKVGUzcl95TDBNWWVOcmc4UmkxMUhvMUE5Q05KcU1aZTNGYThGc2g3anJzNVVrVXdFNElVeGdmNm5OdG54WDlfeG5YYWJqOElBQzJ4ZUwxWVVWUkJFaWRUeVFFR08zU1doMTZGU0xNMFd2TnpDNFBvcnE2ZDIyTEtVcGdMYUdxU1liV041aFluTFNhYVgydEE5TWttVjJUOHFVZHRGWFpHNGFOSFpaRmxjOA?oc=5
+- Article: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMm8tX3FjU0MtcTRkOVJ4LThLSXFFV2ZjVURZY2RVcnhvLVI0VVhYcmVfX29wcWtuOFRSb0w0NXR1RF9KSjJfUHJFV1duZ1ZTUmZkak40N3M4V2hUbWNrSUx4SDdIVUdNVW15ZjlYYzFtZTFDTDJQd1RXWGZzNUpTZWFXS0tPYmFoamRz?oc=5
 
 ### Extracted information
-- "Nathan Lyon Kissed An Unknown Girl": Usman Khawaja Drops Bombshell, Reveals Australia Players' Partners Felt 'Betrayed' NDTV Sports
-  - Publisher: NDTV Sports
+- मुंढेंनी भविष्य सांगून दिलं | Samruddha Maharashtra News18 Marathi
+  - Publisher: News18 Marathi
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNHdjdFROWlFhS3pxTVc3WmtSQUxfZUJ3TXBMdEhZVl8xOVBodW5KR01rak1MVVRRMjNqWFM5cnVVdzh4eGZrek01QmNhTzZVbWFJUjJONmNmQ2tmVWltb2MwM0FWZGR4aWVpZ2hvdnVBQTFMVTlvaC1UMFEyYk45a2I2WnVaOWpmZ2N1MmlQWWxoUVp5RUROT0RqY1QzZThWbDRDQS1mNnNGTTlXUk11QzFpNUVvREdsZExxWTdsQUFjaXIxbXBILW5lbkFObWZ4b29tUDU4aUdEWEgwNm9lOWtlblBBcDlRVnc?oc=5&hl=en-US&gl=US&ceid=US:en
-- 'Knew what was going on': Usman Khawaja reveals Nathan Lyon's secret kiss rocked Australia...
-  - Publisher: Moneycontrol.com
+  - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTJGcEVFazZLYm05cklhaWNzUjBOQk8yWkpaQ0lLRTFUM2c2RTB0Nl9uc3BKTzhobUhIa3RPc2VjazdXa0NXVWlFTXdhUi1pdU11VWUzMjhpWnpSdXNsRkJlNTlnMjVVc1BENmkzTGs2MjBVRk9OTjh2N0lQb0MtVzJVcmxiaHR1N0pEX0EzVjV2Wm9tcnhTQzU3Ykd6YU9M?oc=5&hl=en-US&gl=US&ceid=US:en
+- Tukaram Mundhe News | राजकारणात कधी येणार का?
+  - Publisher: News18 Marathi
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWjlDbmZrRHZzNFBXVUZJNko0ZEszRXRkYmwwS2RYcmRCRlR5MmdEYU01RlBfc1BxYnFZUndReHUtTTdMUXBsWVRvNW9jYngxNVBIN1dha3hkV3kwVzFDWkJwVGFwUXg3bUxGbDFVdFAySnRTRjdIQk5KYTFiWWd6djhrNnBYU1ZWQTNVNHZCMngxMzRTQm9zaTY5UV9MNTd4SFIyOU10aWhweFhVVllkVHdSV01hSUhGcFlwbEJCZS1fdzVvcFNEaUhxNU5WLXdxSVdJUEQ0dkNrcXpXWTZhOGtCeV9BV1piSkllbl81eTZnZVp0QjBWekpMWdIBgAJBVV95cUxOU25NMVd0S1EtNEsxLWJlaXUyc2ZrMmo5cUotYUZDN1BKWlRtWkdIRXJhUk1raFpqNFBtQkt5MXBWaTRDenRhbml2eVBqS0ZvOGVkeG81NHA4R2EyVXdhNlpUN1I5dVl1cGdMZDZrQVU0VmwzRWZqVEZwNXk3Q2VsaTdVR01YSjl6aGN4WVlQc2xSMWJhVWFIbE82Nlo2MFhDWjI3OVNFSWJWQy0zb3dOODJrOXo2SDVNQXhrcW0wMjVjajNFeVVMejhWLXhlWDZ6TkE1MXFadUJLTW9MNWUwRnpaT2tYOVFfd2prRG5CbEl1U3BOX29mZFNpejF5Q0pC?oc=5&hl=en-US&gl=US&ceid=US:en
-- 'I knew what was going on': Usman Khawaja reveals Nathan Lyon kissing an 'unknown girl' during Ashes left The Times of India
+  - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTJGcEVFazZLYm05cklhaWNzUjBOQk8yWkpaQ0lLRTFUM2c2RTB0Nl9uc3BKTzhobUhIa3RPc2VjazdXa0NXVWlFTXdhUi1pdU11VWUzMjhpWnpSdXNsRkJlNTlnMjVVc1BENmkzTGs2MjBVRk9OTjh2N0lQb0MtVzJVcmxiaHR1N0pEX0EzVjV2Wm9tcnhTQzU3Ykd6YU9M?oc=5&hl=en-US&gl=US&ceid=US:en
+- Gauri Khan's restaurant controversy: Tukaram Mundhe says licence will be suspended 'even if hotel scores 99 ..
+  - Publisher: ETHospitalityWorld
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMilwJBVV95cUxPSUNnZUdpQXBVcmk5Z3p6WFAwaXhOa1ZvY3hFbFA3eTBYMEUtOHhWR0ViXzl1YWh3MjdiTVZOc0R2VXlfMzRTQ2FQZ0ZlOGpfdE90N19FUzFDMlFTR3JXZ0xRVEZFQlFVMzdFVkszWWVSaFhUdEhMbmt3QmQ1MVEyVjZBblhTbmNXVVYxWjJXYmdRa2UwOHFMVGxXbHpsQWIwaEU0YlZoc3MtV0ctYjhfMjNPdE1ZYUxFdEdQY2FCUkgyeDF4TDZDMkVhLVRJUU15Z3dTQkM2b21RNVYtUmxwYWtEVURPZlRSTFg3RHBmM2pCeUlzRXpTcEctQU1feHlBRk5xcGpQVG9TdTNCOHA0VlFJckNVU2vSAZwCQVVfeXFMTmkwM0J6MVByU2puS05PaWFreDR2MWdjajVVWXpmWWhXUFVZeWNzLWE5UDlVenhSTGYycGp6Wmk4bGFMelZPbWh4dWZRZGVBckxMaHRmSlh6UGdNUF8zLTdsWUU2emxoamlmWVROSnJvUHhiaXdyU3ZhUURucTJ5bU93YTI5ZGpfT2stbGxiOEtYRDd0NGhBZUNsazlVMjF0ZUdNZDJ6dGI3c1U5aFZEMFl2dll5Y0FsYnFVLUdqeUFBb1lTWXRXSkNhdUxuRkFkN2NNX3gzM2Jlc3hiWjZqUkRYRVBoVHExYXNVdUkwTFZ1Z0ZSQmYtaXM5U1dEYm5maVZCZ1JKMGwwUDlHWTZDUmdTSkdQZFJBZUY4VVg?oc=5&hl=en-US&gl=US&ceid=US:en
+- Mumbai restaurants vs FDA: Congress's Aslam Shaikh tells Tukaram Mundhe to 'work like an officer, not a c The Times of India
   - Publisher: The Times of India
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiwgJBVV95cUxOd1dMQXE5ZHlmWFVoT3RtbWJIX194NERUWUZsQ0laYUVnbHRwdnVuYndjc1psNUhkZ3VsU0g4U05MOWFycWR3QWwtT3NIYXN3cWxKNEJsUlR6Qll0LUdIZ3VOUVhIUzVLQnJaX1RhbkMzSDdWamVzQlR2OWxicFZlYURlOVJkalNzTnlVdi1keEViRDdUR1FQSElFamxIVldyWGJ6cFB3YVN2VkZrS1R3dWpXMXhUNkx1a2kxOUVtaC1Zd2duVGxHTVpDWWcyQ3JJOVZfbGx4VDdLZEUxLTlJODgzUWlJWGlValFDQkVDSTdjck1xSkpfREkzRWRWS2VOMWVXeVVvdm5tOHUxckhWbXNfb0hUSzFHaWM4VGpLcFJwOHVleTI1a0M4TDd1YnpRc0Zvd2dkZFI5OEdEWlRYdU1R0gHHAkFVX3lxTE54TEo1X0tkd1FGSU10WHZweWFXMmtyRDNiZDY4WFVVLVFWYi1lTHV0QXJ6c2liNGRoYl9leW9fYXN3bjh0M2R4Ry1sWkpadGswUnBPZDJ4Y0ZyUzY0TUkzU2NPZFhOT0VxclJZZk9IQ0FyOUpxZUlNMGZWT2RiNTBjbWxZc3Nzc0lpbjVCLUhBLUdYcGRjNWpWUXFFXy1UdzlpWEtIeUxWbzdiR1hIcGRNeWFScWVreDhWN3hQbEpieDZwZFJhZ2RuZGRVbjBGWjhURWhFeHpSdmNtdktOMERzQUdYejJMMzBMZ3pxTXJ0b2ZBZHBxdHY2SFVFblRjSWhUeHhOYW0tV1pOVmJIbFpBWFltN0Uwb0VSUExZVXM2cVcyYUFybHdMSURQVlJLMDRoWW94aVIzbUV0Tk9YYmNnNlZWWEE0Yw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Grace Under Fire: Lessons From How Usman Khawaja Handled Sandpaper Gate 2.0 TheWire.in
-  - Publisher: TheWire.in
+  - Link: https://news.google.com/rss/articles/CBMi-gJBVV95cUxPN2dYa0dDWlFsY2QxZU1fNWUyb3U1aXZoMmlEYnZmSkNCMzhYRzF2Y293dEdkenJuenlpVWpoREJycHlrOTF0S2o4U0o0MkxGUkZubTU2OUJSNVVGR3ZNRGhtaExsWjFRTGZzRHB5V09JcG5KVTl4aHRqV0UyV2kwaUphYk51SERKUkpRYXlqVkg1OWRXUUVNZHFpbWlyZUJFeDVrYlZPbmVrU0NmZG4tN1lKek1KSTVVWTAzNHhzWUlhVWVoaHBrem5EeW05VGJpSExvWWtQRndmMFRRcE5heXNLZFBOOHVPODZFdVk1QUxGYmt3N0pmeDVKSzk2ZmNCYmdPNGd3NWs3MkhOeHU1REV5bVFzVnVTdURRMW9uVHN4aDdndWRMZEVuVXN6TVl3OV8wZEQ0S0FvNTVLY1A0WmxzblBmcngxbkZDUzQ3am1LRkw1ZS00cHVhS0tsN0prSC1UY1JSWktmY2RNU0ZFYkJmWUhFUHhTM0HSAf8CQVVfeXFMTXlSYWhGaU9BbERORXdabFFwMWRveU5OVGttRWZ5UkxlS0ExMlFqakpsQjhnSkVITEV6QW85V0ZScVVmaElBcld1Q2R6aW5MMllCXzVralF6TjVxdkdBV0tiVG1BX3VlczdJR3VqT2Y4SlU1MHVXOEJmWE9jLWZYN3dXR1RPVFRRSldJakt6Uk1SQ1gzYVlKQlpDbEtYampWcWNNMUUwamRjWWtxcHdNRGplemNpenZzdlNUbFlITXJmZmwyRjR5czRoOHdJMFR4aV93RlNVdVc1aWp2ZDIyVzBxTVNxSWpjMTRJTVBPMHBQV1B0d1JpMl9BNmpoWGEyT18zZWEyTV9hUFcwVi12ZlZRYnBmeXdVMDBXSEdqdjctaDVyZWlJUERlRUxQblhuMGZKck91dEQ4N0ZtMk02bzN5NUVyT19JQlRUNk9fLUVrOTdoeTd0ZzROeVFwMF9aY04yZWxoREtKRnlKV21nMk1tSUpBSVhMc195eEVyUVk?oc=5&hl=en-US&gl=US&ceid=US:en
+- Tukaram Mundhe News | औषधांवरील MRP च्या मुद्द्यावरून महत्वाचं बोलले!
+  - Publisher: News18 Marathi
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHhHNF9ydFRxRFlQN0s2OVdrNFpPUGplSEZkcTNGd0JFbndBS0JZOFhQRjVMS3Q1TDJwUVZ4US1pVXVYU0IzcGNhYXFqTzcwTmo3aDVyR0lpdVc1eHpJdlhCOHpDdHEwakJpVE9kRmtVZlh4Zk00NGh6cEFjTDZMdzU2dlRkSXhVRW1yblI4eUFRUzB6aFVCX1ctdmp3T29vWlpfeDlpX3J5bnk4alHSAbMBQVVfeXFMTkJwNHZod3g2RUQxZUdtcTNDSVp6aXQtWFFELU1ZdVBDWl9iWFNad21KQmFiY2JXdTJ3bGhBMUxwSnhFWWRoMk93R3M0SGZnU2ZjOXo1Vkl2MzN2WTdsZEQ1UXBsb09qb1BZbDBUZEpUUS1pWExBNVNfZGxHZnFEeTJBakM5N1huUU43RkU4T18xb2RSR0tGeWJzODNOMHNpb210NmFXRmlDakFIR3ZNVDlwdWs?oc=5&hl=en-US&gl=US&ceid=US:en
-- Pat Cummins leaves Usman Khawaja relationship on shaky ground: ‘Not a priority for me’ The Guardian
-  - Publisher: The Guardian
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxPSVVyb3k0Nk5PT0RLcnhBMGk1aFpaMUx0T1J5WEV5VFB5c3d0ZHNsNTlkVHU3SVd6TUFTRlVXdXdvNXFKcVprMjhKMG9OeHBhd19NNmV4OE5RV1o1Tzk2eGdOVFd1NWVITU1LUEtJMzNZYWQwUXYtWWxna2NzWXBEOTVIRHQ3Y3JOWVViYU4xWko3OXRMOEVBSW5qQzR2MWlUbElDWk5oQWlBazZEUjNwRTFYekVsUmc0LUE?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFE3Y1BRSFlpZXQzeGZWMzVBZU5xTk1laUwtYTJsZ3I2SmxPQUtxTFREQWRNcl9vbnJWMmtnZmh4eGNrbFJrV2Z3S3loOWIxVVNkOEIyY0o5ZHFSWmhqZ1ctaEVaSDFxb2VOUG9yVkVTbTBhZW83ODJtSWV3bWJCX3ctZHg3U29yaFMxRjlJNzRGT2t2UGc?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 89 words
+**Estimated narration:** 77 words
 
-HOOK: Here's what happened: "Nathan Lyon Kissed An Unknown Girl": Usman Khawaja Drops Bombshell, Reveals Australia Players' Partners Felt 'Betrayed' - NDTV Sports.
+HOOK: Here's what happened: Tukaram Mundhe News | राजकारणात कधी येणार का? मुंढेंनी भविष्य सांगून दिलं | Samruddha Maharashtra - News18 Marathi.
 
 REPORTED DETAILS:
-"Nathan Lyon Kissed An Unknown Girl": Usman Khawaja Drops Bombshell, Reveals Australia Players' Partners Felt 'Betrayed' NDTV Sports
-'Knew what was going on': Usman Khawaja reveals Nathan Lyon's secret kiss rocked Australia...
-'I knew what was going on': Usman Khawaja reveals Nathan Lyon kissing an 'unknown girl' during Ashes left The Times of India
-Grace Under Fire: Lessons From How Usman Khawaja Handled Sandpaper Gate 2.0 TheWire.in
+मुंढेंनी भविष्य सांगून दिलं | Samruddha Maharashtra News18 Marathi
+Tukaram Mundhe News | राजकारणात कधी येणार का?
+Gauri Khan's restaurant controversy: Tukaram Mundhe says licence will be suspended 'even if hotel scores 99 ..
+Mumbai restaurants vs FDA: Congress's Aslam Shaikh tells Tukaram Mundhe to 'work like an officer, not a c The Times of India
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in usman khawaja? Here are the reported details. Follow InfoRush for more.
+What happened in तुकाराम मुंढे? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -98,50 +93,89 @@ What happened in usman khawaja? Here are the reported details. Follow InfoRush f
 
 ---
 
-## World News: मुशीर खान
+## World News: दक्षिण अफ़्रीका महिला राष्ट्रीय क्रिकेट टीम
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Musheer Khan Auction Price & Team - IPL 2026 - Cricbuzz**
+1. **South Africa pull off an important win against India | Match Highlights | Women's T20WC 2026 - ICC**
+- Publisher: ICC
+- Published: Sun, 21 Jun 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOTByUmZpN3hyQXotZ29DejNndjZGYXJlVUJIYTlEVzl0R1BYeWFaNHFqdGx5aE9LWmprTTJ5MDlKY1dPME51dEU4QkZla0VyWFM4MW5ublJkczh3bjZtV3BEYjJQcTZnZ3pMcWc4ZnlQWV9PWmtpZ1c0NG9BTEp6WEhuVnBQc09jZVJqYV9yd0pDUm9FYmNkNjBqRXZURXA2RjlXZVNCSVpsMFdjYk0teFIwRDY3MXZfc3hjbm5yS3pJSmlIVDlxNVh2eUQtT1hHVGcwSDBhMk9vZDFrSzFnUVBFMjN0TVRwY2NhbzJNSGdmdw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+2. **India’s Women’s squad for all-format tour of South Africa announced - BCCI**
+- Publisher: BCCI
+- Published: Mon, 09 Nov 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMinwFBVV95cUxQRUlvUWY0U1A3RG1OZkpSZndFY0ZHTWE0QUtyWUZPY1RZYUx2VVdsYVE4b296TmNLWnBabzV6aG9hZmZ6TkFnYW14dDZWaV9zallXdkxLLVB0b2pKMzhiNDBLTWJRbFkzbkNQMl9wSWRUU095bGtnb01TNVF0Z0hwemdkQmQzeHNEa2p3SWFsOEFBRDkwRnpsZ0dmRHlYNmM?oc=5&hl=en-US&gl=US&ceid=US:en
+
+3. **India Women tour of South Africa 2026 Points Table - Cricbuzz**
 - Publisher: Cricbuzz
-- Published: Mon, 21 Dec 2026 04:24:04 GMT
-- Article: https://news.google.com/rss/articles/CBMiekFVX3lxTFB2WjF0cWpZRGRscUxud1QwRVM5SGxKaTlBYVg4dXlvTVYtSVRhT0gxenUyWGZRaTdQdHVPUHF3RGJibFQ4OU9VdEtMY2tKVm1QTlZIZDYyeVlSRjJ1bFQ1T3oyX1d5eGJUM2E1SzdVV0g5Mk41Y05RN0h3?oc=5&hl=en-US&gl=US&ceid=US:en
+- Published: Sat, 19 Dec 2026 19:32:31 GMT
+- Article: https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkRjaERTWmlCWDhmWm9nWmJTcl8zdWhJZ0FENmRfcEpCbVhqeXF6RWdHVWYtMVduckJJNEZweDVqZWVjdzhvY1lXZjNZeXRvcGtPN0xDTlZVSTF0V2lWZGJCNnkyWnllNXhLYVk1NnFYOG1wRl9aQ3g4bEstN213WHBzNVBWYzZVZk1TT1BMaGdmZElKaU10SjRrVGs?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Musheer Khan Career Stats - Cricinfo**
+4. **South Africa Women vs India Women at Potchefstroom, 3rd T20I, 30 Dec 2026 - BCCI**
+- Publisher: BCCI
+- Published: Thu, 08 Oct 2026 15:31:36 GMT
+- Article: https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1JtM01VMGlXSG94X1RuWDBwNGIwWDJLUTNwNV9CbEJUdGVkem9qYjdtSDNTdW9HVmlONjRIa1VsVjhoOGxkT0VjQzFKU3E3b0dQQ2RuSzFGMF9GQnItMVZ3QmNBWXRjMDVUUzNEYUFoUERnTXdpemROWW55NUNJZw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+5. **South Africa Women vs India Women at Cape Town, 2nd ODI, 19 Dec 2026 - BCCI**
+- Publisher: BCCI
+- Published: Mon, 16 Nov 2026 02:11:32 GMT
+- Article: https://news.google.com/rss/articles/CBMigAFBVV95cUxObXo1V1htaHpDbFhEQVhsNjdwbTZET1Jna3ZsSWhRdVppMkZ4NXBTUVJPd25YdzZHaGZmZHlUdHNyb0ZKWERYbjF4MHdIbExId2RUUUFoME4xZDZ0eHJyUjQ4M3h2b3hJM2VNUkdTSEwtYUMwc1c4VFQ3TmlRZ2ViRQ?oc=5&hl=en-US&gl=US&ceid=US:en
+
+6. **Cricket Video - Zimbabwe Women vs South Africa Women 5th T20I 2026 Match Highlights - ESPN India**
+- Publisher: ESPN India
+- Published: Sat, 19 Sep 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNWk2WGJDOEZFV2lhU1doQmpnbXBKdjNISEdrczlob0hnZ1BmOEJ5TUdvckFJZVo3THVXSXUxLVBJWUdxdE5iRzZJSU5sQk9PWUVGSlBtd0lLM1ZkeG1Nc0JtMlZzZUZvejhpOU1qRjY5NWZEazNMS0VJeXFhTWhNdGJfWmVpSHozRnFaejhKZTdtZHN3S2diQTdRcHVXUDB0cHBuNVpDQ3p4dw?oc=5
+
+7. **Flawless South Africa deliver again | Match Highlights | T20WC 2026 | ICC Men's T20 World Cup, 2026 - ICC**
+- Publisher: ICC
+- Published: Thu, 26 Feb 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMizwFBVV95cUxNYk1DMWVaanV1UWFVTEhQWjhHTmNTMmV5X2Z1LXY2WU9GUDZQMDNjcTZvWkhFUWFrb0c3ZWYzSWJnU1BmSFZHWHFWdXZzb1EyZlB6cHd1OW14aGowdEhtaU9JSi14MWxrZ0E4X0JOYmJPX1dLTl9pWGpsa1Y4N2ZJUnJ0VjEzUV9yN3VldF80SWhVYng5cVp6VjhYZjFnUjRFeFhBUzlLTjdOam1PSUhSWldETmpTX3M0OWMyWllXWHVNMm5oNUZPcldObHNKZEU?oc=5
+
+8. **South Africa Women's maiden tour to Zimbabwe to feature five T20Is - Cricinfo**
 - Publisher: Cricinfo
-- Published: Tue, 16 Jun 2026 23:03:44 GMT
-- Article: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpcWRqclotZDFKNjJsUkVJempUS3VFS1lORjJpYnVUUzVRUG4ycUVUcndocm1vY1JCanJqNENnYW04ZkM0Yl9aWW5HbFVhRTNGYlBxclJIWlhfVXljZmdjTktsTTlGajQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-3. **‘Ye To Pani Pilata Hai’ Virat Kohli Seemingly Belittles PBKS 20-YO Impact Sub Musheer Khan - MensXP**
-- Publisher: MensXP
-- Published: Fri, 30 May 2025 07:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMitwFBVV95cUxNaFF0S05zR3NaSmprUHpGTGRid2FPUDIycC1FNHhxaE83TEsxeE9nWXVnQmlIaHdydGc1WTBfN3VYSC1yNDZNVGhkZERuYkpvWUk0UVBoYnRBNEl2V1VyWlZpYkRsQm1jR0JxX1lkRmpqbkYtWThPeUcxWWtWelBRRVRHdlJQTDluNjJnSmxCcXNXYnk3V0tiUFVoVkd3TWVhWUJ0QUZUczFCR2J6YU16a2ZNNW83ZzDSAbwBQVVfeXFMTTAwT1dYY2ZkQ3FtTUdoR3d1SzFrc05VbHkwbUdlOGx4Vl9aRmZURU9qSGxJSW1BZGRnVURQZFJ0V3VDRV9UN3ZkQkw3QnN1VHZmQ0lQTFoyeWFsc29qalJRVEhIM054M1lGcV9odU5YajAtWEdYZ29lcXZDNkdKUXpEWlZqMTc2eXdxVXNLQXo0Wl9RUUp4bHI1RGUyY21sM2hrcjE2VTR3Y2xLcmpCYWhZTDFaSTZoeEJKYnY?oc=5&hl=en-US&gl=US&ceid=US:en
+- Published: Fri, 29 May 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMitAFBVV95cUxQZWpmUUxXNEpVUUtvdHk4R19xX3JzMk1DTmMzdXJLbjZpcUI2RGZsbzhRWkdMWUxoV1AtRWRDWmt0MWJZZlJlZ1MxVDZTeWtLcFpIMVFZTEdSN0ZGaERQTU9BSzRXOFRBNXNEb3NWR2dtNVltVVVzeDR3TVRwVjdGekExRV91bTk5Z1hENW5FeWM4bGZQYXhwQmtoNW9MVmZuMm9JTEwyUnBtRnAwRjdNSDFFWUjSAcYBQVVfeXFMUEFxTk5QeGpnb20zRnY3RW01c25Hbnhkc0dUemQ5UVh5WU4wOUhxakQ2clZrX0JObFdxdnhGaUpUUnZpRVAydVZXTTJTZV9ia0t5b1kzOXhGRmwzMzFnMlpmOWpELUdsemVRdUZsczJYd19PX2gyWXJJYkpvNC0wSUpwZlBZWnEtTGpzNmNxeFB3RkRweUlYUFlvLVdoaWl3OF94MXhReGN3MjA5WlVmVWN6OTZTUi03N09URE1ra1RVT0dlTkFR?oc=5
 
 ### Extracted information
-- Musheer Khan Auction Price & Team - IPL 2026 Cricbuzz
+- South Africa pull off an important win against India | Match Highlights | Women's T20WC 2026 ICC
+  - Publisher: ICC
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOTByUmZpN3hyQXotZ29DejNndjZGYXJlVUJIYTlEVzl0R1BYeWFaNHFqdGx5aE9LWmprTTJ5MDlKY1dPME51dEU4QkZla0VyWFM4MW5ublJkczh3bjZtV3BEYjJQcTZnZ3pMcWc4ZnlQWV9PWmtpZ1c0NG9BTEp6WEhuVnBQc09jZVJqYV9yd0pDUm9FYmNkNjBqRXZURXA2RjlXZVNCSVpsMFdjYk0teFIwRDY3MXZfc3hjbm5yS3pJSmlIVDlxNVh2eUQtT1hHVGcwSDBhMk9vZDFrSzFnUVBFMjN0TVRwY2NhbzJNSGdmdw?oc=5&hl=en-US&gl=US&ceid=US:en
+- India’s Women’s squad for all-format tour of South Africa announced BCCI
+  - Publisher: BCCI
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQRUlvUWY0U1A3RG1OZkpSZndFY0ZHTWE0QUtyWUZPY1RZYUx2VVdsYVE4b296TmNLWnBabzV6aG9hZmZ6TkFnYW14dDZWaV9zallXdkxLLVB0b2pKMzhiNDBLTWJRbFkzbkNQMl9wSWRUU095bGtnb01TNVF0Z0hwemdkQmQzeHNEa2p3SWFsOEFBRDkwRnpsZ0dmRHlYNmM?oc=5&hl=en-US&gl=US&ceid=US:en
+- India Women tour of South Africa 2026 Points Table Cricbuzz
   - Publisher: Cricbuzz
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTFB2WjF0cWpZRGRscUxud1QwRVM5SGxKaTlBYVg4dXlvTVYtSVRhT0gxenUyWGZRaTdQdHVPUHF3RGJibFQ4OU9VdEtMY2tKVm1QTlZIZDYyeVlSRjJ1bFQ1T3oyX1d5eGJUM2E1SzdVV0g5Mk41Y05RN0h3?oc=5&hl=en-US&gl=US&ceid=US:en
-- ‘Ye To Pani Pilata Hai’ Virat Kohli Seemingly Belittles PBKS 20-YO Impact Sub Musheer Khan MensXP
-  - Publisher: MensXP
+  - Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkRjaERTWmlCWDhmWm9nWmJTcl8zdWhJZ0FENmRfcEpCbVhqeXF6RWdHVWYtMVduckJJNEZweDVqZWVjdzhvY1lXZjNZeXRvcGtPN0xDTlZVSTF0V2lWZGJCNnkyWnllNXhLYVk1NnFYOG1wRl9aQ3g4bEstN213WHBzNVBWYzZVZk1TT1BMaGdmZElKaU10SjRrVGs?oc=5&hl=en-US&gl=US&ceid=US:en
+- South Africa Women vs India Women at Potchefstroom, 3rd T20I, 30 Dec 2026 BCCI
+  - Publisher: BCCI
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNaFF0S05zR3NaSmprUHpGTGRid2FPUDIycC1FNHhxaE83TEsxeE9nWXVnQmlIaHdydGc1WTBfN3VYSC1yNDZNVGhkZERuYkpvWUk0UVBoYnRBNEl2V1VyWlZpYkRsQm1jR0JxX1lkRmpqbkYtWThPeUcxWWtWelBRRVRHdlJQTDluNjJnSmxCcXNXYnk3V0tiUFVoVkd3TWVhWUJ0QUZUczFCR2J6YU16a2ZNNW83ZzDSAbwBQVVfeXFMTTAwT1dYY2ZkQ3FtTUdoR3d1SzFrc05VbHkwbUdlOGx4Vl9aRmZURU9qSGxJSW1BZGRnVURQZFJ0V3VDRV9UN3ZkQkw3QnN1VHZmQ0lQTFoyeWFsc29qalJRVEhIM054M1lGcV9odU5YajAtWEdYZ29lcXZDNkdKUXpEWlZqMTc2eXdxVXNLQXo0Wl9RUUp4bHI1RGUyY21sM2hrcjE2VTR3Y2xLcmpCYWhZTDFaSTZoeEJKYnY?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1JtM01VMGlXSG94X1RuWDBwNGIwWDJLUTNwNV9CbEJUdGVkem9qYjdtSDNTdW9HVmlONjRIa1VsVjhoOGxkT0VjQzFKU3E3b0dQQ2RuSzFGMF9GQnItMVZ3QmNBWXRjMDVUUzNEYUFoUERnTXdpemROWW55NUNJZw?oc=5&hl=en-US&gl=US&ceid=US:en
+- South Africa Women vs India Women at Cape Town, 2nd ODI, 19 Dec 2026 BCCI
+  - Publisher: BCCI
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxObXo1V1htaHpDbFhEQVhsNjdwbTZET1Jna3ZsSWhRdVppMkZ4NXBTUVJPd25YdzZHaGZmZHlUdHNyb0ZKWERYbjF4MHdIbExId2RUUUFoME4xZDZ0eHJyUjQ4M3h2b3hJM2VNUkdTSEwtYUMwc1c4VFQ3TmlRZ2ViRQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 40 words
+**Estimated narration:** 73 words
 
-HOOK: Here's what happened: Musheer Khan Auction Price & Team - IPL 2026 - Cricbuzz.
+HOOK: Here's what happened: South Africa pull off an important win against India | Match Highlights | Women's T20WC 2026 - ICC.
 
 REPORTED DETAILS:
-Musheer Khan Auction Price & Team - IPL 2026 Cricbuzz
-‘Ye To Pani Pilata Hai’ Virat Kohli Seemingly Belittles PBKS 20-YO Impact Sub Musheer Khan MensXP
+South Africa pull off an important win against India | Match Highlights | Women's T20WC 2026 ICC
+India’s Women’s squad for all-format tour of South Africa announced BCCI
+India Women tour of South Africa 2026 Points Table Cricbuzz
+South Africa Women vs India Women at Potchefstroom, 3rd T20I, 30 Dec 2026 BCCI
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in मुशीर खान? Here are the reported details. Follow InfoRush for more.
+What happened in दक्षिण अफ़्रीका महिला राष्ट्रीय क्रिकेट टीम? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -161,7 +195,7 @@ What happened in मुशीर खान? Here are the reported details. Follo
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 40
+- Topics found: 36
 - Topics attempted: 2
 - Topics skipped: 0
 
