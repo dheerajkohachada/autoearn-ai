@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-25 10:54:41.005752 UTC
+Updated: 2026-12-26 10:26:31.991916 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. ಶಾಲೆ
-2. west bengal school van accident
-3. సర్పంచి
-4. പൗരത്വം
-5. sk83
-6. honda activa abs launch timeline
-7. ஜேக் பிரேசர் மெக்கர்க்
-8. সেতু
-9. तुला राशि आज का राशिफल
-10. देवेंद्र फडणवीस
+1. h-1b registrations plunge infosys tcs
+2. రిషబ్ పంత్
+3. ক্যারেট
+4. করিমপুর
+5. शेफाली वर्मा
+6. அம்பாசமுத்திரம்
+7. sta vs sco
+8. alanna panday
+9. oppo a7 ultra battery specs
+10. পশ্চিমবঙ্গ সরকার
 
 ## United States
-1. sydney kings vs illawarra hawks
-2. versant power outages
-3. red
-4. sydney kings
-5. bel powley
-6. nick frost
-7. 腾讯视频
-8. terremoto
-9. colston loveland
-10. mma fighter mcgregor
+1. nfl games yesterday
+2. nor easter bomb cyclone
+3. kate beckinsale
+4. clavicular
+5. x-men
+6. sa vs eng
+7. noah jupe
+8. the rookie
+9. seattle mariners
+10. j.t. realmuto phillies angels deal
 
 ## United Kingdom
-1. playstation 5
-2. homelessness
-3. fc27
-4. is mcdonald's open christmas day
-5. aerial operations over united kingdom
-6. queen camilla
-7. dark matter
-8. aaron ramsey
-9. ben shephard
-10. dermot o'leary
+1. daily express
+2. findlay curtis
+3. a127
+4. beau greaves luke littler alexandra palace
+5. uk vs germany economy forecast
+6. catherine zeta jones
+7. tennis
+8. sonny baker
+9. dan skelton boxing day runners
+10. ceasefire ukraine
 
 ## Canada
-1. grocery stores open on christmas day
-2. football scores
-3. nike
-4. chatgpt
-5. test
-6. tasmania
-7. one in a krillion
-8. canada banks
-9. coach
-10. roblox
+1. artificial intelligence
+2. world news
+3. white
+4. donald trump cuba
+5. flights canceled
+6. cyber attacks
+7. sa vs eng
+8. denver nuggets vs golden state warriors match player stats
+9. stephen curry
+10. champs

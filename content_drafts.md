@@ -1,38 +1,87 @@
 # InfoRush Content Drafts
-Generated: 2026-12-25 10:54:42 UTC
+Generated: 2026-12-26 10:26:32 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: ಶಾಲೆ
-**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: h-1b registrations plunge infosys tcs
+**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Rain Effect: ಭಾರೀ ಮಳೆ, ಈ ಜಿಲ್ಲೆಗಳಲ್ಲಿ 2 ದಿನ ಶಾಲಾ -ಕಾಲೇಜುಗಳಿಗೆ ರಜೆ ಘೋಷಣೆ - Asianet News Kannada**
-- Publisher: Asianet News Kannada
-- Published: Thu, 18 Nov 2021 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQWdXX1lGSGRnTGpBRHd2Y0YzY2ZYc21lWDVXR1ZXOXcyTE96R0wxRXMzQUppd0FQRzhLV3FHR01xTXBXQWYybHkyWEJ0bXJGb2g3Tmxyc3FoMHphZlhPTDY2MU4yREZ6dS0tbm1qdEN5ZHZlUU41allPak1LNHEwRDdJSGRQNjR0M0liZU1JWnBNNkEzdnlPNU9kT3pUQ3EwaFFSbG05WU1fZXpjeFlEZHdFRDRlZ0ZRckwzdHE1T25iSDNOMGdBRm9DWkg3R3lNX2xvLWJmdjVjcXRLWmg1Z3Vwcy1wdlpfbk41cmh30gHzAUFVX3lxTE0zZy14TjhiUThOcUJDakE3ckJ0TU5jQmY3bnZRb0tTWUZzOGJCWmpQTXJibVlGX0VEM0Z1UnFpWlVfdllqcmlCSFhIYzJsa3dVeFB1dGMyaG1odUVTQ3hRZGFEek9oMlE0N2ZXTk14a0F5dlFLSVJKbm84VmdDWVNxaXVuMzU2ZHFrMHpYTThlaFZyenA5MUpPVmRXRG1uX3R6MEkzU0FQNTBHYUQtUDJoaF85YktQUWF6ZUdTdUZxSV8wblliMHNqN3ZiZlNwVWlyMy1MTTNsS3V0Y2NZMlpIY25qQUFtSktUcTFKaDl1NXg2SQ?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90% - BusinessLine**
+- Publisher: BusinessLine
+- Published: Sat, 26 Dec 2026 07:59:07 GMT
+- Article: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN2JXUmFnUjd5S0pOMzVmRkxBMEs3azl1dnV3alFpdlhNbkZ4c25sdGlRYTBoQlJnMjZkVmFUWlpzdzJfOXFoY3RyLW1yR2llRjVUNHl4WEZIWFdCSWV3RnduYWdyZ0pMc1VCcTN4LWRSUFBVUm1IMDlrb0tlenR2WmVjd3d4WHVDek0tdkFqMlcxRGVTZldIQ1RDVUxrY1J4d1RnSVJHSjNnOW13VTBHeHNNM3F6bVc0V0JjRkU0dzZrc2xXQVZYTmpXT2pqeFUzRk96c1ZXQTg0NUHSAeIBQVVfeXFMTWk2TW52M0lxa1E5cVd5TXN2ME5vR2Y2THhYeEEwTEZlU1RSNHV6c1FwRWlnbHp6OHBfYUdMSHNtQzNxU1VxdlJGNW9yTnJpVm5rdWl3UTZRMzJnU1BQTGptTHhLR2pKOUZac1d2eURlSUdETFdlbVh6a0tQODdzUEF4clJ5SThaejJQeFVFeGpNak9YWENqcWp0clU1bVdua3J4XzZjUHVsQjU2MmU2OWdtcTQ4cWtHdGVCcFc1UmRFYXkzN0xOVW5tN1FkNERfOHBjcFhaY0lUVHlLSzR4cXlIdw?oc=5&hl=en-US&gl=US&ceid=US:en
+
+2. **Infosys, TCS see US H-1B approvals rise, but registrations plunge after $100,000 fee - The Economic Times**
+- Publisher: The Economic Times
+- Published: Sat, 26 Dec 2026 09:16:40 GMT
+- Article: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWkVnZFgyQW9UUXc4enkxWFo0YkpnQUQ0RC1QNF9jQWRVR2dzMlJRajhHYllzakdCT3psbXJQTEtTQng5dU8wVV9MM1BmUGo0QWEySDNMNWdiTW9QQjVXUlZMNTEtWmtnbnF6ZVJHSWhaSkN4Y2kxT21zWFpFYnA1Z1RpMHlremF1ZVN5TFQyQVVRQkRQandCbEIwNkZUSXVzTUpjVVZlZmJBSmZlb3FOVUU4bzk5RjBZOVV5Y3JESVJJTzVIQ3BfRTJPdW91UTZaajMyZWxWbFBPOHfSAeABQVVfeXFMTjNkMmpMcmNoNnJmeXlyYzBoYWFGTi1FZzVfT0stX1FBelVJcFpyTDl1RmVBbjkyeFd0RW84NkJqMWVUZ2luWjVqcGhJUWlnTm4tQXlUeV9RaTRwUEZSTFNicGx2eEhkNGp2azlEWkQ4bmd6aTNCQ0szTW1SMThyZHh6MzZPZ3ByT1lLaGlSbWJHX2dyZk9CbHA0NW50YnN3THhMdm9VY21sYm83VnlwRm9FanFMVktDcHVXMG9sUU1GMjhBYWdYaUVTLTQwT3EwN0tNcUZHdEgxWnRFQmpmQ20?oc=5&hl=en-US&gl=US&ceid=US:en
+
+3. **H-1B visas: Infosys, TCS approvals jump in FY26, but registrations plunge over 90% - The Times of India**
+- Publisher: The Times of India
+- Published: Sat, 26 Dec 2026 09:49:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQWhlTzdPdTZlY1NZcUYxaTk2V2F2d0VfcVdzUEhNdFAzRU1LaGJYVEpJTHliNEhRcVAtTXJMQVdBXzI3Rm8tajlYNDhXcmxwaEVfc05mVjJRbWhiMHhxd3dpTy02cmk4cnRxT1owVVBpZk4yaWN0OGRoaWx2X3pCOEdCY2Jra2N0ZnhlbXU2MDIzN3hWWjhKQlQ3enRlZmNoSkRkZTlxdXFtTktJMW56UDhBQTZ5bFJqaElXR0p4WGNOandvWFIwaWlBQkRNRHAxYW9MNVdfOXFlUlY0a3lfUlFvSHlPcHYxOXAxMVF2aFZ6eXY2ZFJJ?oc=5&hl=en-US&gl=US&ceid=US:en
+
+4. **Infosys, TCS H-1B Approvals Soar, But There's A Catch: Fresh Applications Have Collapsed Over 90% - NDTV Profit**
+- Publisher: NDTV Profit
+- Published: Sat, 26 Dec 2026 09:29:17 GMT
+- Article: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNm01MVYwUkhNSTF4ZWhnb2RsUjRTY1dEeWFvcmJmTWZpeE5fZ1dPMUxCRnNZZEpsZVQ3Y0tsVGxjWlY3RE53TWlRdktTR1JnMmFOVnlCV1l0STFHRTd0M2EyVEMySC1rLUtReEk5SWlEbnd3UmZ5MDNnemtlZTBkQTJwWERXODM3R2ZKdmxHcnBSSE5yTGJqRkRranZKUjV1eUZQTk14VjRKdkhTWVlwb3o1RGVhMDR1Tnp3YXBxT2Z4dFNoQU9QTC14VXprWVRT?oc=5&hl=en-US&gl=US&ceid=US:en
+
+5. **Infosys, Cognizant and TCS H-1B visa registrations plunge amid Trump’s US immigration crackdown | Hindustan Times - Hindustan Times**
+- Publisher: Hindustan Times
+- Published: Mon, 19 Oct 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZGktZFhaVTM4V2gyZEt0dTFlQU9tWi1PWG1OQWxDOHlPRFhtV1UwSk50Tm93NTgwYjFRT3c1SjdWY3dXbmRsWTdwbExEdjhhQ1BYQ0wxYVAzS3BRUTFSU0Y2Z29kZVI4RF9Vb1NyR0R2UkpBcTN6WHZRMHRlS1B1R3Rmc1hjZF8wS0xXdWNYXzhzNDFlc01XcUV3X0hhVG9mR1pla0NpZWtnYTk4TnFGbXdRYnhTa0RjVnNTQ1VOTUVYX3J4a05MTzNhOGRibHNUZmFXLUhienhnR1NjcjBNUDAtYmLSAeoBQVVfeXFMUEFzS0ZHeTN4MHE2QmNUMjRLLUtYX3V5Y2lyWU4zbm9rNGNvMnFVUWdSLUdTT0M1RVhoNklKQzRrWUQxNjVjSGZIMElMdzNnOUJwNFVqaGpZa1hhd2hnREhhN1doZ2FlNFlJeF8zVFZ2UUNSTHV6LUc2SEc1aVhiV2NjdnpTTEtTRzQ4UDVVX1NnWHlKWERxd3AwU29JaDJmajFxN1BJUDc2bnJNeV9TcDFQeGQ1QU5MU05nSV9UellCQnd3N2V1azBNdHgwYUFsMGtKeVlEeHZ0VW1hU0d5U1ZUOE81MzIyenZR?oc=5&hl=en-US&gl=US&ceid=US:en
+
+6. **Infosys, TCS, Cognizant slash H-1B registrations - The American Bazaar**
+- Publisher: The American Bazaar
+- Published: Wed, 21 Oct 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMinwFBVV95cUxOWExoNENHTC1NeE1tX0hVcGFYcl82SWl4R2F4bC1rRjlzNEtNREFodHVXTzdDUFVSdFp1QUhLR21GX3N4TnNBQ3dnVDRBQkpZQnFzMGhOWkc4R2dqOThrY2lGQ2JaRzNhUUpaVDl2WnZwcTV6RUd0V0taLXU4eGt3eTNaTmxtclhhdmZhTGtJRUtsWkFBa1J0ZTgwQUZVWjQ?oc=5
+
+7. **H-1B Squeeze Hits Indian IT Majors as Registrations Plunge - South Asian Herald**
+- Publisher: South Asian Herald
+- Published: Thu, 10 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMikgFBVV95cUxQTFdFQkpjZ3U3bjZpbHB1TUhMeXhJZ2lGVERtUkFvZlZ6S3QtUFh1SzJOMHVNQmloUEp2SldneWY2V3ZSenRfeXRtMXIxUDJHaF95b0pCMmYzOXBsQlpiOUdsVFlpaXZfTS1penRrcUt5d0M3a0c4ckJsLUJWSzZMN19fTElzSS1PZ2dGejlOczViUQ?oc=5
 
 ### Extracted information
-- Rain Effect: ಭಾರೀ ಮಳೆ, ಈ ಜಿಲ್ಲೆಗಳಲ್ಲಿ 2 ದಿನ ಶಾಲಾ -ಕಾಲೇಜುಗಳಿಗೆ ರಜೆ ಘೋಷಣೆ Asianet News Kannada
-  - Publisher: Asianet News Kannada
+- Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90% BusinessLine
+  - Publisher: BusinessLine
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQWdXX1lGSGRnTGpBRHd2Y0YzY2ZYc21lWDVXR1ZXOXcyTE96R0wxRXMzQUppd0FQRzhLV3FHR01xTXBXQWYybHkyWEJ0bXJGb2g3Tmxyc3FoMHphZlhPTDY2MU4yREZ6dS0tbm1qdEN5ZHZlUU41allPak1LNHEwRDdJSGRQNjR0M0liZU1JWnBNNkEzdnlPNU9kT3pUQ3EwaFFSbG05WU1fZXpjeFlEZHdFRDRlZ0ZRckwzdHE1T25iSDNOMGdBRm9DWkg3R3lNX2xvLWJmdjVjcXRLWmg1Z3Vwcy1wdlpfbk41cmh30gHzAUFVX3lxTE0zZy14TjhiUThOcUJDakE3ckJ0TU5jQmY3bnZRb0tTWUZzOGJCWmpQTXJibVlGX0VEM0Z1UnFpWlVfdllqcmlCSFhIYzJsa3dVeFB1dGMyaG1odUVTQ3hRZGFEek9oMlE0N2ZXTk14a0F5dlFLSVJKbm84VmdDWVNxaXVuMzU2ZHFrMHpYTThlaFZyenA5MUpPVmRXRG1uX3R6MEkzU0FQNTBHYUQtUDJoaF85YktQUWF6ZUdTdUZxSV8wblliMHNqN3ZiZlNwVWlyMy1MTTNsS3V0Y2NZMlpIY25qQUFtSktUcTFKaDl1NXg2SQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN2JXUmFnUjd5S0pOMzVmRkxBMEs3azl1dnV3alFpdlhNbkZ4c25sdGlRYTBoQlJnMjZkVmFUWlpzdzJfOXFoY3RyLW1yR2llRjVUNHl4WEZIWFdCSWV3RnduYWdyZ0pMc1VCcTN4LWRSUFBVUm1IMDlrb0tlenR2WmVjd3d4WHVDek0tdkFqMlcxRGVTZldIQ1RDVUxrY1J4d1RnSVJHSjNnOW13VTBHeHNNM3F6bVc0V0JjRkU0dzZrc2xXQVZYTmpXT2pqeFUzRk96c1ZXQTg0NUHSAeIBQVVfeXFMTWk2TW52M0lxa1E5cVd5TXN2ME5vR2Y2THhYeEEwTEZlU1RSNHV6c1FwRWlnbHp6OHBfYUdMSHNtQzNxU1VxdlJGNW9yTnJpVm5rdWl3UTZRMzJnU1BQTGptTHhLR2pKOUZac1d2eURlSUdETFdlbVh6a0tQODdzUEF4clJ5SThaejJQeFVFeGpNak9YWENqcWp0clU1bVdua3J4XzZjUHVsQjU2MmU2OWdtcTQ4cWtHdGVCcFc1UmRFYXkzN0xOVW5tN1FkNERfOHBjcFhaY0lUVHlLSzR4cXlIdw?oc=5&hl=en-US&gl=US&ceid=US:en
+- Infosys, TCS see US H-1B approvals rise, but registrations plunge after $100,000 fee The Economic Times
+  - Publisher: The Economic Times
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWkVnZFgyQW9UUXc4enkxWFo0YkpnQUQ0RC1QNF9jQWRVR2dzMlJRajhHYllzakdCT3psbXJQTEtTQng5dU8wVV9MM1BmUGo0QWEySDNMNWdiTW9QQjVXUlZMNTEtWmtnbnF6ZVJHSWhaSkN4Y2kxT21zWFpFYnA1Z1RpMHlremF1ZVN5TFQyQVVRQkRQandCbEIwNkZUSXVzTUpjVVZlZmJBSmZlb3FOVUU4bzk5RjBZOVV5Y3JESVJJTzVIQ3BfRTJPdW91UTZaajMyZWxWbFBPOHfSAeABQVVfeXFMTjNkMmpMcmNoNnJmeXlyYzBoYWFGTi1FZzVfT0stX1FBelVJcFpyTDl1RmVBbjkyeFd0RW84NkJqMWVUZ2luWjVqcGhJUWlnTm4tQXlUeV9RaTRwUEZSTFNicGx2eEhkNGp2azlEWkQ4bmd6aTNCQ0szTW1SMThyZHh6MzZPZ3ByT1lLaGlSbWJHX2dyZk9CbHA0NW50YnN3THhMdm9VY21sYm83VnlwRm9FanFMVktDcHVXMG9sUU1GMjhBYWdYaUVTLTQwT3EwN0tNcUZHdEgxWnRFQmpmQ20?oc=5&hl=en-US&gl=US&ceid=US:en
+- H-1B visas: Infosys, TCS approvals jump in FY26, but registrations plunge over 90% The Times of India
+  - Publisher: The Times of India
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQWhlTzdPdTZlY1NZcUYxaTk2V2F2d0VfcVdzUEhNdFAzRU1LaGJYVEpJTHliNEhRcVAtTXJMQVdBXzI3Rm8tajlYNDhXcmxwaEVfc05mVjJRbWhiMHhxd3dpTy02cmk4cnRxT1owVVBpZk4yaWN0OGRoaWx2X3pCOEdCY2Jra2N0ZnhlbXU2MDIzN3hWWjhKQlQ3enRlZmNoSkRkZTlxdXFtTktJMW56UDhBQTZ5bFJqaElXR0p4WGNOandvWFIwaWlBQkRNRHAxYW9MNVdfOXFlUlY0a3lfUlFvSHlPcHYxOXAxMVF2aFZ6eXY2ZFJJ?oc=5&hl=en-US&gl=US&ceid=US:en
+- Infosys, TCS H-1B Approvals Soar, But There's A Catch: Fresh Applications Have Collapsed Over 90% NDTV Profit
+  - Publisher: NDTV Profit
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNm01MVYwUkhNSTF4ZWhnb2RsUjRTY1dEeWFvcmJmTWZpeE5fZ1dPMUxCRnNZZEpsZVQ3Y0tsVGxjWlY3RE53TWlRdktTR1JnMmFOVnlCV1l0STFHRTd0M2EyVEMySC1rLUtReEk5SWlEbnd3UmZ5MDNnemtlZTBkQTJwWERXODM3R2ZKdmxHcnBSSE5yTGJqRkRranZKUjV1eUZQTk14VjRKdkhTWVlwb3o1RGVhMDR1Tnp3YXBxT2Z4dFNoQU9QTC14VXprWVRT?oc=5&hl=en-US&gl=US&ceid=US:en
+- Infosys, Cognizant and TCS H-1B visa registrations plunge amid Trump’s US immigration crackdown | Hindustan Times Hindustan Times
+  - Publisher: Hindustan Times
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZGktZFhaVTM4V2gyZEt0dTFlQU9tWi1PWG1OQWxDOHlPRFhtV1UwSk50Tm93NTgwYjFRT3c1SjdWY3dXbmRsWTdwbExEdjhhQ1BYQ0wxYVAzS3BRUTFSU0Y2Z29kZVI4RF9Vb1NyR0R2UkpBcTN6WHZRMHRlS1B1R3Rmc1hjZF8wS0xXdWNYXzhzNDFlc01XcUV3X0hhVG9mR1pla0NpZWtnYTk4TnFGbXdRYnhTa0RjVnNTQ1VOTUVYX3J4a05MTzNhOGRibHNUZmFXLUhienhnR1NjcjBNUDAtYmLSAeoBQVVfeXFMUEFzS0ZHeTN4MHE2QmNUMjRLLUtYX3V5Y2lyWU4zbm9rNGNvMnFVUWdSLUdTT0M1RVhoNklKQzRrWUQxNjVjSGZIMElMdzNnOUJwNFVqaGpZa1hhd2hnREhhN1doZ2FlNFlJeF8zVFZ2UUNSTHV6LUc2SEc1aVhiV2NjdnpTTEtTRzQ4UDVVX1NnWHlKWERxd3AwU29JaDJmajFxN1BJUDc2bnJNeV9TcDFQeGQ1QU5MU05nSV9UellCQnd3N2V1azBNdHgwYUFsMGtKeVlEeHZ0VW1hU0d5U1ZUOE81MzIyenZR?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 34 words
+**Estimated narration:** 82 words
 
-HOOK: Here's what happened: Rain Effect: ಭಾರೀ ಮಳೆ, ಈ ಜಿಲ್ಲೆಗಳಲ್ಲಿ 2 ದಿನ ಶಾಲಾ -ಕಾಲೇಜುಗಳಿಗೆ ರಜೆ ಘೋಷಣೆ - Asianet News Kannada.
+HOOK: Here's what happened: Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90% - BusinessLine.
 
 REPORTED DETAILS:
-Rain Effect: ಭಾರೀ ಮಳೆ, ಈ ಜಿಲ್ಲೆಗಳಲ್ಲಿ 2 ದಿನ ಶಾಲಾ -ಕಾಲೇಜುಗಳಿಗೆ ರಜೆ ಘೋಷಣೆ Asianet News Kannada
+Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90% BusinessLine
+Infosys, TCS see US H-1B approvals rise, but registrations plunge after $100,000 fee The Economic Times
+H-1B visas: Infosys, TCS approvals jump in FY26, but registrations plunge over 90% The Times of India
+Infosys, TCS H-1B Approvals Soar, But There's A Catch: Fresh Applications Have Collapsed Over 90% NDTV Profit
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in ಶಾಲೆ? Here are the reported details. Follow InfoRush for more.
+What happened in h-1b registrations plunge infosys tcs? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -49,80 +98,35 @@ What happened in ಶಾಲೆ? Here are the reported details. Follow InfoRush fo
 
 ---
 
-## World News: west bengal school van accident
-**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: రిషబ్ పంత్
+**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Another encounter in West Bengal, Kaliganj accident accused shot dead - The Hindu**
-- Publisher: The Hindu
-- Published: Fri, 25 Dec 2026 04:25:32 GMT
-- Article: https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFVrOHJoWExJQ1JhZnhhUmtuUzV5SHVsLTJsVGZ3X1BVZnZYMVZBZFhsanh0YWRZTzRfYnphN3RObmVDeDQ1bGZQMnhhRnZtUkNtXzF5U21kNlVRLVc5LXY5V3hZeXl0X0ViTGZJVVF0RHhpQ0JlWWFjRlVxNWxaMVdYZm4xcjE2RHZPNnE3djJfTGk5MnVNcEJsYkdtUlRJQVNnRDF0TEl4bFRLZG55ZkRnWXFEMi1iakQzOFE2OXNpbXdYbExNVHBOVDZ5VmJ6OUxySFdFVWJGUdIB4AFBVV95cUxPY3lwcTllZTNoVDR1cW9ULUFpSE5BUDNaS3ktX2hzTXM1RUduQXlEbDB0b0FzRnljVUhOSzBWczktZGZjTDJtdnZNaC1UMnJfaUNXUmo1ZWpBbUJnVVJkbFVYc1VfVU13YnBOeXFfUlNmLWtKeTdPRVRxTVdVMmg4M1EyelNWcWlwTDhRcXlSZ1pJUzJuNXZZa1RIOGloUmhmRUxtUnRDaWszVUgyVWVlRkZIckRQTmpnZlpScGhCT2xMSlVwcmRCRnd5MnJGWk8tOFZCVnRNZWdxT01jYmtRQQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-2. **Bengal school van crash: Accused killed in police firing while trying to flee custody - The Federal**
-- Publisher: The Federal
-- Published: Fri, 25 Dec 2026 06:42:37 GMT
-- Article: https://news.google.com/rss/articles/CBMirAFBVV95cUxQbF81cC1oUXdPZ0FoWmxWYXEycm5LWDI1eVpQYnF5YTVtQkk1VEdhYThCYlRST2F4WlpGNUNkSmZqUWlNVlRVN1RRQUFtek1xbjlWMzdFLWo2bkNUUDJNT2EwSFhoZkdGOHNNSUFYTlcyeWN0cDJXZzhuQ3c1aElzaWNURHoxWjJqZEtQRGprMEoya3I3VDBTR0E4RF9OeF9kSW9ENEI2THd1MUth?oc=5&hl=en-US&gl=US&ceid=US:en
-
-3. **Trucker in school van crash shot dead; 7th encounter in Bengal BJP regime - Rediff.com**
-- Publisher: Rediff.com
-- Published: Fri, 25 Dec 2026 05:54:26 GMT
-- Article: https://news.google.com/rss/articles/CBMirgFBVV95cUxPaU9EajVaVzJqSVRBZnlXeUl4SXJiNjlUVWVjMVozY0VzbEt2V2VydVljRUFPU2dmS2lLNXhCdmFnVlg3TTdiOTl4T3NfQk4tY3Z1MF9wZ3lkSTVFc0JFZFhwY3l1THRrZ3lEOE1LQ09Na1c0SjVaSjRxeVhUM0dqekhSX3NXLWdfa3I5X3EtVnhtek5BalNYeVN4Ni1YOXRJV1dRNmdNY2N6S2R0UkHSAbABQVVfeXFMT18yU0Zub2R4T19FTGpJWXdQUGRTRHlIaHNvdW9FaFZUR3pFU2tLSDJxNy1tYm9hNDRqLU5wTDR5WWNCQnhJMGdtZm9nS2JWS2dFQ2hJT1NWcFllbXJWT3JhRy1FX2FmZkFwb3B4RnB4Smh6am9GbUdHdUUzekdOLUZ0Ym94THhFRTI4b2ZTcUdpYUJ0RS0wSk4zVjJjcm00dGxWTXA2NTFCQV95YkpqcHQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-4. **West Bengal: Truck driver held in Nadia school van crash killed in police firing; Congress cries foul - Mid-Day**
-- Publisher: Mid-Day
-- Published: Fri, 25 Dec 2026 08:01:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTVh6SVEyWVVlTEUxWk9HUVM4eFVra3F1S2xWSEg2aUlTQ2V0SVJhdkFacEkzQnMzVE9ETHVsMFlxRGdWZVVtdUF4MzJqOWd2TzBYUElKSEZnMmREM3VMYnJQeU1odXFlUThKYnZUUXZKQloyaEdPSzVaREZ0OXVkLUxYWlJiU01kaTVrMHFMR3A3dmthUXJZSEdyOUxzQkxBd1Nza3ZRdjNrOGxBUU9IdV95cDRVcEpBWEt4LWJ1Zjk3S3AzS1N6TGhRX19NX0prSFJwQkNRR3g1RzR0YlE?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **Bengal school van crash: Accused truck driver killed in police firing while 'trying to flee custody' - Deccan Herald**
-- Publisher: Deccan Herald
-- Published: Fri, 25 Dec 2026 04:49:31 GMT
-- Article: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTFE5bXhwNFVzQXV6QjE5Q3pNSDdCTWs2RGFtSjNlTmNIMUwtUEx4YVFmOUtxVWk1VDNWR0FZOVJBU3hEUkJYcnZMS2RZNDZaMUI1VDRGRHlncjd6V0hKSjJGYmhSaS1rYmdCa2E1cl9BWkVDdzRGN3N3X3k1OGc5TU9VNTVNVW4xQWZ6YUZYU1pLNDdPS3d4anRKLVFOaGN4Y0ZOaHBKQnlIWEwxNmlKRFRoaGF3Y2YwdEhLT2VvVkhYcE1FdGdXRTdqODN6cjNTREt0UEtLSQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **Nadia school van accident: Accused driver killed in police firing after alleged escape bid - The Pioneer**
-- Publisher: The Pioneer
-- Published: Fri, 25 Dec 2026 04:19:47 GMT
-- Article: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVdmTWF0X3BUczVuVFFybkpRUFNCalFnanRHQTZEb3U4c2RnU0hLamt1NG5qNWd1ZFBUclBmQ0JHbVl5U1prYVVKejdnMU41a1h2ZHc3WWo3d2xsdHZLb1JyMmdJZ21WMEdZZjFWbFhhbHRzM0t5bVNfSzBDTWRHbHZjVThSdFpJYlMyUjcwZTlyT0otaVg3N01vUHMzY2gzRVZSZEk5Q2PSAbYBQVVfeXFMTTE5QzJKLVVad2RwZTdMZ01qRUIxM3d5b19tR1M5RjVzeGJXTzZJODh1YldHeU03bm9reVNNbC11UjVyWmpOWjlTa2pYWmpkZHVSdnV5NG0xSDhlWEVCN0MzQUFQaEVSVUlvYnJIcnhoSnpmNF9oU2ZQb0N4TEtZU2ZiS1BCT2Z3X0g1dGJZT21yUzAtNlNlYXF5dnN4VzAyZ1JZdkU5bHNxYmJqd1IwclFXX2Z2b2c?oc=5
-
-7. **Truck driver arrested over Bengal school van crash, shot dead in custody escape bid: Police | India News - Hindustan Times**
-- Publisher: Hindustan Times
-- Published: Fri, 25 Dec 2026 03:42:05 GMT
-- Article: https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQ2NQR056WW03Wm1QaEtjaW9kdGpZUUxNOFRhMjVOMnZMYnB4aVRuNE1wVFZ6YmpQaUVJa2tPdHhyZFRKbmZrOWFRTWlmQTZEVUg4R2RUQXhJc2pMa0JFejFDeEs2cFZwTzJ2b3NjeE1ac1liNEplcExnbzlTXzZZWGh0SGluV0xVZzV0SzVocHhLSkJ4cy1DUURWZDBWdEpVT1dDdzNaZGk5ejBoUzlDbkxRdGJ2VkNRZTVoSEtiLUhfN3R4dTVpNGxDYnpTck4tUGpXenRaZFVvWk15MXYzbUxqcGFYazkyZUY0dmh4TEFPd9IB9wFBVV95cUxNZ2Z6UVRGVU1HT21Ccmk1ejFkakNUcF83R2dyUzZmSHdrbUpKRW8wbFVObmsySy1SYmJlSlhVdW82aVhaTWFoZGlzdHVETF9WVmFlVHN2WFhic0Zva1kxeldRWk1yNTYzNTRYcldoRVBadWFEQXV3WUJ5bzJZMmJ1d2tjTWtRcmZEcmpSWUQ2RktXbXJpb2J5MnV5U0xBSEVPMVlYQW1oZENSb0IwVVlMUmVEU195dWZWVFNHNEl4Qi1KVEd5YUJEekhXUFFzdVR4VGNxVTRQdHBkMmxPc29OZndfTmJrYjlMSUs4U1g2TG5hNHlPTEJB?oc=5
+1. **Rishabh Pant purchases brand new Mercedes SUV after successful outing in IPL 2017 - myKhel**
+- Publisher: myKhel
+- Published: Thu, 03 Aug 2017 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdnFHR1kxbFpPV1pUc0Eyd0ZWd1VYbVp1RDdyS2tSR1lxU3FsTXRERjFtbWtUU05BUi1Qeml1UFN1WEVtUGl4aUR3aFloNTRSWUpqRU1ISjBXbWRGUDEtWDBSVHE4elN5SlBBLTVqSm93bzVWS3JEdlVZYjYwVDh4MVBrTXRTUjRtazVPTnBHNzRCdlZWVEF4cmRMNzZvVU5wTW4tTGg1S3YxUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- Bengal school van crash: Accused killed in police firing while trying to flee custody The Federal
-  - Publisher: The Federal
+- Rishabh Pant purchases brand new Mercedes SUV after successful outing in IPL 2017 myKhel
+  - Publisher: myKhel
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQbF81cC1oUXdPZ0FoWmxWYXEycm5LWDI1eVpQYnF5YTVtQkk1VEdhYThCYlRST2F4WlpGNUNkSmZqUWlNVlRVN1RRQUFtek1xbjlWMzdFLWo2bkNUUDJNT2EwSFhoZkdGOHNNSUFYTlcyeWN0cDJXZzhuQ3c1aElzaWNURHoxWjJqZEtQRGprMEoya3I3VDBTR0E4RF9OeF9kSW9ENEI2THd1MUth?oc=5&hl=en-US&gl=US&ceid=US:en
-- Trucker in school van crash shot dead; 7th encounter in Bengal BJP regime Rediff.com
-  - Publisher: Rediff.com
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMirgFBVV95cUxPaU9EajVaVzJqSVRBZnlXeUl4SXJiNjlUVWVjMVozY0VzbEt2V2VydVljRUFPU2dmS2lLNXhCdmFnVlg3TTdiOTl4T3NfQk4tY3Z1MF9wZ3lkSTVFc0JFZFhwY3l1THRrZ3lEOE1LQ09Na1c0SjVaSjRxeVhUM0dqekhSX3NXLWdfa3I5X3EtVnhtek5BalNYeVN4Ni1YOXRJV1dRNmdNY2N6S2R0UkHSAbABQVVfeXFMT18yU0Zub2R4T19FTGpJWXdQUGRTRHlIaHNvdW9FaFZUR3pFU2tLSDJxNy1tYm9hNDRqLU5wTDR5WWNCQnhJMGdtZm9nS2JWS2dFQ2hJT1NWcFllbXJWT3JhRy1FX2FmZkFwb3B4RnB4Smh6am9GbUdHdUUzekdOLUZ0Ym94THhFRTI4b2ZTcUdpYUJ0RS0wSk4zVjJjcm00dGxWTXA2NTFCQV95YkpqcHQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- West Bengal: Truck driver held in Nadia school van crash killed in police firing; Congress cries foul Mid-Day
-  - Publisher: Mid-Day
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTVh6SVEyWVVlTEUxWk9HUVM4eFVra3F1S2xWSEg2aUlTQ2V0SVJhdkFacEkzQnMzVE9ETHVsMFlxRGdWZVVtdUF4MzJqOWd2TzBYUElKSEZnMmREM3VMYnJQeU1odXFlUThKYnZUUXZKQloyaEdPSzVaREZ0OXVkLUxYWlJiU01kaTVrMHFMR3A3dmthUXJZSEdyOUxzQkxBd1Nza3ZRdjNrOGxBUU9IdV95cDRVcEpBWEt4LWJ1Zjk3S3AzS1N6TGhRX19NX0prSFJwQkNRR3g1RzR0YlE?oc=5&hl=en-US&gl=US&ceid=US:en
-- Bengal school van crash: Accused truck driver killed in police firing while 'trying to flee custody' Deccan Herald
-  - Publisher: Deccan Herald
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTFE5bXhwNFVzQXV6QjE5Q3pNSDdCTWs2RGFtSjNlTmNIMUwtUEx4YVFmOUtxVWk1VDNWR0FZOVJBU3hEUkJYcnZMS2RZNDZaMUI1VDRGRHlncjd6V0hKSjJGYmhSaS1rYmdCa2E1cl9BWkVDdzRGN3N3X3k1OGc5TU9VNTVNVW4xQWZ6YUZYU1pLNDdPS3d4anRKLVFOaGN4Y0ZOaHBKQnlIWEwxNmlKRFRoaGF3Y2YwdEhLT2VvVkhYcE1FdGdXRTdqODN6cjNTREt0UEtLSQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdnFHR1kxbFpPV1pUc0Eyd0ZWd1VYbVp1RDdyS2tSR1lxU3FsTXRERjFtbWtUU05BUi1Qeml1UFN1WEVtUGl4aUR3aFloNTRSWUpqRU1ISjBXbWRGUDEtWDBSVHE4elN5SlBBLTVqSm93bzVWS3JEdlVZYjYwVDh4MVBrTXRTUjRtazVPTnBHNzRCdlZWVEF4cmRMNzZvVU5wTW4tTGg1S3YxUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 82 words
+**Estimated narration:** 32 words
 
-HOOK: Here's what happened: Another encounter in West Bengal, Kaliganj accident accused shot dead - The Hindu.
+HOOK: Here's what happened: Rishabh Pant purchases brand new Mercedes SUV after successful outing in IPL 2017 - myKhel.
 
 REPORTED DETAILS:
-Bengal school van crash: Accused killed in police firing while trying to flee custody The Federal
-Trucker in school van crash shot dead; 7th encounter in Bengal BJP regime Rediff.com
-West Bengal: Truck driver held in Nadia school van crash killed in police firing; Congress cries foul Mid-Day
-Bengal school van crash: Accused truck driver killed in police firing while 'trying to flee custody' Deccan Herald
+Rishabh Pant purchases brand new Mercedes SUV after successful outing in IPL 2017 myKhel
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in west bengal school van accident? Here are the reported details. Follow InfoRush for more.
+What happened in రిషబ్ పంత్? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -142,7 +146,7 @@ What happened in west bengal school van accident? Here are the reported details.
 
 ## Run summary
 - Drafts created: 2
-- Topics found: 40
+- Topics found: 39
 - Topics attempted: 2
 - Topics skipped: 0
 
