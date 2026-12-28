@@ -1,68 +1,77 @@
 # InfoRush Content Drafts
-Generated: 2026-12-27 10:35:45 UTC
+Generated: 2026-12-28 12:01:58 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## Science & Discoveries: space exploration technologies corp
-**Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
+## World News: ఆంధ్రప్రదేశ్ ప్రభుత్వం
+**Status:** SINGLE-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters**
-- Publisher: Reuters
-- Published: Sun, 27 Dec 2026 02:29:10 GMT
-- Article: https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Video : Vijayendra Prasad’s Sincere Appeal to AP Government | ఏపీ ప్రభుత్వానికి విజ్ఞప్తి! - Telugu360**
+- Publisher: Telugu360
+- Published: Tue, 15 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMitgJBVV95cUxQMUFBdG5NYTR6UjFPbmMxUVRrVm1OZXhaTzY1ck9vSHBDTGRkMnhnQUZjbVI5UVlqaTJ5TkV2eDB5MlV3OU9QUF9IbTY4UW1XR3FsaEpJQTVQS0prME1aZGg0RUFxLUpmTFRGY3pJZm1SUExkVlBVOW9RWGlnRnpFOWZnWnhIY3JTQl9zVHNLSXJlSEEyVVlta2RkT2pCU2NQRGJRRk9lZG55bFc1c2pKaDE3ZFlBLTNaT2Y4cTZWcENKVl9BS3duS0FWZERNY1dLZWZ5aXhsTjh1LVhJVzZBekFYWXY4UzkxdW5MZzU0MVdIU1VtQ3hPYW4waFNWZ21XZy1CUzMzR3BwUHlsQ3FPNkRyYlpIMkk0QVg4S2hCcmwwTXg4MU56MmgyZlBRNFhkTG5mQVhR?oc=5
 
-2. **SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off? Key challenges and potential payoffs - Livemint**
-- Publisher: Livemint
-- Published: Sun, 27 Dec 2026 03:50:47 GMT
-- Article: https://news.google.com/rss/articles/CBMigAJBVV95cUxPckVkTWRLdHBBLVdmUWNNOFpJUHUyNEhsU05NVWp1b3ZUYTgzU0dVRjVPRGRPT0tjalc3NXpON1d2ZzQ2NE80bTlEeDhSLWxHdEVFWFBtMnhWTEE4UzBBS2Z2T3RMQnQ0RE5XWFN1NmxzT1BIQ0lsM1FXbWE0bDhQWU5vQmtTZEhBYi1sVFNTT0VLVS1Ydm1UMTZYeFhJVUdfY3psSVFZWUluMGFFQXlLSXhnUkF4RlJnYms5Z0o0NXdtMHVtRUVRdGtZbC1peU15cXptQUtseDFsZDBGRFMyOU10TE44RVFKNU1IZ1Zucnl3aXllV0pDNFR0NWlnRkJm0gGGAkFVX3lxTFBUOTA5U1lDeU1fUnBQV3VuUWdGelVtVUhvM29tSTd2MEd6TEQ3UmR4Tkt4b0pWM18yTzNRLU94QUttSmx0X1lLLU1tRkt5MjJZanpCWUsxZnptWks0ZXlnRWxCdVR4WUI0ckJPMmxQazFOMHI2cjdmalF1aVkySVd5UHZkaS1DWkpTUU1RYTktaDBvR1RzTkhwZ0thRjJhQzJRRk8zdU9TRDJid3VlOVE1LV9oWkNpUXhiQ2RIWGNxNjBZVnI2Q01xY044X25BVTdHUEgxcGNJVmFiamdDNzhRRTVocm1zNFpYcm5lUGkzWkY5SXVqNXVoM3RMVXdrYWktb2VwZEE?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Video : Ali Thanks the Andhra Pradesh Government at Nandi Awards | ఏపీ ప్రభుత్వానికి అలీ థాంక్స్! - Telugu360**
+- Publisher: Telugu360
+- Published: Tue, 15 Dec 2026 12:10:29 GMT
+- Article: https://news.google.com/rss/articles/CBMivgJBVV95cUxQQTh4ZVJ6eExLeFZnMFhhNFRzNFZNOFBMMmJWeEZfOU14WmRQZzF6N1Q4RmZJOGtiRXFzaFU3MUpQalNlVlF1WlV5d2RkUVdDZy1yLURXNlZuVWtibWVqOXZCNnNlRHpZVzZOTXBFdjJaeFFGeWpWNXEzNExTQjVQVy1MUnNQRG5nTTlHcU5BWVFkRVVCSXR4OU5wSkZwdy1jZmpNZ0FSVEZYYm9ndnAyRTV1eXRzUzloc1ZhUkFzVlg0V3d1OE9PQUJ5ZXl5LUNDMHozdkpSMHFCcGdyU2dZNzMtV2o0YWt0WGFwY082bGlJekNicV9tTldqMjBuMDFoUGE4WnllSV83MUpvS0I2TFc5S0d1OGN6el9CMlF1bS02cHNickEwekxTd1d3eDZkRnpEZEEyQjNrenBMekE?oc=5
 
-3. **Elon Musk's SpaceX sued by mother of 24-year-old employee who died by suicide: He allegedly worked 80-hou - The Times of India**
-- Publisher: The Times of India
-- Published: Thu, 24 Dec 2026 06:10:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi1gJBVV95cUxOM0xVZk1RdnJYVUw1cHJwaUF5alhTNEMtcXM1UkdtQTQ1UDY5YmcwMms0Y25vSVhxcElKYkZ5VDFLSi1fRkRudGRwc1FvRVZUQVlSWnFmb0ExUTVyOXd5cnd1TzhlM3J4RlNDTmhGeEhwaHl6b1o5WWpzamFzYlB0NmxlNVJxbE5fNWFtZ1VuSjZvbURmTU9jTWNTVXlQSHFuMTdPN01ZZVpSS1RRWkRLNHdSVEl5YnR5aGlEVUFIdVRPQl9SSUZwVnNfZ09GMGkyRkZiMWx0R1EweXEzYTNtal9XZGsyaXhVVUxNRFZNNkJWVklISlBOR1dYWW1LMF9iZF90LV9WNmJxZkNNUmFOMUlRSFFrLXhhTldHbndXbHFfWTBrQUxrc09WMFBjTjkxS05LODhwaU4yNFM1Z3J3aTBjZzdLQ21NRHNVU1dvRmpJeXdFNXfSAdsCQVVfeXFMUFV1OENENDJoYWxVR21fS2I5N09xczBfd3VDT0dyMHhMY2ZTLVdNcUNqTTNJSXBlU040SjBvcFdfUDlWSUYzNWRzMndWTUNmZUt3empyVnVxdFBmTzVtemNJUk4yb3Q5T1VEVDI5WWlVSHVTV1pyMlpHXy10VXdPT21sNktLeGZSZmxHc2NOdGp5MXQzcGJPQkNOOGRvNUpRdlhIT3hCeHZmdlNUZlZOakt1QWNxQnEwVzN5S3FGeXB3Z0tnMFZCdW9fWHduaENabXNKemNIalBHTjJUS1o0TzllZzJVdElJdW5MRlcyZm5pa04zOWE5Ymx2ZnNpQXNaRDhNOW0wcUl4SFg2MF9qNE42ZUxORmpxTi1ueXEzNmRWTU03ZGR6UXVUbzV1MHdyOFJFeFlQRGdBTWd5bldzVWZDaUJ1WUlCUVdYTlhCZUZiVE1nUHI4LS1IbVU?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **Video : BJP Seniors Angry Over Saina Nehwal Post | సైనాకు పదవి, సీనియర్లు గుస్సా.. బీజేపీలో అసలేం జరుగుతోంది - Telugu360**
+- Publisher: Telugu360
+- Published: Tue, 15 Dec 2026 09:13:57 GMT
+- Article: https://news.google.com/rss/articles/CBMiwgJBVV95cUxNdVZSUkZfWkI1RWpZRk5DZTdYU0NtMldUY0lLWFh3cl9xeE5za2g5WGxBTHlLcTVDekdnRDhrVE5yTW52YUs4cHhDUW9CZjIybGhheTFWa2FTMzZER0VFX3lqbG16YzBjLThZQjVhblYwSkF2aFZRTlhZMzN5UUQ2aURLekJuTUtzcTZvZFR1bmlwdTFtajJyVUJzenZEYkU1d0U0QXc0ZlZlbGhyaUJ2dnFLLTZ0aERfLXNDZlF3Slh1VXlYYnpoang4c2tjazJoVGM4QXl5TVZablZiMDZlQ0pST1JxTEVXWWRabEJUUWFabHZWZWIwanJmZTVWaXZkejE2Nm0ybDRIZ1RtYUFBcmxnZm41aGNOekVneEQ4TFlsM1dQSHRCMXJDTUtEZWNxa0p3OVpWbVZZYlIyajcwZlZR?oc=5&hl=en-US&gl=US&ceid=US:en
 
-4. **SpaceX Shares For Kids: Elon Musk Promises Second Transfer For Children Who Missed Out - Asianet Newsable**
-- Publisher: Asianet Newsable
-- Published: Sun, 27 Dec 2026 07:30:09 GMT
-- Article: https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX1pCdlo2cFpzcGJ4SWIxc0RiMWdVemhhWmJDM0s3dDc4Smx3SWRfMW1nXzR2UTB2TnpDelk0cG02RUNKX0N3MmVPaFNIRzZXWG5idzNELUQ0UXRJOENpcnBCclhfbkdHdGtzYTdEZXUybW14d2QtTnlmcnBSUEY0WWxELWRxT3lvNzRaSm1GYmowUU9YSlNYSktSb0pSTzVRZmhSRlZCb2pIbmt2Vk9kcExiTXZ4eWMySDE3WGV5bk5hUVF4Nk9ETUxKZm9ORVlfS3g2QVpaSFFwN2dEVzJr0gHkAUFVX3lxTFBobXAtNVJqakJGWGtpTTBJcGNiSndyLWxPQTBUeDNFSnpUT3Y4OFZZM3NpbjdOMk1lelVuOUtPcDVDOEZoY0FuMF85MWhBcGhLdmgyVDg0alpjQTZULUs1OXpoMEk0ZmpOZGtFRFRQMjUyVEVvS0gwdVlYdUtkdHFJSkZScG9SUVdUMEd4RUo0b1l0TGhQWGlHaEtJQzNpUERLOXZjbHBTTzlHX0ZJdkJlN2E5NnlueF9RWUJXSzhjVlppM25FUGtQSmhUbXhOUndiOEdBUVlSNnBrRnR0ZkQtbno5Yw?oc=5&hl=en-US&gl=US&ceid=US:en
+4. **Video : Botsa Satyanarayana Demands Dissolution of AP Coalition Government |కూటమి ప్రభుత్వాన్ని రద్దు చేయాలి - Telugu360**
+- Publisher: Telugu360
+- Published: Sat, 21 Nov 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmNMblNEa2hzcG85aVhybnYwUlgxVENtZTFIV0FTYmJJNVlFeWZSRTNpcWRHSnpvWnF6bUd4Wm11dkpMSnhXZGJ6YUNoUjdkMExYVUNMbDJQblFiaFJDclg1VjRFRFE4UVBCUl9KODZVaFZibkpuSEgtd1BUVlZodm9DQWU1Mk5OMEtDdXQzV2lpQkl6UkdsVWRGSnVXVjc5?oc=5&hl=en-US&gl=US&ceid=US:en
+
+5. **Video : AP Government Approves 34% BC Reservation | బీసీలకు 34% రిజర్వేషన్‌ | కూటమి ప్రభుత్వం కీలక నిర్ణయం - Telugu360**
+- Publisher: Telugu360
+- Published: Thu, 08 Oct 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMifkFVX3lxTE9YZFFVYW4wYXZjbUk1X3d3ZnZST0VIOFNOZFlpMmszb1kySTFJcV9nTnp2MExLWkJXRDlXRXRIdHJWVWhqdHFmOHBBSWxpZE54RDNFVy0yZTlqTUV3d25HX2pUamxEcnhKYngzTm9FRVpockE2ZTN1aGdVQkZ0Zw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- Musk says SpaceX will transfer two shares to claimed US child accounts Reuters
-  - Publisher: Reuters
+- Video : Vijayendra Prasad’s Sincere Appeal to AP Government | ఏపీ ప్రభుత్వానికి విజ్ఞప్తి!
+  - Publisher: Telugu360
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5&hl=en-US&gl=US&ceid=US:en
-- SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off?
-  - Publisher: Livemint
+  - Link: https://news.google.com/rss/articles/CBMitgJBVV95cUxQMUFBdG5NYTR6UjFPbmMxUVRrVm1OZXhaTzY1ck9vSHBDTGRkMnhnQUZjbVI5UVlqaTJ5TkV2eDB5MlV3OU9QUF9IbTY4UW1XR3FsaEpJQTVQS0prME1aZGg0RUFxLUpmTFRGY3pJZm1SUExkVlBVOW9RWGlnRnpFOWZnWnhIY3JTQl9zVHNLSXJlSEEyVVlta2RkT2pCU2NQRGJRRk9lZG55bFc1c2pKaDE3ZFlBLTNaT2Y4cTZWcENKVl9BS3duS0FWZERNY1dLZWZ5aXhsTjh1LVhJVzZBekFYWXY4UzkxdW5MZzU0MVdIU1VtQ3hPYW4waFNWZ21XZy1CUzMzR3BwUHlsQ3FPNkRyYlpIMkk0QVg4S2hCcmwwTXg4MU56MmgyZlBRNFhkTG5mQVhR?oc=5
+- Video : Ali Thanks the Andhra Pradesh Government at Nandi Awards | ఏపీ ప్రభుత్వానికి అలీ థాంక్స్!
+  - Publisher: Telugu360
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxPckVkTWRLdHBBLVdmUWNNOFpJUHUyNEhsU05NVWp1b3ZUYTgzU0dVRjVPRGRPT0tjalc3NXpON1d2ZzQ2NE80bTlEeDhSLWxHdEVFWFBtMnhWTEE4UzBBS2Z2T3RMQnQ0RE5XWFN1NmxzT1BIQ0lsM1FXbWE0bDhQWU5vQmtTZEhBYi1sVFNTT0VLVS1Ydm1UMTZYeFhJVUdfY3psSVFZWUluMGFFQXlLSXhnUkF4RlJnYms5Z0o0NXdtMHVtRUVRdGtZbC1peU15cXptQUtseDFsZDBGRFMyOU10TE44RVFKNU1IZ1Zucnl3aXllV0pDNFR0NWlnRkJm0gGGAkFVX3lxTFBUOTA5U1lDeU1fUnBQV3VuUWdGelVtVUhvM29tSTd2MEd6TEQ3UmR4Tkt4b0pWM18yTzNRLU94QUttSmx0X1lLLU1tRkt5MjJZanpCWUsxZnptWks0ZXlnRWxCdVR4WUI0ckJPMmxQazFOMHI2cjdmalF1aVkySVd5UHZkaS1DWkpTUU1RYTktaDBvR1RzTkhwZ0thRjJhQzJRRk8zdU9TRDJid3VlOVE1LV9oWkNpUXhiQ2RIWGNxNjBZVnI2Q01xY044X25BVTdHUEgxcGNJVmFiamdDNzhRRTVocm1zNFpYcm5lUGkzWkY5SXVqNXVoM3RMVXdrYWktb2VwZEE?oc=5&hl=en-US&gl=US&ceid=US:en
-- Elon Musk's SpaceX sued by mother of 24-year-old employee who died by suicide: He allegedly worked 80-hou The Times of India
-  - Publisher: The Times of India
+  - Link: https://news.google.com/rss/articles/CBMivgJBVV95cUxQQTh4ZVJ6eExLeFZnMFhhNFRzNFZNOFBMMmJWeEZfOU14WmRQZzF6N1Q4RmZJOGtiRXFzaFU3MUpQalNlVlF1WlV5d2RkUVdDZy1yLURXNlZuVWtibWVqOXZCNnNlRHpZVzZOTXBFdjJaeFFGeWpWNXEzNExTQjVQVy1MUnNQRG5nTTlHcU5BWVFkRVVCSXR4OU5wSkZwdy1jZmpNZ0FSVEZYYm9ndnAyRTV1eXRzUzloc1ZhUkFzVlg0V3d1OE9PQUJ5ZXl5LUNDMHozdkpSMHFCcGdyU2dZNzMtV2o0YWt0WGFwY082bGlJekNicV9tTldqMjBuMDFoUGE4WnllSV83MUpvS0I2TFc5S0d1OGN6el9CMlF1bS02cHNickEwekxTd1d3eDZkRnpEZEEyQjNrenBMekE?oc=5
+- Video : BJP Seniors Angry Over Saina Nehwal Post | సైనాకు పదవి, సీనియర్లు గుస్సా..
+  - Publisher: Telugu360
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi1gJBVV95cUxOM0xVZk1RdnJYVUw1cHJwaUF5alhTNEMtcXM1UkdtQTQ1UDY5YmcwMms0Y25vSVhxcElKYkZ5VDFLSi1fRkRudGRwc1FvRVZUQVlSWnFmb0ExUTVyOXd5cnd1TzhlM3J4RlNDTmhGeEhwaHl6b1o5WWpzamFzYlB0NmxlNVJxbE5fNWFtZ1VuSjZvbURmTU9jTWNTVXlQSHFuMTdPN01ZZVpSS1RRWkRLNHdSVEl5YnR5aGlEVUFIdVRPQl9SSUZwVnNfZ09GMGkyRkZiMWx0R1EweXEzYTNtal9XZGsyaXhVVUxNRFZNNkJWVklISlBOR1dYWW1LMF9iZF90LV9WNmJxZkNNUmFOMUlRSFFrLXhhTldHbndXbHFfWTBrQUxrc09WMFBjTjkxS05LODhwaU4yNFM1Z3J3aTBjZzdLQ21NRHNVU1dvRmpJeXdFNXfSAdsCQVVfeXFMUFV1OENENDJoYWxVR21fS2I5N09xczBfd3VDT0dyMHhMY2ZTLVdNcUNqTTNJSXBlU040SjBvcFdfUDlWSUYzNWRzMndWTUNmZUt3empyVnVxdFBmTzVtemNJUk4yb3Q5T1VEVDI5WWlVSHVTV1pyMlpHXy10VXdPT21sNktLeGZSZmxHc2NOdGp5MXQzcGJPQkNOOGRvNUpRdlhIT3hCeHZmdlNUZlZOakt1QWNxQnEwVzN5S3FGeXB3Z0tnMFZCdW9fWHduaENabXNKemNIalBHTjJUS1o0TzllZzJVdElJdW5MRlcyZm5pa04zOWE5Ymx2ZnNpQXNaRDhNOW0wcUl4SFg2MF9qNE42ZUxORmpxTi1ueXEzNmRWTU03ZGR6UXVUbzV1MHdyOFJFeFlQRGdBTWd5bldzVWZDaUJ1WUlCUVdYTlhCZUZiVE1nUHI4LS1IbVU?oc=5&hl=en-US&gl=US&ceid=US:en
-- SpaceX Shares For Kids: Elon Musk Promises Second Transfer For Children Who Missed Out Asianet Newsable
-  - Publisher: Asianet Newsable
+  - Link: https://news.google.com/rss/articles/CBMiwgJBVV95cUxNdVZSUkZfWkI1RWpZRk5DZTdYU0NtMldUY0lLWFh3cl9xeE5za2g5WGxBTHlLcTVDekdnRDhrVE5yTW52YUs4cHhDUW9CZjIybGhheTFWa2FTMzZER0VFX3lqbG16YzBjLThZQjVhblYwSkF2aFZRTlhZMzN5UUQ2aURLekJuTUtzcTZvZFR1bmlwdTFtajJyVUJzenZEYkU1d0U0QXc0ZlZlbGhyaUJ2dnFLLTZ0aERfLXNDZlF3Slh1VXlYYnpoang4c2tjazJoVGM4QXl5TVZablZiMDZlQ0pST1JxTEVXWWRabEJUUWFabHZWZWIwanJmZTVWaXZkejE2Nm0ybDRIZ1RtYUFBcmxnZm41aGNOekVneEQ4TFlsM1dQSHRCMXJDTUtEZWNxa0p3OVpWbVZZYlIyajcwZlZR?oc=5&hl=en-US&gl=US&ceid=US:en
+- Video : Botsa Satyanarayana Demands Dissolution of AP Coalition Government |కూటమి ప్రభుత్వాన్ని రద్దు చేయాలి Telugu360
+  - Publisher: Telugu360
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX1pCdlo2cFpzcGJ4SWIxc0RiMWdVemhhWmJDM0s3dDc4Smx3SWRfMW1nXzR2UTB2TnpDelk0cG02RUNKX0N3MmVPaFNIRzZXWG5idzNELUQ0UXRJOENpcnBCclhfbkdHdGtzYTdEZXUybW14d2QtTnlmcnBSUEY0WWxELWRxT3lvNzRaSm1GYmowUU9YSlNYSktSb0pSTzVRZmhSRlZCb2pIbmt2Vk9kcExiTXZ4eWMySDE3WGV5bk5hUVF4Nk9ETUxKZm9ORVlfS3g2QVpaSFFwN2dEVzJr0gHkAUFVX3lxTFBobXAtNVJqakJGWGtpTTBJcGNiSndyLWxPQTBUeDNFSnpUT3Y4OFZZM3NpbjdOMk1lelVuOUtPcDVDOEZoY0FuMF85MWhBcGhLdmgyVDg0alpjQTZULUs1OXpoMEk0ZmpOZGtFRFRQMjUyVEVvS0gwdVlYdUtkdHFJSkZScG9SUVdUMEd4RUo0b1l0TGhQWGlHaEtJQzNpUERLOXZjbHBTTzlHX0ZJdkJlN2E5NnlueF9RWUJXSzhjVlppM25FUGtQSmhUbXhOUndiOEdBUVlSNnBrRnR0ZkQtbno5Yw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmNMblNEa2hzcG85aVhybnYwUlgxVENtZTFIV0FTYmJJNVlFeWZSRTNpcWRHSnpvWnF6bUd4Wm11dkpMSnhXZGJ6YUNoUjdkMExYVUNMbDJQblFiaFJDclg1VjRFRFE4UVBCUl9KODZVaFZibkpuSEgtd1BUVlZodm9DQWU1Mk5OMEtDdXQzV2lpQkl6UkdsVWRGSnVXVjc5?oc=5&hl=en-US&gl=US&ceid=US:en
+- Video : AP Government Approves 34% BC Reservation | బీసీలకు 34% రిజర్వేషన్‌ | కూటమి ప్రభుత్వం కీలక నిర్ణయం Telugu360
+  - Publisher: Telugu360
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE9YZFFVYW4wYXZjbUk1X3d3ZnZST0VIOFNOZFlpMmszb1kySTFJcV9nTnp2MExLWkJXRDlXRXRIdHJWVWhqdHFmOHBBSWxpZE54RDNFVy0yZTlqTUV3d25HX2pUamxEcnhKYngzTm9FRVpockE2ZTN1aGdVQkZ0Zw?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 82 words
+**Estimated narration:** 76 words
 
-HOOK: Here's what happened: Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters.
+HOOK: Here's what happened: Video : Vijayendra Prasad’s Sincere Appeal to AP Government | ఏపీ ప్రభుత్వానికి విజ్ఞప్తి! - Telugu360.
 
 REPORTED DETAILS:
-Musk says SpaceX will transfer two shares to claimed US child accounts Reuters
-SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off?
-Elon Musk's SpaceX sued by mother of 24-year-old employee who died by suicide: He allegedly worked 80-hou The Times of India
-SpaceX Shares For Kids: Elon Musk Promises Second Transfer For Children Who Missed Out Asianet Newsable
+Video : Vijayendra Prasad’s Sincere Appeal to AP Government | ఏపీ ప్రభుత్వానికి విజ్ఞప్తి!
+Video : Ali Thanks the Andhra Pradesh Government at Nandi Awards | ఏపీ ప్రభుత్వానికి అలీ థాంక్స్!
+Video : BJP Seniors Angry Over Saina Nehwal Post | సైనాకు పదవి, సీనియర్లు గుస్సా..
+Video : Botsa Satyanarayana Demands Dissolution of AP Coalition Government |కూటమి ప్రభుత్వాన్ని రద్దు చేయాలి Telugu360
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in space exploration technologies corp? Here are the reported details. Follow InfoRush for more.
+What happened in ఆంధ్రప్రదేశ్ ప్రభుత్వం? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -79,89 +88,45 @@ What happened in space exploration technologies corp? Here are the reported deta
 
 ---
 
-## World News: nikin jose
+## World News: यातायात
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **From India 'A' to the wilderness and back: Nikin Jose's second wind - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Sun, 27 Dec 2026 07:22:55 GMT
-- Article: https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmRKMzdpY2I3ZjBTNEFFZWdfZlBjWnpuU1V5TTAzWkwwbU9NaGlubjdNU05nUFJZcXNmalNvMkllVHpleG56TVBINkNCeFMtTEtEUjZHR1pab3hfSmN6aFNydTgyWGdsM2M4Y0lqVTA0UVd4MC1mVGgxN183SWRDSjlCLUhGeDkxZjJlMmw5Z21EaEZwME53NjF6S1owZ3BPdWJjSmJnWDQ4U2kw?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **BMC balm for WEH traffic headache - Mumbai Mirror**
+- Publisher: Mumbai Mirror
+- Published: Mon, 07 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMigwFBVV95cUxNWjR6bFItSDd3WkpRQXNoa2xCNExyQVVZeldiNDN5cy14azVmdTJWaXlweWhYUEtFRC1rOF9MY2xnZzJuZmVrV09RWmxBdWRLb2xtekdqM3UwU1BiaTJyQmZ5SDVlOWt3Mzh5eVNjMVItV24zaW9wWjFob1ZueGRmQUNsUQ?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Nikin Jose’s second coming powers Karnataka’s Hazare campaign - Deccan Herald**
-- Publisher: Deccan Herald
-- Published: Fri, 25 Dec 2026 19:12:27 GMT
-- Article: https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3VGZS1SR3J1bnR3OHdfUWE2bDZmYnJCRVRhUFFRT2ZGazVSUzVid05TazhhTWJ4QVVPNThTRmlIVFowX2ZUSlZsMTNoZGpCRmxiNjUtZkI2QnlEOVVJQ2E1YnpidmZjN2gzNkVCOEF1Qm42NlRrQlJfVV9ESTBRRkU0V2p3blJNUW96VWZGZ1pZNHJoWjRNUWxxbnNjZkdCRVdHcVRkaU5VQjVIZVJxRQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-3. **Cricket is slowly turning into a sixes game: Nikin Jose reinventing on and off the field - The Hindu**
-- Publisher: The Hindu
-- Published: Tue, 22 Dec 2026 13:22:26 GMT
-- Article: https://news.google.com/rss/articles/CBMiygFBVV95cUxOaG81QzV0VlRBZ3VrUTIwX1BxeklQd2dNSHBIWHZpRVNmZUN2cWVOek1XRW0tVmxlV1ZZOFl2WVZ3V3NhQWxNM0FpTW5hOF9HVHBVVTBXOGJoRndqWnhMNWlDeVNmcnVsdDlUWDdIU0lQLVdnbUkwOTc3aG9uYmhLQUllOUVtMHpULWVnSnMtVlRxWi04aW9VREJJM1NsSFpFeG10Tzc1Z0dBRjFiMzM5SkVPSGF0aUNRWmxRdDJQU21GV01yXzd5MWVR0gHQAUFVX3lxTE44WlpLMnFBbGdsTzFqaE5wMld2aXV1VVdfd0NsNzhUb1FjM3BEUjRzbmVJVzBwVmV5OEs2WmRvcm5PR0ZtWGluckE1TFd6Q0hZaU9KVGR0d0Q5eWRKOWFlWnN0c2xoUUg2SklFeWtWZl9ucHJxb3E1UzBYXzlpSEFpaUtSTUhTZGR1eDRuYzlaZGFFR0NORVpkNDRMMUxhV3FBYXgxY1NQWUpvQlUwLUZUVHAxN0lCdGVXSWFaRzVoS0R6emw1S2xJa3lWMEFtcDI?oc=5&hl=en-US&gl=US&ceid=US:en
-
-4. **Nikin Jose's All-Round Show Powers Karnataka To Victory; Sameer Rizvi Hits Record 17 Sixes - Rediff.com**
-- Publisher: Rediff.com
-- Published: Thu, 24 Dec 2026 12:50:30 GMT
-- Article: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQb1NmenpzZXNpZWJ0Smhpejh0WlMwcEx4TGMxRm9sMjlNRGJCcmdJdHh3dTRJQTZ4S3BlaDZTcGRGZmZTUi1wcGlSOW5DU2xGeENRSXFGWERrUGlWWkEtZHVRMWg5czM1aU5vTVlaTFhYTGZyLWVfZ1hjYlFpRENZempBTGJmWm1yX0dvUnp1RmhzQ3J6RmRxQmYxeWF2cHBaejRnWURNYVZISHA1OUU0ZWdEN0xXVnRBQ0g3cWZtamRUeUZNNU13SkF5ZnVQQ0llSk91TUMwUzN1Rl8ybThiZDBHRUh2NlUzU21pMkwwaXbSAfMBQVVfeXFMTW41UmF3SVJOYl9sTkdMU1N2T3JrRkN0QVp5WVp4TTdpdU85NVFoWHVoZk95UmhjVmdzbUF4ZmRQUnRyNlg5aWxwbFowSERSRUl5Y3pjZmxWZTJPeU5oYnVFb3dac3g2RTJJQzJRS3NkSGJxWTRKTEYtT011R3owYzQ2dXBEZU1EY2lEUGt4TVlMMGd0NnhZY3ZUZTZwZ1Q5U0xzVzBVUzJCdW42VUpFeWhxY1RqY3ZsMEtWSHJpclBmcDJrUUp4dXpOa2ZZUTJ6cFM2bjhMQU5kOUtxQzlkS0pXWTBLUDROSFVZdVgtRWI4cm9j?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **Nikin Jose’s fitness reset fuels Karnataka’s Vijay Hazare Trophy charge - Sportstar**
-- Publisher: Sportstar
-- Published: Tue, 22 Dec 2026 15:23:39 GMT
-- Article: https://news.google.com/rss/articles/CBMi_wFBVV95cUxPT0NBTlJpb0tiQVlEYVNjUnF0Tzh6emtiTTQtd2pkV3hicWZwYjNCT00zQl9GaFVsYmU2YXBwUWQ5UjhiM25iUTAtR0xsV2ZuUjFoWDlhd2V2YlpZZ3BwOTRZeXoxdXdVcHlsc2tVQnkyWnRmaThMcXVjbDJkVk5aTDRwUUZjdHp4MXNaNzZLdmtxMTVVYmRkWWxUOXN6bkpjZEhkTGhlVlJVMW0wYWdfNTBpUVRCMktJc2ZJbWZxZzR5akZnQXZzZUlTZDExb25KdVZtc1dmeVU4UjdCYjVoQWhqQ3lGQ21LOUxZa3pqWmhOUTVadGxYUWMzMHMtQmPSAYYCQVVfeXFMTnZHUTJ0V3YzOXdydDNwNDVYdGJNYW9qdjBZS1NoRVBpblpjb1M1WUpuYUNaUHcwaFpSNjVfUjRuaE1mSzFPQmxwTjFOQ2lnbWRQY1VWajZPNWhyNXFYMmdyTU5DZWFMN3hLZUpFSWhaQ2tjWFJJZHZ3X18ydVJsQ1NOclg3VFJKYjJIN3IyVC1ZcTkxcmhwT2xCb3NYdkR5Nnhrck53OTdDMFJ2VEYyTE95TVhuV1BnNG9PcTlLMzVIOWFUTVJ0NFhzWlp2VnBNSkdRanc5dDdDRHFJblhBX200SnBIdDZlcGh5aHhQYWtIZDVvRFpsaDVxVGE1bDFqVXZaMmFrQQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **Vijay Hazare Trophy 2026/27: Another day, another Nikin Jose century as Karnataka steamrolls Kerala - Sportstar**
-- Publisher: Sportstar
-- Published: Mon, 21 Dec 2026 14:36:19 GMT
-- Article: https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQVBuTFVSZmxvVDhjSTNLTEloQ044THlxUWRxa2NUMld5bm02aEJtWjFUai1nR1E4SDZzeGJSQWxFNUF0RTY1b1ppQkFjR21MSkxRTnBFUkY0bk44ZVlucEpvZ2lwSmFaVDd1ekF2cERDUURCQkttOUNsTEQtLXRVdTNUdzNGVlRCWldpcl9YZ0gwejVMM0ZzWHBTZll2U3MtbGZnT0NySTBBcTJfYS1iMkJRTWhYcEU0eDhpb2NJUGg2NDFuQm1wVkZZakZNaUxrVHVPSVdvMEdJRGJTNGZpbURIR284TzFoQlVUdTJ0Wnc2TDDSAfoBQVVfeXFMUENhWHNkNEJtRlBhY0toYmxTN2h6emszRmdGLUtJZDZxME9rSEhDdjM0NGVpVXV3Mkl1MDJCVFktMzdveDNaZUNvcnlleVNQOG5nVHREbWdHLTRtVDFPdnc1d3NtMThBa0Y5NzNEeEtjVmtiRldXUnFfQmdRX0E5SGlQQnV3TVVFM3NLZWZtTTBiMWtDVHhPWkVucVNWaGxlMzZxd0tqeU92Y3FKNUNFNUNaTjh3UEQ1eDFXeFh1Z01WZ1J5SEJfUU56ZkNXZmFLNHM1ZnhybXpjTXJWNi1TQjNqdXJ6WGJTRjJ5ejJYbUlFbWRULXdwYTgxZw?oc=5
-
-7. **Vijay Hazare Trophy 2026-27, Karnataka vs Kerala: Nikin Jose's fantastic 101(137) drives Karnataka - BCCI**
-- Publisher: BCCI
-- Published: Mon, 21 Dec 2026 10:50:00 GMT
-- Article: https://news.google.com/rss/articles/CBMixwFBVV95cUxPVDg4MHczNE95VmFhMUhOdVJrNHlibDJ2ODNXd0tmdGhuWDdla3JSSHdEREdsLWt4c1J2QmpvaEdEVVI1X0doNnBrSTRIN21zTlBSejh3NjJzZVhzclFVal8wd3lzWGdLUkljM0RsTmE3bjcwVEM2ejA2UWJJNC1jMEdNTUcwT3FZcW8xMVJHNWJMR0tfNFRNMDZOYXo3dTg0MFFQdFpoRzF5SWpyVmtmNmJhZFRaS0lVRWFCZ2NPSUMyaDRqalR3?oc=5
-
-8. **Nikin”s all-round heroics power Karnataka to fifth straight win; Rizvi creates VHT history - ThePrint**
-- Publisher: ThePrint
-- Published: Thu, 24 Dec 2026 11:46:55 GMT
-- Article: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1BsdU85RkdZaENUWnJXT01wTzNMbDdzTThCT1psNnhENXVINTVKSjVUbS02cEhVVUhydkpORzlCR3VtV0ZvLWUxTkFsNl9POWlYMHNhM2lZVjVRa2hRdUdCSlUtRFFMcUdUMkRiaUJNdVpadnN4RmRyZEZab05ZVmhjYVY4QjBNOHozRVhhRDFIbzNMZjlOVXRSai1uV1JQNHFrZ2dINExGT0hVNEF6QjdsTVhSRlpfMXNaWGZfaDLSAcYBQVVfeXFMT0ptWW5QY2Q1YThaM2ZoTHRvOU1zSkttRlpTRkpOSW1BeFB1OFg2ZUd2eXFsWkVld3R2VzdIQi1yTkRlb3ZMdFFMdy1mTWt4ak02SjhjVDlyMDBvcFhuU3lHODI4OXh2NTBHdm1QU0IteG0yMmNWZGd0QzlvSWtzS0dYcFVXQnRGV3I1ZDZpTEV2MURjZWdfeHNJNzRSbVQ3RDYydll5Wm96VWdQbnVpV01hcFFTQmF5NmtVLTZGN293ZWlPa1hR?oc=5
+2. **Mumbai Traffic Police announces odd-even parking on Mahim road to ease congestion - Mid-Day**
+- Publisher: Mid-Day
+- Published: Fri, 07 Aug 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNGZzQ2xFX0drQnNDbi1YYkItRTBkZ2xzVzhaelpyTVlTdTcwZG9TN3d1TG1tUGNCT0lQZG9oaG92UFZWX3JTZk1CYUNQZlZMREY4ODYyMmNuaG1tSzNXdVRqWEREUEx3S1VvLTFkMF80QVZkaFpEN1JmYjRhRkRiMDhSNVo1V0JEb2xjUFhYUk1IRE9QMjhpaFc4bHVQVFhyYUFac3QxQXhtamhVWnYzbkxuSHJOUTJGVVIzM2tOa1E0RFF6bmlkcHpmMVpJcm1JcG9YUTRSTG5qOTBKNmEtMFhKc19aQU9aLVVxcDJENUlXeHg3MFhj?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- From India 'A' to the wilderness and back: Nikin Jose's second wind Cricbuzz
-  - Publisher: Cricbuzz
+- BMC balm for WEH traffic headache Mumbai Mirror
+  - Publisher: Mumbai Mirror
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmRKMzdpY2I3ZjBTNEFFZWdfZlBjWnpuU1V5TTAzWkwwbU9NaGlubjdNU05nUFJZcXNmalNvMkllVHpleG56TVBINkNCeFMtTEtEUjZHR1pab3hfSmN6aFNydTgyWGdsM2M4Y0lqVTA0UVd4MC1mVGgxN183SWRDSjlCLUhGeDkxZjJlMmw5Z21EaEZwME53NjF6S1owZ3BPdWJjSmJnWDQ4U2kw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Nikin Jose’s second coming powers Karnataka’s Hazare campaign Deccan Herald
-  - Publisher: Deccan Herald
+  - Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxNWjR6bFItSDd3WkpRQXNoa2xCNExyQVVZeldiNDN5cy14azVmdTJWaXlweWhYUEtFRC1rOF9MY2xnZzJuZmVrV09RWmxBdWRLb2xtekdqM3UwU1BiaTJyQmZ5SDVlOWt3Mzh5eVNjMVItV24zaW9wWjFob1ZueGRmQUNsUQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- Mumbai Traffic Police announces odd-even parking on Mahim road to ease congestion Mid-Day
+  - Publisher: Mid-Day
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3VGZS1SR3J1bnR3OHdfUWE2bDZmYnJCRVRhUFFRT2ZGazVSUzVid05TazhhTWJ4QVVPNThTRmlIVFowX2ZUSlZsMTNoZGpCRmxiNjUtZkI2QnlEOVVJQ2E1YnpidmZjN2gzNkVCOEF1Qm42NlRrQlJfVV9ESTBRRkU0V2p3blJNUW96VWZGZ1pZNHJoWjRNUWxxbnNjZkdCRVdHcVRkaU5VQjVIZVJxRQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- Cricket is slowly turning into a sixes game: Nikin Jose reinventing on and off the field The Hindu
-  - Publisher: The Hindu
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxOaG81QzV0VlRBZ3VrUTIwX1BxeklQd2dNSHBIWHZpRVNmZUN2cWVOek1XRW0tVmxlV1ZZOFl2WVZ3V3NhQWxNM0FpTW5hOF9HVHBVVTBXOGJoRndqWnhMNWlDeVNmcnVsdDlUWDdIU0lQLVdnbUkwOTc3aG9uYmhLQUllOUVtMHpULWVnSnMtVlRxWi04aW9VREJJM1NsSFpFeG10Tzc1Z0dBRjFiMzM5SkVPSGF0aUNRWmxRdDJQU21GV01yXzd5MWVR0gHQAUFVX3lxTE44WlpLMnFBbGdsTzFqaE5wMld2aXV1VVdfd0NsNzhUb1FjM3BEUjRzbmVJVzBwVmV5OEs2WmRvcm5PR0ZtWGluckE1TFd6Q0hZaU9KVGR0d0Q5eWRKOWFlWnN0c2xoUUg2SklFeWtWZl9ucHJxb3E1UzBYXzlpSEFpaUtSTUhTZGR1eDRuYzlaZGFFR0NORVpkNDRMMUxhV3FBYXgxY1NQWUpvQlUwLUZUVHAxN0lCdGVXSWFaRzVoS0R6emw1S2xJa3lWMEFtcDI?oc=5&hl=en-US&gl=US&ceid=US:en
-- Nikin Jose's All-Round Show Powers Karnataka To Victory; Sameer Rizvi Hits Record 17 Sixes Rediff.com
-  - Publisher: Rediff.com
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQb1NmenpzZXNpZWJ0Smhpejh0WlMwcEx4TGMxRm9sMjlNRGJCcmdJdHh3dTRJQTZ4S3BlaDZTcGRGZmZTUi1wcGlSOW5DU2xGeENRSXFGWERrUGlWWkEtZHVRMWg5czM1aU5vTVlaTFhYTGZyLWVfZ1hjYlFpRENZempBTGJmWm1yX0dvUnp1RmhzQ3J6RmRxQmYxeWF2cHBaejRnWURNYVZISHA1OUU0ZWdEN0xXVnRBQ0g3cWZtamRUeUZNNU13SkF5ZnVQQ0llSk91TUMwUzN1Rl8ybThiZDBHRUh2NlUzU21pMkwwaXbSAfMBQVVfeXFMTW41UmF3SVJOYl9sTkdMU1N2T3JrRkN0QVp5WVp4TTdpdU85NVFoWHVoZk95UmhjVmdzbUF4ZmRQUnRyNlg5aWxwbFowSERSRUl5Y3pjZmxWZTJPeU5oYnVFb3dac3g2RTJJQzJRS3NkSGJxWTRKTEYtT011R3owYzQ2dXBEZU1EY2lEUGt4TVlMMGd0NnhZY3ZUZTZwZ1Q5U0xzVzBVUzJCdW42VUpFeWhxY1RqY3ZsMEtWSHJpclBmcDJrUUp4dXpOa2ZZUTJ6cFM2bjhMQU5kOUtxQzlkS0pXWTBLUDROSFVZdVgtRWI4cm9j?oc=5&hl=en-US&gl=US&ceid=US:en
-- Nikin Jose’s fitness reset fuels Karnataka’s Vijay Hazare Trophy charge Sportstar
-  - Publisher: Sportstar
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi_wFBVV95cUxPT0NBTlJpb0tiQVlEYVNjUnF0Tzh6emtiTTQtd2pkV3hicWZwYjNCT00zQl9GaFVsYmU2YXBwUWQ5UjhiM25iUTAtR0xsV2ZuUjFoWDlhd2V2YlpZZ3BwOTRZeXoxdXdVcHlsc2tVQnkyWnRmaThMcXVjbDJkVk5aTDRwUUZjdHp4MXNaNzZLdmtxMTVVYmRkWWxUOXN6bkpjZEhkTGhlVlJVMW0wYWdfNTBpUVRCMktJc2ZJbWZxZzR5akZnQXZzZUlTZDExb25KdVZtc1dmeVU4UjdCYjVoQWhqQ3lGQ21LOUxZa3pqWmhOUTVadGxYUWMzMHMtQmPSAYYCQVVfeXFMTnZHUTJ0V3YzOXdydDNwNDVYdGJNYW9qdjBZS1NoRVBpblpjb1M1WUpuYUNaUHcwaFpSNjVfUjRuaE1mSzFPQmxwTjFOQ2lnbWRQY1VWajZPNWhyNXFYMmdyTU5DZWFMN3hLZUpFSWhaQ2tjWFJJZHZ3X18ydVJsQ1NOclg3VFJKYjJIN3IyVC1ZcTkxcmhwT2xCb3NYdkR5Nnhrck53OTdDMFJ2VEYyTE95TVhuV1BnNG9PcTlLMzVIOWFUTVJ0NFhzWlp2VnBNSkdRanc5dDdDRHFJblhBX200SnBIdDZlcGh5aHhQYWtIZDVvRFpsaDVxVGE1bDFqVXZaMmFrQQ?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNGZzQ2xFX0drQnNDbi1YYkItRTBkZ2xzVzhaelpyTVlTdTcwZG9TN3d1TG1tUGNCT0lQZG9oaG92UFZWX3JTZk1CYUNQZlZMREY4ODYyMmNuaG1tSzNXdVRqWEREUEx3S1VvLTFkMF80QVZkaFpEN1JmYjRhRkRiMDhSNVo1V0JEb2xjUFhYUk1IRE9QMjhpaFc4bHVQVFhyYUFac3QxQXhtamhVWnYzbkxuSHJOUTJGVVIzM2tOa1E0RFF6bmlkcHpmMVpJcm1JcG9YUTRSTG5qOTBKNmEtMFhKc19aQU9aLVVxcDJENUlXeHg3MFhj?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 73 words
+**Estimated narration:** 33 words
 
-HOOK: Here's what happened: From India 'A' to the wilderness and back: Nikin Jose's second wind - Cricbuzz.
+HOOK: Here's what happened: BMC balm for WEH traffic headache - Mumbai Mirror.
 
 REPORTED DETAILS:
-From India 'A' to the wilderness and back: Nikin Jose's second wind Cricbuzz
-Nikin Jose’s second coming powers Karnataka’s Hazare campaign Deccan Herald
-Cricket is slowly turning into a sixes game: Nikin Jose reinventing on and off the field The Hindu
-Nikin Jose's All-Round Show Powers Karnataka To Victory; Sameer Rizvi Hits Record 17 Sixes Rediff.com
+BMC balm for WEH traffic headache Mumbai Mirror
+Mumbai Traffic Police announces odd-even parking on Mahim road to ease congestion Mid-Day
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in nikin jose? Here are the reported details. Follow InfoRush for more.
+What happened in यातायात? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -182,11 +147,15 @@ What happened in nikin jose? Here are the reported details. Follow InfoRush for 
 ## Run summary
 - Drafts created: 2
 - Topics found: 40
-- Topics attempted: 2
-- Topics skipped: 0
+- Topics attempted: 7
+- Topics skipped: 5
 
 ## Skipped topic details
-No topics were skipped.
+- army football — No usable RSS headlines
+- मोतीलाल ओसवाल — No usable RSS headlines
+- 2027 budget income tax expectations — No usable RSS headlines
+- ஜி ஆர் சுவாமிநாதன் — No usable RSS headlines
+- స్టీవ్ స్మిత్ — No usable RSS headlines
 
 ## Important limitations
 - RSS descriptions may be incomplete or shortened.
