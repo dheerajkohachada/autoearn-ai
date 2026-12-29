@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-28 12:01:57.844224 UTC
+Updated: 2026-12-29 11:26:15.712902 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. मोतीलाल ओसवाल
-2. ఆంధ్రప్రదేశ్ ప్రభుత్వం
-3. 2027 budget income tax expectations
-4. ஜி ஆர் சுவாமிநாதன்
-5. స్టీవ్ స్మిత్
-6. यातायात
-7. ഓഹരി വിപണി
-8. विधेयक
-9. irctc dividend payout news
-10. वीवो
+1. south africa vs england cricket
+2. ప్రశాంత్ నీల్
+3. দীনেশ ত্রিবেদী
+4. rinku singh
+5. ಸಚಿನ್ ತೆಂಡುಲ್ಕರ್
+6. पाकिस्तान राष्ट्रीय क्रिकेट टीम
+7. பேருந்து நிலையம்
+8. psc
+9. ind cricket
+10. सफलता
 
 ## United States
-1. nj state of emergency
-2. météo
-3. army football
-4. quentin tarantino netflix release update
-5. куба
-6. morgan eastwood
-7. price of gold
-8. how can steelers make playoffs
-9. погода
-10. tell me about the latest news on the deadly snowfall and avalanches in kashmir.
+1. michael hawkins west virginia football
+2. marilee fiebig
+3. guantanamo bay
+4. kt tunstall
+5. jubilación
+6. cramer urges buying tech stock
+7. va
+8. zoo
+9. polymarket
+10. the diplomat
 
 ## United Kingdom
-1. tom allen
-2. carlos corberán
-3. artificial intelligence stock bubble impact
-4. cinema
-5. luke littler walk-on scott williams
-6. virgil van dijk trabzonspor rumors
-7. tottenham hotspur f.c.
-8. gerry adams
-9. cbs
-10. ferry
+1. gate
+2. rob brydon
+3. hugh jackman
+4. robbie williams
+5. ab de villiers
+6. spider man brand new day extended
+7. the diplomat
+8. stock
+9. glasgow weather
+10. dan lawrence
 
 ## Canada
-1. toronto sun
-2. espn
-3. cyberattaque
-4. south africa vs england
-5. guardian
-6. neige
-7. cbc
-8. news today
-9. cbc news
-10. cuba états-unis
+1. boycott
+2. tempete neige quebec
+3. nb power outages
+4. julián quiñones
+5. star trek actress dies
+6. roma
+7. actor sues rockstar games
+8. florence pugh
+9. samsung s27 ultra release timeline
+10. detroit lions standings
