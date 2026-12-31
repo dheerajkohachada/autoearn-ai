@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-30 11:01:18.281853 UTC
+Updated: 2026-12-31 11:22:55.924977 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. 67
-2. china
-3. अभिषेक शर्मा
-4. gta vi game
-5. श्री चरणी
-6. infosys salary hikes
-7. yes bank news
-8. புருஷன்
-9. dl84
-10. अनिल अग्रवाल
+1. આગાહી
+2. டி. ஆர். பி. ராஜா
+3. mcc
+4. সুদ হার
+5. vodka
+6. karunya plus lottery result today
+7. પોલીસ
+8. icc tournaments in 2027
+9. কোচ
+10. उमर अब्दुल्ला
 
 ## United States
-1. dina ruiz
-2. snowfall
-3. princess kate
-4. 石油
-5. furious
-6. brisbane bullets
-7. jena sims
-8. 南大碎尸案
-9. defense rankings week 17
-10. ronda rousey
+1. jonesboro mayor donya sartor
+2. beyonce
+3. california storm flooding
+4. frontier airlines
+5. saudi pro league
+6. letitia wright
+7. sf weather
+8. marvel rivals
+9. china invades taiwan
+10. réveillon du nouvel an
 
 ## United Kingdom
-1. happy new year
-2. emmerdale belle
-3. johan manzambi
-4. garvaghy road
-5. england rugby world cup projections
-6. star wars: knights of the old republic remake
-7. charles leclerc ferrari performance 2026
-8. kryvyi rih blackout trapped miners
-9. emma raducanu
-10. sporting director
+1. fabio wardley
+2. eamonn holmes
+3. katherine schwarzenegger
+4. judgment
+5. ajunul anului nou
+6. réveillon du nouvel an
+7. michael appleton
+8. chinese new year 2027
+9. meryl streep
+10. supermarket
 
 ## Canada
-1. jennifer lawrence
-2. carson cooper
-3. philly
-4. jennifer aniston
-5. darius acuff jr.
-6. jonathan massaquoi
-7. anthony stolarz
-8. lebron james
-9. north korea
-10. excavator
+1. neige
+2. gas prices
+3. honduras
+4. football scores
+5. bar
+6. 跨年夜
+7. houston rockets vs golden state warriors
+8. ball drop
+9. warriors
+10. veille du jour de l'an
