@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2026-12-31 11:22:55.924977 UTC
+Updated: 2027-01-01 11:35:47.760206 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. આગાહી
-2. டி. ஆர். பி. ராஜா
-3. mcc
-4. সুদ হার
-5. vodka
-6. karunya plus lottery result today
-7. પોલીસ
-8. icc tournaments in 2027
-9. কোচ
-10. उमर अब्दुल्ला
+1. पाकिस्तान
+2. बंधन बैंक
+3. सैम अयूब
+4. rcb
+5. csk
+6. sana khan
+7. बिजनौर
+8. samsung galaxy s27 ultra price
+9. ప్రభాస్
+10. bodoland lottery result
 
 ## United States
-1. jonesboro mayor donya sartor
-2. beyonce
-3. california storm flooding
-4. frontier airlines
-5. saudi pro league
-6. letitia wright
-7. sf weather
-8. marvel rivals
-9. china invades taiwan
-10. réveillon du nouvel an
+1. home prices
+2. flash flood warning
+3. housing market
+4. movie times
+5. jonesboro mayor donya sartor
+6. torrie wilson
+7. tornado watch
+8. belinda bencic
+9. the twin netflix
+10. chiefs standings after week 16
 
 ## United Kingdom
-1. fabio wardley
-2. eamonn holmes
-3. katherine schwarzenegger
-4. judgment
-5. ajunul anului nou
-6. réveillon du nouvel an
-7. michael appleton
-8. chinese new year 2027
-9. meryl streep
-10. supermarket
+1. what is the new hate crime storyline on coronation street involving todd grimshaw, lisa connor-swain, and eva price
+2. universal credit 2027 rates
+3. darts schedule
+4. great british rail sale
+5. vienna
+6. kevin nicholson
+7. investors' chronicle
+8. liverpool predictions 2027
+9. ben white
+10. man utd transfer news
 
 ## Canada
-1. neige
-2. gas prices
-3. honduras
-4. football scores
-5. bar
-6. 跨年夜
-7. houston rockets vs golden state warriors
-8. ball drop
-9. warriors
-10. veille du jour de l'an
+1. taylor swift
+2. snapchat
+3. world juniors hockey canada vs czechia
+4. i
+5. cryptography
+6. edmonton
+7. billy corgan
+8. edmonton weather
+9. is mcdonald's open on new year's day
+10. time zones
