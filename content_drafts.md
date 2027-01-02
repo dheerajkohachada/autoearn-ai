@@ -1,58 +1,82 @@
 # InfoRush Content Drafts
-Generated: 2027-01-01 11:35:48 UTC
+Generated: 2027-01-02 10:40:13 UTC
 
 Free RSS research and article extraction.
 All drafts are candidates, not verified news.
 
-## World News: पाकिस्तान
+## Sports: england national football team
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary - Cricbuzz**
-- Publisher: Cricbuzz
-- Published: Fri, 01 Jan 2027 11:25:37 GMT
-- Article: https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **England to follow Tuchel template at Women’s World Cup base in Brazil | England women's football team - The Guardian**
+- Publisher: The Guardian
+- Published: Sat, 12 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMiygFBVV95cUxQOG9GLW44OTBCS3BLcWdsVVhLbklsdHlOMFFqMDlLNWljZlBkUW42ZFJBWXFXcXRNUGtuR1ZhOWtXcy1LZ3pHQkNOYksteGRrc3JDSThzMWs0ODNWeFRNbnNHTXlTNVZxTGRORXNQd3ktX1k0QlZUOUI4Ykl2YVRlQnQyb01raUFtNEV5YUlCWWtSTDA4d2E0MDJoVFdCOUd3QVlvUUZNakpCQ1Fna3pGdUJyd1Q2cU13T2diZDljZWNMRV8zcWNMWTVn?oc=5
 
-2. **Pakistan loss sets up Netherlands-Ireland virtual semi-final | ICC Women's Emerging Nations Trophy, 2026 - ICC**
-- Publisher: ICC
-- Published: Mon, 23 Nov 2026 08:00:00 GMT
-- Article: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSUMwTkp2VG9ORi1QdWV2d1V6c1MzdENvYm1MMEpZNzJUVTJLQ2U0eFM5cEthcEF5dnJ0NEtqNWpVSVpsYndsN25jTHN3bENjT2VtX1JEVU9IRzFid29tOHJjX3YxbXAzd2lHWktfQWpyUUFNdFNWc0FKSXlSNVpKTVRYSmhhejNhME9TM1Q0VTNzakk3ZF9XQzQ3Wm5yQWEyRmY5M0YwWHg2OVRoc2hLVEtmLV82QzdIQ09UdWF4SlRjdVFfdnBNSHBhMUhXWlF4V2lEeUJiMWY5bllMR0Rj?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **England at the FIFA Women's World Cup 2027: Three key storylines ahead of Brazil - Olympics**
+- Publisher: Olympics
+- Published: Mon, 07 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMilwFBVV95cUxQYVRUWjhzT2g1al9xU2g5amNzV1RiQW05MHZaTG5SY29uRzFIWmgyc0hXbVQ0eXh4ODFERTMweWNLS2sweE1HVmNsSWpVNUVGWmcyWTRFNzBMMWNMcXlkNU1TMS1SZnhRcWJCR0tpNTRJY3FzMlBvRDBrakNLQ25WdTZ2cjJqUHF6WHVoTWRlWTNvVW8tUFpz?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says - AP News**
-- Publisher: AP News
-- Published: Tue, 29 Dec 2026 16:33:59 GMT
-- Article: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSS1mMVhfWHVzTGJ3bGlvWFNQeWpPdXU2ZzVvUGV0YkFXMkh1VlRReGtUYlFNM1BmTVk1VVl2aTNQV2d3OTdwSnJEeDVWemJROVJZVDZJQXZ5ay16MTU4amdxTWN2ZGdXYmJ0VDR4Q0taamxUQjBONFNFaDVlT25kc0dfTTlKZUtqVHVlOU4yN3JBeUt0dWdMV1FjaHNHZjFoOENtZHRWZkM?oc=5&hl=en-US&gl=US&ceid=US:en
+3. **England 2-3 Spain: World champions punish Three Lions' errors in thrilling encounter at Wembley - ESPN India**
+- Publisher: ESPN India
+- Published: Sun, 27 Sep 2026 07:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMivgFBVV95cUxQWnhRSkZSWTV2T0dIWUExbGlIa3h1QjRQQVBWNjlWNzFUX3dqcTZVTGhjcThCSFVVQVRGcWRJWDlxb3J3am9wX0VzQkVnREx2Y2FDNDBBQm1hTHFDeDAwX2VoeEw0eUJyYnA2ZjU2eVJwdUdHREtEczYybUVhM1podlRnMFBjTEdIMWNVOGNqZEV2R0pNMVFQRUFGMEtIOTVKWkpuSmlhRVppaFVYSEpwWGRzRGxEWV9Na0dzenR3?oc=5&hl=en-US&gl=US&ceid=US:en
+
+4. **Five things England need to do if they are to win the Women’s World Cup - The Athletic - The New York Times**
+- Publisher: The New York Times
+- Published: Sat, 12 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ2hLdjF2ZFNBUjFrWUpBdmQyWUpvN3BwazVTQ1pmZ2loNDFiS1NoUmtXNldYNE10RHR5YV83SGNKR0pIbGpKYzVKY3NsSWJjaURsbE5ySm5JWFRXb0NUajhRQkxVZlMzX1E5Q2twTHFFUDRSc19XMHRtaVRmY2hKN3dOQVZJdHJSZnZBV2l5QQ?oc=5&hl=en-US&gl=US&ceid=US:en
+
+5. **2027 UEFA Nations League finals: England appointed provisional hosts - UEFA.com**
+- Publisher: UEFA.com
+- Published: Mon, 07 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2JTeEhfcFdHU0xvekdXOEdPczJCVVFfSEhPUUpjWkY2REJLWHhWODhObXFMTWdLTXNuaURDbnZoWHVvWE1NOWlRajU4dndkNVRFNmZhc2dfTVF3ZXBleUR2ME5iMmFIWnJqN3Fxd3pES0ZzeUY2eG9uQURVNm9ZVWRvQUE5U050Y05JeHluZGNlTnVQX19VZjk5ekVLWFNyZ1lLeHpYOGtMbHozX05rRnk3ajFzTDhFcUtfb29mZ3MtSnREejhJdWpwNXdqNHRDTnA4YjNB?oc=5&hl=en-US&gl=US&ceid=US:en
+
+6. **England latest news & gossip | Football News - Sky Sports**
+- Publisher: Sky Sports
+- Published: Tue, 22 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWJ1OVVMSDlUcWNORFB3bkJtaVBYOXRmZ3RVQl90Ni1LamFuUFMxSGhaWHBaRGlIekRsczFHRUhzY2lOTWx4MndUQ3pqclNtME41TC1xTU4zZ3FDN2gxRGxnZlBhalhQaE9WMVI3amJsQWtPWGI4S0pRT3FnMF9FQUZUeUljOGdtTV9GenhlXzlTWGV2cS0zcTJ5SlRPX2QzUGVtYkhsZlRzNWhwVUtwOERxei1iQlQ0Ynd0TnhQelVEaHBXUEQtUkNYSFI4QXdPOWlna19hZw?oc=5
 
 ### Extracted information
-- PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary Cricbuzz
-  - Publisher: Cricbuzz
+- England to follow Tuchel template at Women’s World Cup base in Brazil | England women's football team The Guardian
+  - Publisher: The Guardian
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxQOTdlZS1jMGJqelhHLUVrTk84U2tMclJHU1hjRVM3aUJhQk4wY3otektPemJfRFNxbGx0MTNUbURTZXdEUkpGbmM0cFhtVWctRnVnUmZTeVVGNWNXM3Exd0NLa2dWT0VyQ0YwMm9fV3JUUEhreVV6OEw3aEc5aTQ5WGZGNThzSVFXVkI2WHFpSXA3Z3RLYjAxajF0bUVKampCVlFz?oc=5&hl=en-US&gl=US&ceid=US:en
-- Pakistan loss sets up Netherlands-Ireland virtual semi-final | ICC Women's Emerging Nations Trophy, 2026 ICC
-  - Publisher: ICC
+  - Link: https://news.google.com/rss/articles/CBMiygFBVV95cUxQOG9GLW44OTBCS3BLcWdsVVhLbklsdHlOMFFqMDlLNWljZlBkUW42ZFJBWXFXcXRNUGtuR1ZhOWtXcy1LZ3pHQkNOYksteGRrc3JDSThzMWs0ODNWeFRNbnNHTXlTNVZxTGRORXNQd3ktX1k0QlZUOUI4Ykl2YVRlQnQyb01raUFtNEV5YUlCWWtSTDA4d2E0MDJoVFdCOUd3QVlvUUZNakpCQ1Fna3pGdUJyd1Q2cU13T2diZDljZWNMRV8zcWNMWTVn?oc=5
+- England at the FIFA Women's World Cup 2027: Three key storylines ahead of Brazil Olympics
+  - Publisher: Olympics
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSUMwTkp2VG9ORi1QdWV2d1V6c1MzdENvYm1MMEpZNzJUVTJLQ2U0eFM5cEthcEF5dnJ0NEtqNWpVSVpsYndsN25jTHN3bENjT2VtX1JEVU9IRzFid29tOHJjX3YxbXAzd2lHWktfQWpyUUFNdFNWc0FKSXlSNVpKTVRYSmhhejNhME9TM1Q0VTNzakk3ZF9XQzQ3Wm5yQWEyRmY5M0YwWHg2OVRoc2hLVEtmLV82QzdIQ09UdWF4SlRjdVFfdnBNSHBhMUhXWlF4V2lEeUJiMWY5bllMR0Rj?oc=5&hl=en-US&gl=US&ceid=US:en
-- Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says AP News
-  - Publisher: AP News
+  - Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxQYVRUWjhzT2g1al9xU2g5amNzV1RiQW05MHZaTG5SY29uRzFIWmgyc0hXbVQ0eXh4ODFERTMweWNLS2sweE1HVmNsSWpVNUVGWmcyWTRFNzBMMWNMcXlkNU1TMS1SZnhRcWJCR0tpNTRJY3FzMlBvRDBrakNLQ25WdTZ2cjJqUHF6WHVoTWRlWTNvVW8tUFpz?oc=5&hl=en-US&gl=US&ceid=US:en
+- England 2-3 Spain: World champions punish Three Lions' errors in thrilling encounter at Wembley ESPN India
+  - Publisher: ESPN India
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSS1mMVhfWHVzTGJ3bGlvWFNQeWpPdXU2ZzVvUGV0YkFXMkh1VlRReGtUYlFNM1BmTVk1VVl2aTNQV2d3OTdwSnJEeDVWemJROVJZVDZJQXZ5ay16MTU4amdxTWN2ZGdXYmJ0VDR4Q0taamxUQjBONFNFaDVlT25kc0dfTTlKZUtqVHVlOU4yN3JBeUt0dWdMV1FjaHNHZjFoOENtZHRWZkM?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxQWnhRSkZSWTV2T0dIWUExbGlIa3h1QjRQQVBWNjlWNzFUX3dqcTZVTGhjcThCSFVVQVRGcWRJWDlxb3J3am9wX0VzQkVnREx2Y2FDNDBBQm1hTHFDeDAwX2VoeEw0eUJyYnA2ZjU2eVJwdUdHREtEczYybUVhM1podlRnMFBjTEdIMWNVOGNqZEV2R0pNMVFQRUFGMEtIOTVKWkpuSmlhRVppaFVYSEpwWGRzRGxEWV9Na0dzenR3?oc=5&hl=en-US&gl=US&ceid=US:en
+- Five things England need to do if they are to win the Women’s World Cup - The Athletic The New York Times
+  - Publisher: The New York Times
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ2hLdjF2ZFNBUjFrWUpBdmQyWUpvN3BwazVTQ1pmZ2loNDFiS1NoUmtXNldYNE10RHR5YV83SGNKR0pIbGpKYzVKY3NsSWJjaURsbE5ySm5JWFRXb0NUajhRQkxVZlMzX1E5Q2twTHFFUDRSc19XMHRtaVRmY2hKN3dOQVZJdHJSZnZBV2l5QQ?oc=5&hl=en-US&gl=US&ceid=US:en
+- 2027 UEFA Nations League finals: England appointed provisional hosts UEFA.com
+  - Publisher: UEFA.com
+  - Extraction: RSS description
+  - Link: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2JTeEhfcFdHU0xvekdXOEdPczJCVVFfSEhPUUpjWkY2REJLWHhWODhObXFMTWdLTXNuaURDbnZoWHVvWE1NOWlRajU4dndkNVRFNmZhc2dfTVF3ZXBleUR2ME5iMmFIWnJqN3Fxd3pES0ZzeUY2eG9uQURVNm9ZVWRvQUE5U050Y05JeHluZGNlTnVQX19VZjk5ekVLWFNyZ1lLeHpYOGtMbHozX05rRnk3ajFzTDhFcUtfb29mZ3MtSnREejhJdWpwNXdqNHRDTnA4YjNB?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 61 words
+**Estimated narration:** 95 words
 
-HOOK: Here's what happened: PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary - Cricbuzz.
+HOOK: Here's what happened: England to follow Tuchel template at Women’s World Cup base in Brazil | England women's football team - The Guardian.
 
 REPORTED DETAILS:
-PAKU19 vs INDU19, Final, ACC Men's U19 Asia Cup 2026 - Commentary Cricbuzz
-Pakistan loss sets up Netherlands-Ireland virtual semi-final | ICC Women's Emerging Nations Trophy, 2026 ICC
-Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says AP News
+England to follow Tuchel template at Women’s World Cup base in Brazil | England women's football team The Guardian
+England at the FIFA Women's World Cup 2027: Three key storylines ahead of Brazil Olympics
+England 2-3 Spain: World champions punish Three Lions' errors in thrilling encounter at Wembley ESPN India
+Five things England need to do if they are to win the Women’s World Cup - The Athletic The New York Times
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in पाकिस्तान? Here are the reported details. Follow InfoRush for more.
+What happened in england national football team? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates
@@ -69,89 +93,50 @@ What happened in पाकिस्तान? Here are the reported details. Fol
 
 ---
 
-## World News: बंधन बैंक
+## World News: will malajczuk
 **Status:** MULTI-SOURCE CANDIDATE — VERIFY BEFORE PUBLISHING
 
 **Important:** This is an automated research draft, not confirmed news.
 
 ### Related reports
-1. **No OTP, 24 Transactions: How Rs 8.13 Crore Were Stolen From Bandhan Bank - NDTV**
-- Publisher: NDTV
-- Published: Fri, 01 Jan 2027 03:39:37 GMT
-- Article: https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWh2Qlo4bWp3VVhyaUIzdkRnSGFFdXRTR1NfbEgwaHFZV3V2TjRtWUdxQjFPLTBDWFdiQjY5SUtnc01TaXJEcXBwY0NKSmFkOER0OUUwR1NZMGc2SnNNWGNoeENvRUpRT2hDTFR6SXBZeGZWdzBodl9BUnlzTTZWOV9oVmhEdDRvRG9lbUtCbW12UDRQLTZlVnlsU2c3bWJUdkdaZUQ0RGFKOXJDQ3NDQm9lVdIBuwFBVV95cUxOVUlOOVhMb3oxT19yT09jUE9iNmhQVUI0cTNxU0JTTlZEMjJqRmdCa3lQTk1BUDJzTk05Q1pOSkVYd2x6cURXVEVFNDRpc053NnA4RUxPUTBIQl96RFhZaklzbE1tQUlmdElMNnBvdmpOLTdzOU1JWXlCNGRLT0s2MXJsTW1YZ24zOE1yT1BpUGdVRy1KZ2paN3RMNGpwdWQ0ZkFmSGlLa3hkbk9RdjVQRnphYWtuajQyWjJR?oc=5&hl=en-US&gl=US&ceid=US:en
+1. **Will Malajczuk Profile - Cricket Player Australia | Stats, Records, Video - Cricinfo**
+- Publisher: Cricinfo
+- Published: Wed, 17 Jun 2026 08:27:01 GMT
+- Article: https://news.google.com/rss/articles/CBMiakFVX3lxTE84VzhEc2xORjJZbUx5RTQxWnFlcC1EWTdGUlRSZ241VjdxcXJld2Z2SG5veEZhdDlxT3lTSWRiRUxqMi1ZWi1xOGQ5VzMzX05EYWwybkNCMXhBS19EbW5uWHJsbUtLNEJkd1E?oc=5&hl=en-US&gl=US&ceid=US:en
 
-2. **Bandhan Bank Flags Cyber Incident As RBI-Regulated Entities Face Surge In Attacks - Rediff.com**
-- Publisher: Rediff.com
-- Published: Wed, 30 Dec 2026 10:01:00 GMT
-- Article: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTEswLUdiX0VsbkFxMmdYX01fcUZmeUJGUkVTYkhUb3pyX0V6a0ZDRG5pVzEwd0ppenRJald2UDhQV0ZnbDluR2s1N2ZpNjRJaHhBQnVWUXhGc1pFVDBvbGI0ZmVvTU51WGJOMlExUm13V0d4dlB5ZUo4MmhBN0pZOHl4a1ozb0RqRWpydkkybzMyTV9oUjNQNDh3ZHU2STRZYlZINkNVNU9TTGh6SVdkTS1odUJiV1R0S09Bczh1MlJkdE5ubHNkTtIBywFBVV95cUxQRUxfT3dtaTZmMzdVbzNLX0pRT2JZMVNlX0VNYllPU21RRjA3bEJKdExDN1F1U05TQWRLd0poZFpTMHZSOTdHVUxhbDR3cnYySkh4aXk1YzRKcTAwZmV4bjNtOXlxWjBmUnA4aHd1QmVsbWlienEzTXNnSzkxVkFYUC14RktaMTVqMDRDUlh5aXlRZUxFMmU3a1BvMlIwVkp5eFFQZGlPQnlDZE5vOWZqcjNLb3RtVHRMNW1EYk5BTjlqN2Vla3Vrb0FDcw?oc=5&hl=en-US&gl=US&ceid=US:en
+2. **Malajczuk's magic five on debut - cricket.com.au**
+- Publisher: cricket.com.au
+- Published: Sun, 06 Dec 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMitAFBVV95cUxOT2sxdGFfV0pxWUswN3J1cEhncHVHQWVpWTF0VGJnVHB3eW9RNzJoV1FtNDlBYmtXRjdoQlF3bk5iRGNiMlk3WkFabFU3WHhBUVYzdUtFUlZ0c3pQbzB5M1FyVXdZWTRxazVhUFpLUnU0TkJjZ18wNGRQWXNZV25fTlAzYlZEQUR1N1ZjemhHZHR6Skd3YWxIekZxWHM1U280U1ZDS29lemxsX0NteU5lSTA1bmg?oc=5&hl=en-US&gl=US&ceid=US:en
 
-3. **Bandhan Bank detects cybersecurity incident, says business operations unaffected - Moneycontrol.com**
-- Publisher: Moneycontrol.com
-- Published: Tue, 29 Dec 2026 02:40:42 GMT
-- Article: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2c1Zk4yQjdiUFJaUU1JM0RROEJuMkhNV0R6alFlN3FLM3hOeEprTlNuTi1SWjlSV0k1Y0s1dFdIOEpxWkdfUjF5SnBvRUhqOFo2cGs3RWExOXlzMUNaVVdYSWh5RXR3OUZ2ZEdFTUd2a1VhMXNNcWdaU2hNX2I5X29TM1pDZFpoeFhIWWIzaTRxVEpmQ0E2cU5PUXRsSndqc0VaUFNKbl9oNlFOMjh5aGRMUVRVelZoQzRrVVpLOTlUd1Zjb3loNXBuYTBHa0h3bk1seNIB2gFBVV95cUxObGRWaGZtU0JWZ3pkX2pzU085NFd0VFoySFJYU3BsTlhuaWdNcFpOVWJ1M0UtMS1kc016V1VoUHlDX1pnaWFUN2xud1RKZGRrMF9fU24wYnFkYmZPdDg5LTd0aFJfZTktazlBWVVPeGxuVjBEc2lhOHJXcXhpNFBycXpHaHktSFBnOWlDRUM3dUFfTGVYQldHLXlTTUgydGhqVFRGQ05taFpsV05qYVpaQUtVVzBJSlE1RzNnX3FkWVdmbFpfYkRndnNmS2Y4a3lkb3duelpIT0V4UQ?oc=5&hl=en-US&gl=US&ceid=US:en
-
-4. **Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine - Livemint**
-- Publisher: Livemint
-- Published: Tue, 29 Dec 2026 09:04:10 GMT
-- Article: https://news.google.com/rss/articles/CBMikAJBVV95cUxQWEpKd2RBcGotTFNWZlNwR29MM1ZEVmkybXFXN2xKVjRXb2lwMkVQVXRmS2FQNUNFbm5IQUZ6SmlkamtITGZrellYeTBudk9ieDROTVJHN19WVERVTEN0WmJQNk9ySF93b3Zzd3F3ZHczVFQwUUJKNVlCOFBnb2hwY0RKTW9RZU0tcHVwd3J4Q2xzdzF6UmR1c241Z3l4cFBLOXZFY3VSNFBXdW9zRDJQNUFSdHlzeFl3TXJWQnhNUnlQVVBmVzBsQzh6Nm5vVkptTmo2Q1Vsd2N2a2FLdURHMHplZzV3R0loMGljekJIalBWZHdiSkcyNFRQWEZiS0FpTDBveVhhQXBudHhkWTYtUNIBlgJBVV95cUxOb3dUNENMVDFfdlBVWEtEZmlYNjZjd1NKcWFRSThrNDhmNk9oVFBhb0ltNEFFOWRCMDZSQjYyRnhDNUJ4RnhuWHp6MmZmdHR4T0taZnIwVzRaeTQ5OURVa2NnWXhGS1hQcFhQQl9uUVhnMVZtYm82MjNPbzJYZEMzY29tYlZyXy1HT3pzZmI3eEJhbVVHTmJGVEtMdlN5dTBCOTlxMmdBcVppYzFJbHduU2FjbFQ2djVBZjdPbXk1bXhYNWg4NXp2dXRKbktFWmpLN1R2MTdqcVBqOE51RjZ5WFhIQnV1MjNLWUM1TkQ0VTQxZXRoaVpjU29XcmNMczE4UXhwdVBzVTY5dDFYZ1RtY1pyVF9nZw?oc=5&hl=en-US&gl=US&ceid=US:en
-
-5. **Bandhan Bank reports cybersecurity incident, says operations and banking services remain unaffected - The Times of India**
-- Publisher: The Times of India
-- Published: Tue, 29 Dec 2026 04:23:00 GMT
-- Article: https://news.google.com/rss/articles/CBMikgJBVV95cUxNUjduOHNZbGRNX0RxUGFYSEd5cWhlbHpJZU00dG82NFpJQjB3S3YwZ2RlY09lZzZranBqaWJ4OFZ5VnFlMTc2YngyQ2FYbFNCenJjOGdnNVMwNC1tUEpQWjVXekVPWWkycDMxY2dLMVdiWTJsUklMS3U5ZkhGenpvRDlFUTQxd1lJeWtVc3N3RzI5a2RlbVpSYXJRaEd0eU0tTV82aHN3dUdLMFdMRU5sbGVyUmZHVmN6ZHo5V05ZZVpiYldDck05MVduV2w0T0tYWEQ4ZlVOM3FQaG4wTEltNkVQdzdySXNjQVFfQXh5NW54UEVPandLQ2ttTW45R2t1Y1lSR1ZkU2tUWVBYQm5qVnF30gGXAkFVX3lxTE5sUFJEQnlkeWsyZkVDOUZXYVZJYW1JTGZEVDlXY2NJc0tRRURGUFAzRXpaTU9ibFZMOEZVT0lseXR6ei1lVXJIUjJYb1M4OU1GbkVPVzNmdmp4dFc2LUdyc1MxWkVwaE1CQXlxY3d0Y2pNUUNraWNrb1JrMGNiSjRNQVQ2WE92X29LWDc3TFY4LW8tX3BsYmVBRmd4c0JtNXlYbmJ5eC1iZ3NFa0trZDNCbUFWdlpLVGtmUU4xOUd2VHJNQURiQlU5RUp4bldPOU9qVFg1anRnT25jRXY5VXowQ2oxTEp5eE16ZnV5SUVPNWVQMHNzQVcyYTVNVDIyQjB1NUdjTGZwYnpobUJnZEw0TFY3Yy1kbw?oc=5&hl=en-US&gl=US&ceid=US:en
-
-6. **Bandhan Bank detects cyber security incident, says banking services unaffected - The Economic Times**
-- Publisher: The Economic Times
-- Published: Tue, 29 Dec 2026 01:15:45 GMT
-- Article: https://news.google.com/rss/articles/CBMi9wFBVV95cUxPb3FuOXdrTkxuYkxzMW44RVR6eGstZW9lNUN0bG9CVW92UkZWT1d1dkQyTS10Nk9pNEFRd3RaTTRNSTYtT3ZUa2UteDlSUExTYmI4RWVLMlFzR09BM2swcFA1aFBPeEFFaWtUSF8yZ2owTVcwWExISkVINWx0aG9LY2FMRW5TZTVnVEZaR281OFozckdjV0JseEQwNUdHMWN3em41R1NzTDl0N3g0UU56UjdkeGVLOVRtQ1JIdnMwcmxUalZnU0VWTF9Ob1FoMXNDczdETXNjZzl4ZDZYWEkyR01tYjllSUd6S2J4V2VfUi1rS20zQm1z0gH8AUFVX3lxTE0tYkFrbUVqbTlnQzlsbzNwdjBtVzJsS252QTRoRWxrd2tTeEJvVGdDalowaFZuSnZpR1ptZUtreXBxZW54Q1NxcGN2SkZrRDFvUnBkSzU0aGdhV205N3ZYSnNGMTVpZUx1alctRE1hd0J4Q25xdWE1dGUyZWdwOEVQVTVxYmxUWEdDV21YNndfdF95UWtkRXo1ZGpaRWx6UTA3eGZWN3dvMWFqT0dBa2lsdHVoajNlWEVmWC05elFfNlRabDVPTm4zTFQxWmw3RXgwQjZWTzNobmxma0xpb09UbnpwdVZITGYtSlF2MXNWM3l2bkt6LWJfeEsyVA?oc=5
-
-7. **No OTP, 24 Transactions: Rs 8.13 Crore Stolen From Bandhan Bank Account In Cyberfraud - NDTV**
-- Publisher: NDTV
-- Published: Thu, 31 Dec 2026 18:11:31 GMT
-- Article: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWHRjNlJNR3ZTTTNSZUFURzlnUTNOd0lMOGdFRFRUVFJkMG5lb0VHaDRteDVNdlB3Ym1TbWd2LW94MTFzQjlOSi1FeEwteml2NGJCN3FpTGJxS0ctdllhcWJqMlBPWGEtcWh2YTlGbWxqVUFLMlZUWm9leWFVVGNzWWtJOFU3Y3J6S0FFYVR4SDdDdmJPQktpd3BobndoeDVqeGdKT0xKVFZDUHh4WEFvY3JVa1lmVlhvc3dkd3k5SmJlQdIBygFBVV95cUxOdWVVLURqOWNzWnVjTHp6ZnU1Vno4WHRiVVNmRlh1UlBySDlfdUJldDVPSDd6VTFrc21BcFNMWTNOd3ZaanVobVA4UVFEQkZzQTk1aEE2Yl9FV1BYcURLaFNlSXRuamVZUDFIVWw0RlNxVTNBQWpXTkRYcmpxTnhFM3dpWTRZSVFaTENqTXczbnRZeVJIc3dsN2luNGZmMi1sUFU3RncwcENZNXZ0YzNQZ1pSX3RFZXNEcms0Qi1qak9CblJVY3VBZzRB?oc=5
-
-8. **After Axis Bank, Bandhan Bank Reports Cyberattack. Services Hit? Key Details - NDTV**
-- Publisher: NDTV
-- Published: Tue, 29 Dec 2026 05:15:59 GMT
-- Article: https://news.google.com/rss/articles/CBMiugFBVV95cUxOZnVIX3owRENfVnc0NXlzNnY5NVh6ZUFPM2hiOWNjQ1BJU044NG5xdVpDUGhWUEUyR2FSTWhGWHJyYXFuS25ZNUxydlNFUmd3TzVWNU9tNzdzMXlySTFWOWRaTmhRYW5lSUdaOVVaT3pLMjg2aWpHNFJfclh0dFo2dmU0ZWt6WXBlcjNWd0tHdjNrend5UVBHcS1GcG1BUVF3cGhsYkJ5Q3NLVXFoekpZVHpmN04yYUwwREHSAcIBQVVfeXFMTWRiUnpwSVpuaGlhMTc1ZlpFd1JWT1dCUEV5Q0F6RTFNanJGMjdwSXZnVklFejdhRHlwdmdfa2Juc3RiY0VQanE0RHNkdE00WTJobGZHOTB2WER3OUdOSGNlM0dQSmhCaWxLbU9XMG9OcEptRjFOQ3VJQ2lqRzVlU3QtcFZvNUg2Zl9HQ3o5OFpHSGdQeVlqTjR0Q0k3Q1FzNkNEcVI3NUluUGdZcUM4dndWNXlVeExoT0cweDF3NHFiVVE?oc=5
+3. **Will Malajczuk's record-fastest century | Player Highlights | U19 CWC 2026 - ICC**
+- Publisher: ICC
+- Published: Tue, 20 Jan 2026 08:00:00 GMT
+- Article: https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0MyLUR1amJ6N0h0eEQ3dVZ0emgyUDkwYnZneFFjbWhRN3lwYlFYa0toX25JcUlVQVVRdmZXd3QxMlVHbW5GWFc0R3hZNEM4T1ZDMmNXZXVQZ01lRHl3MHZ3NVBGdm9HcU9ua0o4a0tOQjlLT3VfLXJVcjlzcFduWUx6bUt1MU1iOExqZlY5Y2dxbUlMNm41RFpWNV9Pazg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Extracted information
-- No OTP, 24 Transactions: How Rs 8.13 Crore Were Stolen From Bandhan Bank NDTV
-  - Publisher: NDTV
+- Will Malajczuk Profile - Cricket Player Australia | Stats, Records, Video Cricinfo
+  - Publisher: Cricinfo
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOUWh2Qlo4bWp3VVhyaUIzdkRnSGFFdXRTR1NfbEgwaHFZV3V2TjRtWUdxQjFPLTBDWFdiQjY5SUtnc01TaXJEcXBwY0NKSmFkOER0OUUwR1NZMGc2SnNNWGNoeENvRUpRT2hDTFR6SXBZeGZWdzBodl9BUnlzTTZWOV9oVmhEdDRvRG9lbUtCbW12UDRQLTZlVnlsU2c3bWJUdkdaZUQ0RGFKOXJDQ3NDQm9lVdIBuwFBVV95cUxOVUlOOVhMb3oxT19yT09jUE9iNmhQVUI0cTNxU0JTTlZEMjJqRmdCa3lQTk1BUDJzTk05Q1pOSkVYd2x6cURXVEVFNDRpc053NnA4RUxPUTBIQl96RFhZaklzbE1tQUlmdElMNnBvdmpOLTdzOU1JWXlCNGRLT0s2MXJsTW1YZ24zOE1yT1BpUGdVRy1KZ2paN3RMNGpwdWQ0ZkFmSGlLa3hkbk9RdjVQRnphYWtuajQyWjJR?oc=5&hl=en-US&gl=US&ceid=US:en
-- Bandhan Bank Flags Cyber Incident As RBI-Regulated Entities Face Surge In Attacks Rediff.com
-  - Publisher: Rediff.com
+  - Link: https://news.google.com/rss/articles/CBMiakFVX3lxTE84VzhEc2xORjJZbUx5RTQxWnFlcC1EWTdGUlRSZ241VjdxcXJld2Z2SG5veEZhdDlxT3lTSWRiRUxqMi1ZWi1xOGQ5VzMzX05EYWwybkNCMXhBS19EbW5uWHJsbUtLNEJkd1E?oc=5&hl=en-US&gl=US&ceid=US:en
+- Will Malajczuk's record-fastest century | Player Highlights | U19 CWC 2026 ICC
+  - Publisher: ICC
   - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTEswLUdiX0VsbkFxMmdYX01fcUZmeUJGUkVTYkhUb3pyX0V6a0ZDRG5pVzEwd0ppenRJald2UDhQV0ZnbDluR2s1N2ZpNjRJaHhBQnVWUXhGc1pFVDBvbGI0ZmVvTU51WGJOMlExUm13V0d4dlB5ZUo4MmhBN0pZOHl4a1ozb0RqRWpydkkybzMyTV9oUjNQNDh3ZHU2STRZYlZINkNVNU9TTGh6SVdkTS1odUJiV1R0S09Bczh1MlJkdE5ubHNkTtIBywFBVV95cUxQRUxfT3dtaTZmMzdVbzNLX0pRT2JZMVNlX0VNYllPU21RRjA3bEJKdExDN1F1U05TQWRLd0poZFpTMHZSOTdHVUxhbDR3cnYySkh4aXk1YzRKcTAwZmV4bjNtOXlxWjBmUnA4aHd1QmVsbWlienEzTXNnSzkxVkFYUC14RktaMTVqMDRDUlh5aXlRZUxFMmU3a1BvMlIwVkp5eFFQZGlPQnlDZE5vOWZqcjNLb3RtVHRMNW1EYk5BTjlqN2Vla3Vrb0FDcw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Bandhan Bank detects cybersecurity incident, says business operations unaffected Moneycontrol.com
-  - Publisher: Moneycontrol.com
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2c1Zk4yQjdiUFJaUU1JM0RROEJuMkhNV0R6alFlN3FLM3hOeEprTlNuTi1SWjlSV0k1Y0s1dFdIOEpxWkdfUjF5SnBvRUhqOFo2cGs3RWExOXlzMUNaVVdYSWh5RXR3OUZ2ZEdFTUd2a1VhMXNNcWdaU2hNX2I5X29TM1pDZFpoeFhIWWIzaTRxVEpmQ0E2cU5PUXRsSndqc0VaUFNKbl9oNlFOMjh5aGRMUVRVelZoQzRrVVpLOTlUd1Zjb3loNXBuYTBHa0h3bk1seNIB2gFBVV95cUxObGRWaGZtU0JWZ3pkX2pzU085NFd0VFoySFJYU3BsTlhuaWdNcFpOVWJ1M0UtMS1kc016V1VoUHlDX1pnaWFUN2xud1RKZGRrMF9fU24wYnFkYmZPdDg5LTd0aFJfZTktazlBWVVPeGxuVjBEc2lhOHJXcXhpNFBycXpHaHktSFBnOWlDRUM3dUFfTGVYQldHLXlTTUgydGhqVFRGQ05taFpsV05qYVpaQUtVVzBJSlE1RzNnX3FkWVdmbFpfYkRndnNmS2Y4a3lkb3duelpIT0V4UQ?oc=5&hl=en-US&gl=US&ceid=US:en
-- Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases?
-  - Publisher: Livemint
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMikAJBVV95cUxQWEpKd2RBcGotTFNWZlNwR29MM1ZEVmkybXFXN2xKVjRXb2lwMkVQVXRmS2FQNUNFbm5IQUZ6SmlkamtITGZrellYeTBudk9ieDROTVJHN19WVERVTEN0WmJQNk9ySF93b3Zzd3F3ZHczVFQwUUJKNVlCOFBnb2hwY0RKTW9RZU0tcHVwd3J4Q2xzdzF6UmR1c241Z3l4cFBLOXZFY3VSNFBXdW9zRDJQNUFSdHlzeFl3TXJWQnhNUnlQVVBmVzBsQzh6Nm5vVkptTmo2Q1Vsd2N2a2FLdURHMHplZzV3R0loMGljekJIalBWZHdiSkcyNFRQWEZiS0FpTDBveVhhQXBudHhkWTYtUNIBlgJBVV95cUxOb3dUNENMVDFfdlBVWEtEZmlYNjZjd1NKcWFRSThrNDhmNk9oVFBhb0ltNEFFOWRCMDZSQjYyRnhDNUJ4RnhuWHp6MmZmdHR4T0taZnIwVzRaeTQ5OURVa2NnWXhGS1hQcFhQQl9uUVhnMVZtYm82MjNPbzJYZEMzY29tYlZyXy1HT3pzZmI3eEJhbVVHTmJGVEtMdlN5dTBCOTlxMmdBcVppYzFJbHduU2FjbFQ2djVBZjdPbXk1bXhYNWg4NXp2dXRKbktFWmpLN1R2MTdqcVBqOE51RjZ5WFhIQnV1MjNLWUM1TkQ0VTQxZXRoaVpjU29XcmNMczE4UXhwdVBzVTY5dDFYZ1RtY1pyVF9nZw?oc=5&hl=en-US&gl=US&ceid=US:en
-- Bandhan Bank reports cybersecurity incident, says operations and banking services remain unaffected The Times of India
-  - Publisher: The Times of India
-  - Extraction: RSS description
-  - Link: https://news.google.com/rss/articles/CBMikgJBVV95cUxNUjduOHNZbGRNX0RxUGFYSEd5cWhlbHpJZU00dG82NFpJQjB3S3YwZ2RlY09lZzZranBqaWJ4OFZ5VnFlMTc2YngyQ2FYbFNCenJjOGdnNVMwNC1tUEpQWjVXekVPWWkycDMxY2dLMVdiWTJsUklMS3U5ZkhGenpvRDlFUTQxd1lJeWtVc3N3RzI5a2RlbVpSYXJRaEd0eU0tTV82aHN3dUdLMFdMRU5sbGVyUmZHVmN6ZHo5V05ZZVpiYldDck05MVduV2w0T0tYWEQ4ZlVOM3FQaG4wTEltNkVQdzdySXNjQVFfQXh5NW54UEVPandLQ2ttTW45R2t1Y1lSR1ZkU2tUWVBYQm5qVnF30gGXAkFVX3lxTE5sUFJEQnlkeWsyZkVDOUZXYVZJYW1JTGZEVDlXY2NJc0tRRURGUFAzRXpaTU9ibFZMOEZVT0lseXR6ei1lVXJIUjJYb1M4OU1GbkVPVzNmdmp4dFc2LUdyc1MxWkVwaE1CQXlxY3d0Y2pNUUNraWNrb1JrMGNiSjRNQVQ2WE92X29LWDc3TFY4LW8tX3BsYmVBRmd4c0JtNXlYbmJ5eC1iZ3NFa0trZDNCbUFWdlpLVGtmUU4xOUd2VHJNQURiQlU5RUp4bldPOU9qVFg1anRnT25jRXY5VXowQ2oxTEp5eE16ZnV5SUVPNWVQMHNzQVcyYTVNVDIyQjB1NUdjTGZwYnpobUJnZEw0TFY3Yy1kbw?oc=5&hl=en-US&gl=US&ceid=US:en
+  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxQU0MyLUR1amJ6N0h0eEQ3dVZ0emgyUDkwYnZneFFjbWhRN3lwYlFYa0toX25JcUlVQVVRdmZXd3QxMlVHbW5GWFc0R3hZNEM4T1ZDMmNXZXVQZ01lRHl3MHZ3NVBGdm9HcU9ua0o4a0tOQjlLT3VfLXJVcjlzcFduWUx6bUt1MU1iOExqZlY5Y2dxbUlMNm41RFpWNV9Pazg?oc=5&hl=en-US&gl=US&ceid=US:en
 
 ### Reel script — draft
-**Estimated narration:** 72 words
+**Estimated narration:** 40 words
 
-HOOK: Here's what happened: No OTP, 24 Transactions: How Rs 8.13 Crore Were Stolen From Bandhan Bank - NDTV.
+HOOK: Here's what happened: Will Malajczuk Profile - Cricket Player Australia | Stats, Records, Video - Cricinfo.
 
 REPORTED DETAILS:
-No OTP, 24 Transactions: How Rs 8.13 Crore Were Stolen From Bandhan Bank NDTV
-Bandhan Bank Flags Cyber Incident As RBI-Regulated Entities Face Surge In Attacks Rediff.com
-Bandhan Bank detects cybersecurity incident, says business operations unaffected Moneycontrol.com
-Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases?
+Will Malajczuk Profile - Cricket Player Australia | Stats, Records, Video Cricinfo
+Will Malajczuk's record-fastest century | Player Highlights | U19 CWC 2026 ICC
 
 ENDING: Follow InfoRush for more important updates.
 
 ### Caption
-What happened in बंधन बैंक? Here are the reported details. Follow InfoRush for more.
+What happened in will malajczuk? Here are the reported details. Follow InfoRush for more.
 
 ### Hashtags
 #InfoRush #NewsUpdate #DiscoverMore #LatestUpdates

@@ -1,52 +1,52 @@
 # InfoRush Trending Topics
-Updated: 2027-01-01 11:35:47.760206 UTC
+Updated: 2027-01-02 10:40:12.397856 UTC
 
 These are trend candidates, not verified news.
 
 ## India
-1. पाकिस्तान
-2. बंधन बैंक
-3. सैम अयूब
-4. rcb
-5. csk
-6. sana khan
-7. बिजनौर
-8. samsung galaxy s27 ultra price
-9. ప్రభాస్
-10. bodoland lottery result
+1. will malajczuk
+2. పాకిస్తాన్ సూపర్ లీగ్
+3. గ్రెగ్ చాపెల్
+4. मुख्य न्यायाधीश
+5. infosys
+6. school
+7. സൗദി അറേബ്യ
+8. ఎక్స్ప్రెస్ రైలు
+9. the twin netflix jamie dornan
+10. om birla
 
 ## United States
-1. home prices
-2. flash flood warning
-3. housing market
-4. movie times
-5. jonesboro mayor donya sartor
-6. torrie wilson
-7. tornado watch
-8. belinda bencic
-9. the twin netflix
-10. chiefs standings after week 16
+1. la habana
+2. ai chat
+3. michelle randolph
+4. us embassy
+5. 石油
+6. coco gauff
+7. bobby fischer
+8. newark liberty international airport
+9. jiri lehecka
+10. justin bieber
 
 ## United Kingdom
-1. what is the new hate crime storyline on coronation street involving todd grimshaw, lisa connor-swain, and eva price
-2. universal credit 2027 rates
-3. darts schedule
-4. great british rail sale
-5. vienna
-6. kevin nicholson
-7. investors' chronicle
-8. liverpool predictions 2027
-9. ben white
-10. man utd transfer news
+1. ayr racecourse
+2. mbr acres break in
+3. pat lam
+4. uk bank closures 2027 list
+5. harry gray
+6. stabbing
+7. what is the twist for graham foster in emmerdale in 2027
+8. starry night
+9. tvn24
+10. england national football team
 
 ## Canada
-1. taylor swift
-2. snapchat
-3. world juniors hockey canada vs czechia
-4. i
-5. cryptography
-6. edmonton
-7. billy corgan
-8. edmonton weather
-9. is mcdonald's open on new year's day
-10. time zones
+1. otf jam
+2. van gogh starry night painting
+3. gold price
+4. samsung galaxy s27 ultra
+5. lauri markkanen
+6. yellowjackets
+7. jetblue plane crash fort lauderdale
+8. nikita kucherov hockey
+9. joel embiid
+10. vincent van gogh
